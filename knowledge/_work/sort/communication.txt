@@ -1,0 +1,206 @@
+#1 | Steve Huynh | anecdote | -JlFfVkTymo 0:33 | Excellent at writing at Amazon, awkward in front of the camera
+Nearly 20 years at Amazon, used to the six-page memo, Steve believed he was a good communicator. In front of the camera, he was stiff and robotic. He then spent nearly 10,000 dollars on coaches and treated speaking as a technical skill to optimize.
+#2 | Steve Huynh | advice | -JlFfVkTymo 2:12 | The first minute sets the perception
+You freeze when trying to compose everything live. Aim only for the first sentence: if you start natural and confident, everything else is heard through that filter; if you stammer, you spend your time winning back your credibility.
+#3 | Steve Huynh | method | -JlFfVkTymo 2:46 | Write and rehearse your first sentence word for word
+Before a meeting, a presentation or a difficult conversation: write the exact sentence, choose the energy (confident, empathetic, direct), rehearse it out loud until you master the intonation. For a long talk, know the first few minutes by heart. No script for the rest.
+#4 | Steve Huynh | method | -JlFfVkTymo 5:34 | Confidence is put on like shoes: posture first
+Don't wait to feel it. Before speaking: feet shoulder-width apart, shoulders back, breathing through the diaphragm, weight in your feet, eye contact, intentional gestures. The body trains the brain: it isn't faking.
+#5 | Steve Huynh | method | -JlFfVkTymo 8:20 | Three-pass review of a recording of yourself
+Record a presentation or speaking up in a meeting and review it with notes: 1) video without sound (fidgeting, gestures, gaze); 2) audio only (verbal tics, um, tone, pace); 3) both together to see the consistency. Painful, but fast progress. His tic: "you know".
+#6 | Steve Huynh | advice | -JlFfVkTymo 10:01 | Tell yourself "let them look" when all eyes are on you
+Instead of enduring judgment, you give permission to be looked at: you have the floor, it's a position of power. Stop the apologies like "sorry, just a small thing, maybe not important".
+#130 | Drew | opinion | 2_HxguGi3Ek 22:34 | A senior no longer needs jargon to prove they're technical.
+Drew observes that mid-level engineers feel the urge to drop jargon to signal their level, whereas a senior is comfortable enough to explain simply. Steve agrees, specifying that technical demonstration has its place in coding and system design interviews.
+#135 | Steve Huynh | method | 2_HxguGi3Ek 26:56 | When you sense you're rambling, cut your sentence and ask whether to go on.
+Say for example "would you like more information on that?" or "should I keep going?", which lets the interviewer bring you back to their question. Continuing to talk creates the pressure of finding the next word. Steve says he often stops to ask "does that make sense?", which gives the other person an opening and shows that you want to bring them along.
+#159 | Steve Huynh | opinion | 2_HxguGi3Ek 1:02:04 | Product managers and leadership care more about certainty than about the date.
+They care about the date and push to get it, but giving them more certainty about estimates makes them more satisfied in the long run.
+#239 | Stefan Mai | anecdote | 58mpmDJkFI8 30:25 | Training in listening on a crisis line marked his career
+At university, Stefan took a week of intensive training for a crisis line, focused on listening and understanding without solving problems. It was decisive for his transition to management and for his work as an engineer. Experiences on the side of work count.
+#286 | Steve Huynh | example | 5s5e-CVfKDw 6:37 | Write a vision document starting from good examples
+Put in charge of the vision for his part of Prime Video, Steve looked for successful strategy documents elsewhere; all the good ones started from the end and worked backwards. He still took two to three months to adapt the strategy to his team; a VP asked why the other principals didn't produce more of them.
+#490 | Steve Huynh | method | BpD4PXAUAtI 4:59 | Sell an idea to leadership by starting from their problems
+Understand the daily and business problems of your manager and leadership: an idea that solves one has a much better chance of being accepted. Getting inside the head of your management chain is useful in general.
+#491 | Steve Huynh | example | BpD4PXAUAtI 5:33 | Good proposal versus unsellable proposal
+Good: when attrition is high (great resignation), an inexpensive idea that reduces it, with side benefits. Bad: a refactoring at the end of which the architecture is the same as today.
+#604 | Steve Huynh | anecdote | FCdFTStzmi8 7:14 | One session out loud without notes beats a week of rereading your speech
+For a keynote to memorize, his communication coach had him rehearse from memory out loud without letting him stop. It was painful and exposing, but one session gave him more confidence than a week of reading. After a few more sessions, his talk was a success.
+#617 | Ethan Evans | opinion | Gf0pR4_bv-o 12:15 | You can lose on a perfectly ethical playing field
+When you feel you've lost, no one has necessarily manipulated anything: the other person may simply have argued their case better. The answer then is to become more persuasive yourself, not to be suspicious.
+#641 | Ethan Evans | anecdote | Gf0pR4_bv-o 45:13 | Ethan told a director that his product judgment was very poor
+The director was serious and pleasant, but Ethan had to tell him that his product suggestions made him want to do the opposite. He precisely wanted this person to keep consulting him before acting: autonomy depends on trust in judgment ("right a lot" goes with "bias for action").
+#645 | Ethan Evans | advice | Gf0pR4_bv-o 52:32 | Beware of the word "just" and inform the manager of the real cost
+A manager, away from the details, always imagines the task is simpler ("can't you just add a column?") and believes they're asking for 10 minutes when it's 10 hours, even with AI; product managers too. Explain the difficulty or point out that it's the sixth request of the week: ignorance isn't malice.
+#646 | Ethan Evans | method | Gf0pR4_bv-o 54:10 | Make your workload visible with facts before assuming malice
+For example, list the eight responsibilities, what has blown up, and ask for prioritization, or specify "this is the sixth request this week". The manager is often unaware of your constraints, and a good part of the work produced is useless (reports nobody reads anymore, zombie projects). Those who answer "too bad" despite the information are people to get away from.
+#653 | Ethan Evans | opinion | Gf0pR4_bv-o 1:02:37 | The polite fiction: small lies that everyone lets slide, with limits
+The "doctor's appointment" for an interview is the typical example: the manager suspects it and lets it go. By the third Friday in four weeks, they wonder how to replace you or keep you. Likewise, answering "I'm fine" in the hallway isn't confiding.
+#716 | Philip Su | method | HLxA1Gh-x3g 59:17 | Force yourself to write one article a week, without AI
+He forces himself to publish at least one article a week on Substack for the discipline, written entirely by hand, without an LLM or dictation: he enjoys the act of writing and voice doesn't produce the same text. He acknowledges that his past skills could lose their marginal value.
+#748 | Steve Huynh | advice | HjJQ3qIGXjI 14:33 | The chain of questions also serves to document and present your reasoning
+It keeps a record of the path taken, useful for a document or a presentation, and lets you lead others through the Socratic method to your discoveries.
+#842 | NeetCode | advice | LLUldqkvS6g 12:49 | Social skills are learned like programming, by starting small
+Greeting and smiling at coworkers seems negligible to a logical mind, but familiarity opens doors. Once these gestures are practiced, you learn many other things.
+#920 | Steve Huynh | method | MHdPt46R6ec 8:52 | Explaining clearly comes from mastery of the ideas and from practice
+Effective communication comes from real understanding: writing documents on the subject and explaining it often makes you concise. Practice on a rubber duck or coworkers. Steve specifies that his videos require a lot of scripting and failed takes.
+#921 | Steve Huynh | method | MHdPt46R6ec 9:28 | Film yourself to get used to speaking in public and in interviews
+Film yourself talking about a subject you know very well. The camera is at first very uncomfortable and anxiety-inducing, then it gets easier when you manage to talk as if to a friend or an acquaintance. You're then at ease in a professional context.
+#1069 | Steve Huynh | advice | QbFgSk70Or0 34:28 | Story points communicate nothing outside the team
+Their value depends on the team. To convey the size of a project, give the number of partners or dependencies instead.
+#1092 | Steve Huynh | example | R4ZhSoZwiyk 8:50 | Present a cloud migration as savings and people freed up for other problems.
+"We are migrating to the cloud to save a lot by no longer maintaining our servers or a large team, which will be able to work on other big problems." The migration becomes a business outcome and visibility comes naturally. This works with any work already underway.
+#1095 | Steve Huynh | advice | R4ZhSoZwiyk 11:01 | Bad news delivered early is just news.
+If you are proactive and communicate problems and needs well, you come across as the messenger and not as the cause of the slip.
+#1097 | Steve Huynh | method | R4ZhSoZwiyk 12:06 | Write a "here is what you need to know" status update: green, yellow or red, blockers, help requested.
+A title like "Project Orion, milestone 1 update, October 28", then three or four bullets from general to detailed. People want to know: are we green, yellow or red for the next delivery; if it is not green, why and what are the blockers; do you need help, what kind and by when. The technical details go below, under a line "more technical details".
+#1115 | David Markley | anecdote | RhGbvprFzGw 0:00 | Staying silent in a meeting is read as having nothing to contribute
+At Amazon, a leader criticized David for having sat there "like a log": he had ideas but everything seemed to have been said already. Otherwise people think you don't care or that you're worthless. "Speak up" doesn't help: find your own way of making yourself heard.
+#1137 | David Markley | method | RhGbvprFzGw 22:58 | In a meeting, speak in the first five minutes, with substance
+Speak early, in the first 5 minutes of an hour-long meeting, but only to contribute something. A single incisive question at the end of a meeting also counts: an App Store partner asked whether rights management would hold up at scale, and that is what broke the first Christmas.
+#1138 | David Markley | advice | RhGbvprFzGw 24:39 | Prepare for meetings: read the document beforehand and rehearse
+Read the document in advance (before the 15 minutes of silent reading at Amazon), know what you want to say and how. At first it feels rehearsed and uncomfortable, then the feedback makes it natural.
+#1139 | David Markley | method | RhGbvprFzGw 25:14 | Be the person who summarizes and follows up on meetings
+Follow what is being said, synthesize toward the end, then send out decisions and action items and move them forward after the meeting. Few people do it and it gives the image of a leader; AI takes the notes, but someone has to carry the follow-up.
+#1140 | Steve Huynh | method | RhGbvprFzGw 26:19 | List in advance the questions that are going to come up
+Enumerate the likely questions for the meeting. If nobody asks one, ask it, which shows that you explore and anticipate. For the others, prepare a careful answer with a few metrics, which you give immediately.
+#1142 | Steve Huynh | opinion | RhGbvprFzGw 28:34 | A good question proves mastery without trying to impress
+Using the example of the question about scaling rights management: asking the question, instead of announcing "it's going to break", shows deep understanding. A question carries a premise within it.
+#1145 | David Markley | method | RhGbvprFzGw 32:25 | Share a document at 70%, not at perfection
+Steve suggests sharing it at around 70%: reviewers become collaborators, correct the course and defend the idea in review. David agrees (70% or even less). Perfection is impossible: a six-pager meant for Bezos had 27 versions and he still found the forgotten question. Avoid the big reveal.
+#1162 | David Markley | advice | RhGbvprFzGw 1:00:59 | Call slack "schedule flexibility"
+At Amazon, "slack" and "tech debt" were words to avoid. Present slack as flexibility that lets a team move a backlog forward while it waits on another one. Useful mostly for coordinating several teams, not much for a single two-pizza team.
+#1181 | David Markley | opinion | RhGbvprFzGw 1:23:28 | Small talk is hard but can be learned
+David doesn't like small talk; yet he is comfortable in a long conversation today thanks to practice, one-on-one being easier.
+#1183 | David Markley | advice | RhGbvprFzGw 1:25:41 | Listen with real curiosity, not mechanically
+Ask a question, listen, follow up on a detail, then share your stories too. A tacked-on rapport technique shows (Steve: a salesperson talking about photography and then going back to business) and puts people off.
+#1186 | David Markley | example | RhGbvprFzGw 1:29:35 | A ready-made phrase against being interrupted after a pause
+When you pause, enthusiastic people jump in. Say: "Just a minute, I wasn't quite finished" or "I have one last thought on that, then we can continue".
+#1190 | David Markley | advice | RhGbvprFzGw 1:39:29 | Show confidence and don't hedge everything
+In some contexts you have to speak in front of a group clearly, without hesitating; it takes energy. Many quiet people weaken their point by covering it with caveats.
+#1191 | David Markley | advice | RhGbvprFzGw 1:40:36 | Overcome the fear of public speaking through practice
+Start with scripted presentations, rehearse, and remember that in a work meeting the audience wants you to succeed. Show confidence without hedging too much.
+#1316 | Steve Huynh | method | V73JYZ--J0M 0:00 | BLUF, record yourself and clarify your thinking to speak better
+For meetings with senior people: start with the conclusion (bottom line up front) instead of building up to it gradually, so that people know why it matters. Practice by filming yourself for a minute and watching yourself until the awkwardness passes. Have clear ideas, and therefore know your subject, before opening your mouth.
+#1356 | Steve Huynh | method | Wgb3xWca_UQ 7:34 | When to hold your ground and when to get behind the decision
+Hold your ground only on a hill worth it, when you can explain why the other option is an unacceptable outcome for the organization; insisting on preferences is annoying and makes people not want to work with you. Get behind it, after voicing your disagreement, when the decision is reversible, speed is needed and the group agrees. Whether the group was right or you were right, you gain trust or influence.
+#1385 | Steve Huynh | method | Xa0Dcxd-qA8 9:16 | Translate technical pain into business impact
+Instead of "our pipeline is complex", say "we are losing two developer weeks per month, which delays our launch by a quarter". Steve coached the team on the words and then stayed quiet so that they would carry the message themselves; leadership granted the bandwidth.
+#1457 | Steve Huynh | advice | _LsreBQ4NF8 5:31 | Use precise language and cultivate attention to detail
+Programming consists of turning a problem expressed in imprecise language into code that cannot be imprecise. Without becoming the nitpicker at parties for all that.
+#1472 | Carlos Arguelles | advice | _ToZs0OVAUs 15:29 | To convince people at Amazon, quantify the problem with data
+You can agree or disagree about a problem as long as you don't know how big it is. To act upstream, look for the data that makes the case credible and concrete.
+#1522 | Steve Huynh | method | _aUO6n-m4pM 36:36 | Set a boundary by offering what you can guarantee
+Say frankly that you can't approve a test with 25% of the time needed, then offer a realistic alternative: a version with 25% of the scope, presented as such. You refuse the false guarantee, not the person.
+#1526 | Steve Huynh | advice | _aUO6n-m4pM 42:38 | Frame a disagreement at work as professional, not moral
+For Steve, morality is about good and evil, professional ethics about correct and incorrect, and almost nothing at work is a matter of morality. Saying "I don't cross that professional line: I don't sign off on what I can't guarantee, but I can do a reduced version" asserts a boundary without condemning anyone.
+#1536 | Ethan Evans | example | aTshQwxKk4Q 2:13 | Bring an idea in order to collaborate, not to lecture
+Bad: showing up with the attitude "I've figured it all out, Mr. VP, here is the answer, do it", which puts people off even if the idea is good. Good: "I have a really interesting idea, do you think it's cool too?" It's the attitude that makes the difference.
+#1549 | Ethan Evans | example | aTshQwxKk4Q 19:39 | A vague answer to an executive: "we're having problems"
+At the launch of the Amazon App Store, the feature that Jeff Bezos wanted to announce didn't work. Ethan answered without detail that they were having problems, to buy time, believing there was a 20-minute fix. Thirty seconds later, Bezos was asking "what problems?" and the whole management chain joined the thread.
+#1570 | Steve Huynh | advice | aZpQaJEnfng 1:16 | Turn the chain of questions and answers into a document to bring others on board
+Each answer leads to more precise questions. The chain that leads to the path forward provides the material for a document or a presentation that gets others up to speed on what you discovered.
+#1571 | Steve Huynh | advice | awI5nf2ZQoQ 1:07 | Don't apologize or add disclaimers before speaking in a meeting
+A contribution that starts like an apology cancels you out before you have even said anything: it will be forgotten, and someone more confident will say the same thing and get the credit. People do it to reconcile "I need to speak more" and "I don't want to seem arrogant". Softeners give the room permission to ignore you: cut the preamble and say the thing.
+#1572 | Steve Huynh | anecdote | awI5nf2ZQoQ 2:44 | The question from Peter Vosshall that changed the way Steve speaks in meetings
+As a junior, Steve was presenting a payment transaction system in a design review and claimed that a durable queue prevented any loss if the database went down. Peter Vosshall, a principal engineer, asked "Where is the queue hosted?": on the same machine as the database. Peter knew the flaw, but by asking questions instead of giving the solution, he made Steve internalize it and showed his knowledge without lecturing.
+#1573 | Steve Huynh | method | awI5nf2ZQoQ 3:51 | Ask questions that contain your expertise rather than lecturing
+Start from the conclusion you want to announce, look for the single fact that led to it, then ask the question about that fact. Example: instead of "we'll never make the date", ask "When does the security review start?" (it takes at least 6 weeks) and let the room draw the conclusion. Lecturing makes you look junior, and in a big company others often know as much.
+#1574 | Steve Huynh | advice | awI5nf2ZQoQ 4:25 | State it when you know, ask when you suspect
+The question protects you if you're wrong: the security review may have started early. Having announced it would have made you look bad in front of everyone, whereas by asking you learn something. These questions are also a simple way to show that you operate at the next level.
+#1575 | Steve Huynh | method | awI5nf2ZQoQ 7:44 | Listen instead of waiting your turn: find out what the person wants and why
+Drop what you were going to say: if it's important, it will still be there. While the other person is speaking, look for what they want to know and why, then answer that (a VP talks about the date because they committed to their boss). Test: your first sentence should only make sense as a response to what has just been said.
+#1576 | Steve Huynh | example | awI5nf2ZQoQ 6:39 | Bad answer: explaining a bug when the VP asks about the date
+A senior Steve was mentoring at Amazon, asked twice by a VP about the effect on the launch date, each time explained a cache bug and invalidation, without realizing it. He had rehearsed his explanation and was expecting "what went wrong?"; you can't rehearse and listen at the same time. The VP concludes that their concern was never heard.
+#1577 | Steve Huynh | method | awI5nf2ZQoQ 8:20 | Wait 3 seconds before answering
+Under pressure, we speak before being ready, hence the "ums", the rushing and the rambling: according to the coaches Steve consulted, filler words almost always come from discomfort with silence. Practice waiting 3 seconds, first on easy questions. The pause must look intentional: show that you are thinking and don't look stuck.
+#1578 | Steve Huynh | method | awI5nf2ZQoQ 10:33 | Answer first: the answer on top, the context on request
+Start with the answer (BLUF, bottom line up front) and not with the history of the project; at Amazon they say the answer is yes, no, a number or "I don't know, I'll find out". Check that you understood the question, otherwise ask for clarification. Give the shortest accurate answer, then stop: the follow-up tells you which context is of interest, and only go down into the detail after that ("just-in-time context").
+#1579 | Steve Huynh | criterion | awI5nf2ZQoQ 9:59 | An answer that doesn't match the question makes you look very junior
+Technical people give all the context so that the answer will make sense afterward. This increases the listener's load, as they wonder whether the question was understood, and leaders will hesitate to let you represent the team externally.
+#1580 | Steve Huynh | example | awI5nf2ZQoQ 12:44 | Prepare the answers to the questions a director always asks
+A director, a peer of Steve's, asked at every meeting: are we on track, what actions, who, by when. Nobody had prepared for it and everyone hated the meeting. Solution: show up with the list of actions, the owners contacted and the committed dates; the meeting can end in 5 minutes and the director thinks you could do his job.
+#1581 | Steve Huynh | method | awI5nf2ZQoQ 13:18 | Take 30 minutes before a big meeting to anticipate the questions
+Ask yourself: what questions would be weird for nobody to ask, what matters to this group, what objections will come. There are only a limited number: write a good one-sentence answer for each. Few people do it, so you look like the most senior person in the room, and you are free to listen.
+#1590 | Steve Huynh | method | bSokTYYPZcE 7:44 | Deliver bad news in four steps, right away
+Clearly identify the problem, explain the impact if it isn't addressed, present options, then recommend the best one. You don't send your manager a problem, you bring a situation already thought through with a path. Problems are inevitable; high performers flag them early instead of hiding them or hoping they will go away.
+#1591 | Steve Huynh | example | bSokTYYPZcE 8:17 | Example: a 30% cost overrun flagged in the third week
+Bad: staying silent until the quarterly budget review reveals it. Good: "I've identified a problem: vendor costs are running 30% over the estimate, we will exceed the quarter's budget. Options: renegotiate the contract, cut other scope, request funds. I recommend renegotiating first, our relationship is good and they respond quickly." This earns trust, responsibility and autonomy.
+#1871 | Steve Huynh | method | gd_q_evF6QI 6:03 | Write a requirement with its purpose
+The product manager writes "I'd like the system to do X so that customers can do Y". The developer, for their part, clarifies what product wants and doesn't take the proposed solution at face value.
+#1886 | Steve Huynh | advice | gd_q_evF6QI 14:51 | Frank doesn't mean pessimistic: a professional is realistic
+If cheerful jargon is annoying, getting called in by your manager doesn't come from frankness but from not being helpful, often by countering fake optimism with pessimism. You have to round off the edges.
+#1887 | Steve Huynh | example | gd_q_evF6QI 15:58 | Raise a project's problems without griping
+Bad: "everything is going wrong, the specs are a mess, the deadlines impossible, the code a disaster"; it's true but useless and unprofessional. Good: "let's take the obstacles seriously: misaligned specs, spaghetti code, tight deadlines; let's see how to overcome them before we congratulate ourselves". The same problems, with an invitation to act.
+#1891 | Steve Huynh | example | gd_q_evF6QI 19:44 | Don't treat your coworkers like idiots
+To a staff-level candidate who struggles to help junior coworkers and suspects they are "dumb", Steve answers that passing a job interview is already very hard and that all they lack is the knowledge. That isn't being frank, it's being a jerk; his manager would call him in.
+#1985 | Rahul | advice | hQPrILnHlpQ 9:30 | Own the narrative of your work and be an active player in it
+A status update, "why this company?", "what are your goals?": these are all requests for a story. Many engineers cast themselves as victims (laid off, bad project, incompetent manager). Instead, you should tell your active role, explaining what you did and why.
+#1990 | Matt | method | hQPrILnHlpQ 15:35 | Come to a meeting with a problem and a path toward the solution
+Bringing only problems makes you the one who never proposes anything. Even after five or ten attempts without an answer, offer your manager a lead that gets closer to the solution. This shows more thought than average; coming empty-handed is low effort.
+#1996 | Ryan Peterman | method | hQPrILnHlpQ 24:27 | Write down your plan: three benefits
+Having gone from junior to staff at Meta in three years, he advises putting the plan in writing. It clarifies your thinking and surfaces the edge cases; creates a shareable document to align, track and evaluate the project; and increases opportunities. He considers this a very high-return habit that rarely comes naturally to engineers.
+#2087 | NeetCode (name inferred) | advice | jlkV_-hW8pk 0:37 (clip from LLUldqkvS6g) | Social skills are learned like programming
+To get closer to your coworkers, simply smiling or saying hi to someone you know opens a lot of doors.
+#2115 | Steve Huynh | opinion | kdy-C61fb5g 0:00 | A stalled career often comes from the way you communicate, not from technical skills
+People build up to their conclusion instead of starting with it, and give everything they know when two sentences were enough. Steve, nearly 20 years at Amazon and then principal engineer, says he has coached thousands of engineers on this problem. The first technique, if you keep only one: say your point first.
+#2116 | Steve Huynh | method | kdy-C61fb5g 0:33 | BLUF: put the conclusion first (bottom line up front)
+Picture a pyramid with the point at the top and everything else in support. Before explaining, ask yourself what your point is and say it first; the details come if people ask for them. A sign that you started from the bottom: after 3 minutes, you say "basically, what I mean is...". Practice with nothing at stake: put the request or the conclusion in the first sentence of your next email.
+#2117 | Steve Huynh | example | kdy-C61fb5g 2:12 | Answer a VP who asks why deliveries are slowing down
+Bad: recounting chronologically the accumulated shortcuts and the authentication module; the VP asks the question again. Good: "Delivery has slowed down because of technical debt, especially in authentication. We need about 6 weeks of cleanup to get our velocity back; I propose pausing one workstream next quarter." The VP objects, and the details (prototype, six dependent services, SSO and MFA requested) then come out at their request. Chronological order feels natural because you lived it, but the audience wants the answer.
+#2118 | Steve Huynh | method | kdy-C61fb5g 5:33 | Just-in-time context: give only what the situation requires
+We over-explain because leaving out nuances and edge cases feels sloppy. But a complete explanation and a useful explanation are almost never the same thing: the other person wants to decide or move to the next step, not reach your level. Find out what they want to do and give them exactly enough.
+#2119 | Steve Huynh | example | kdy-C61fb5g 6:38 | Explain technical debt to a product manager
+Bad: a taxonomy (deliberate debt, accidental debt, bit rot) applied to three systems. Good (continued at 7:11): "we took shortcuts to ship fast and they are slowing us down; the worst is authentication, meant to be temporary, which six services depend on; SSO and MFA, which customers expect, have become multi-month projects". The first version shows what you understand, the second gives the PM what they need.
+#2120 | Steve Huynh | method | kdy-C61fb5g 7:44 | Write down what the person must do with the information and filter with it
+Complete, in writing if needed: "what this person needs to do with this information is ___". Any context that doesn't serve that need is removed; you can add it if asked. The goal is to reduce the gap between what you say and what the other person understands.
+#2121 | Steve Huynh | method | kdy-C61fb5g 8:18 | Zooming in: go deeper one layer at a time
+Start from what the other person already knows, go down one layer, split it into two or three categories, choose the one that matters, dig into that one only and repeat until they can move to the next step. In practice, three or four sentences. Unlike a bottom-up explanation, you don't try to build the complete picture, and it doesn't amount to oversimplifying.
+#2122 | Steve Huynh | example | kdy-C61fb5g 9:26 | Explain a tensor to a front-end engineer in three zooms
+The mathematical definition (tensor product of vectors and covectors) is correct but useless for reading the PyTorch documentation the following week. Start from the vector (a list of numbers), then the matrix (rows and columns), then the cube and beyond: a tensor is an array with several dimensions. Formal precision will come later if necessary; understanding comes first.
+#2123 | Steve Huynh | example | kdy-C61fb5g 11:04 | Brief a new manager on the drop in velocity
+Zoom 1: velocity has dropped because of technical debt. Zoom 2: the debt is in three systems and authentication hurts the most. Zoom 3: a prototype from three years ago that six services depend on, so any change requires coordinating all six and a one-week feature takes three. He can then decide.
+#2177 | Steve Huynh | method | kt7HzEMHYbU 28:40 | Reduce a trade-off to one clear pro and one clear con per option
+Avoid jumbled reasons: for the choice of A versus B, keep the main benefit and the main cost of each, then run one or two use cases through those criteria. You should explain it as if to a 5-year-old, without a list of nuances.
+#2242 | Steve Huynh | anecdote | mV-JSdeMSn0 6:42 | Version 0.1 with feedback beats the perfect version 1.0
+As a senior, Steve would polish a design doc for weeks. A principal would write in a few hours a draft full of "TBD" and share it: he immediately got criticism and was on version 3, a better one, before Steve had finished the first.
+#2297 | Steve Huynh | example | oLzj67H-OHo 4:23 | The brilliant but difficult one plateaus, the collaborative one moves up
+At Amazon, a brilliant engineer who tore ideas apart in review and made people who asked questions feel stupid ended up being worked around and plateaued. Another one, solid without being the best, made meetings and other people's code better and asked clarifying questions: promoted first.
+#2347 | Anjali Viramgama | anecdote | p5-ldzaAa5E 8:54 | A cashier at McDonald's to learn to understand accents
+English is her third language and she always read the subtitles; when she arrived in the United States, she didn't understand the people around her. She took a job as a cashier to talk to every customer and overcame the problem that way.
+#2356 | Anjali Viramgama | method | p5-ldzaAa5E 18:50 | Heavily simplify the video and offer a detailed version to those who want it
+An unknown word loses the beginner audience. She lowers the barrier to entry a lot, then an automation sends those who comment a more technical text with its sources.
+#2357 | Anjali Viramgama | example | p5-ldzaAa5E 21:33 | Explain RAG with an open-book exam
+Steve proposes: a history expert who, faced with a question outside their book, goes looking in a newspaper or Wikipedia and answers as if they knew. Anjali agrees and adds the image of a brilliant student who does better on an open-book exam: RAG is having access to the book.
+#2407 | Kun Chen | advice | q3ca41YIZjc 42:46 | Introvert: don't stay in your corner when traveling or at an event
+The reflex is to hide and help only when asked. To have a business impact, you have to get out of that reflex and go toward developers and customers.
+#2452 | Steve Huynh | advice | q5oD3hxNTn8 2:43 | Don't come back with a bare "I don't know" when you are expected to lead
+Interesting work is ambiguous: sending the problem back to your manager, who is himself expected to deliver by his stakeholders, costs you the next topics. In a low-stakes situation, say it freely in order to learn. When people are counting on you, add what comes next: where you are stuck, what you have tried, the leads you are hesitating between.
+#2454 | Steve Huynh | example | q5oD3hxNTn8 4:21 | Caught off guard in a meeting: "I don't have the specific answer, but here's what I do know"
+The formula: "I don't know the answer to that specific question, but here's what I do know", followed by a solid ending that gets the group back on track. If you have time, go to your manager with "here is where I'm stuck and what I'm doing next" so that all he has to do is say yes or no.
+#2456 | Steve Huynh | advice | q5oD3hxNTn8 7:37 | Strong opinions, weakly held
+The best engineers he worked with came in with a clear-cut opinion and publicly changed their mind when faced with a new piece of data or argument, without being weathervanes. Stubborn people whom nothing can change aren't often right.
+#2457 | Steve Huynh | method | q5oD3hxNTn8 8:09 | Before a meeting, ask yourself what would change your mind
+If the answer is empty, you are stubborn and not convinced. In the meeting, state your position and your reasons clearly; faced with new information, change your mind in public and close the loop, or even write down how your thinking evolved. That is how he was recognized as "right a lot" for years at Amazon, which few people achieve.
+#2459 | Steve Huynh | method | q5oD3hxNTn8 10:23 | Surface the reality on the ground: sort first, then ask with curiosity
+Leaders fear deciding without context, so your view from the ground has value. Distinguish a serious problem from a mere annoyance (escalating annoyances costs credibility). Ask one-on-one "is there something I don't understand?", then, if the problem remains, say that the direction seems wrong to you and what you are observing.
+#2465 | Steve Huynh | opinion | qn4T9QciJ44 5:31 | Excellent work poorly explained is worth zero
+It's like multiplying by zero; mediocre work well explained still gets praise, and competence and communication multiply each other. Communicating clearly what you have done is a skill to acquire.
+#2466 | Steve Huynh | example | qn4T9QciJ44 6:37 | Speak at the right altitude: the isolated seats in ticketing
+At Amazon Tickets, he was explaining to the business side the seat assignment algorithm, the edge cases and an analogy with malloc: blank stares. Rephrased as "we will sell all the tickets for high-demand concerts and the artists will be happier", everyone understood. Same logic for melatonin: "a pill that helps you sleep".
+#2467 | Steve Huynh | method | qn4T9QciJ44 7:11 | Adapt the same accomplishment to each audience
+A piece of work isn't finished until you have thought about how to explain it: technical details for peers, the outcome and effect on the team for your manager, the link to priorities for your skip level, the business impact in one sentence for executives. Ask yourself "with 10 seconds, why does it matter?" and write these versions in your brag book.
+#2537 | Steve Huynh | example | s0h3nkvx-cQ 7:43 | Replace "that's not my service" with "I'll find out who knows and get back to you before tonight".
+The person who says "I don't know, that's not my service" has technically done their job by being honest. The one who offers to find the answer and get back before the end of the day makes barely any more effort, but is remembered as reliable and helpful, someone you want on your team.
+#2569 | Casey Muratori | opinion | suZ2Gt6i8do 28:37 | Distortion often comes from the relay chain, not from the engineer
+A researcher or a programmer probably says things reasonably; then marketing, social media or a poorly briefed CEO pick them up and make them misleading. Going to the technical source keeps you from getting it wrong.
+#2614 | Guest (name unknown) | opinion | t58yCZzzfOc 0:00 | AI writing has no voice
+It tends toward the average of its training data. While writing the book "Vibe Coding" with Gene Kim, the LLM drafts of sections were always horribly similar.
+#2620 | David Markley (name inferred) | method | uIeckDJAAR4 0:00 (clip from RhGbvprFzGw) | Politely interrupt someone who is steamrolling your ideas
+It depends on the context, but in a meeting, raising a finger to ask for a minute works surprisingly well. The key is to find a gesture that suits you to politely cut off the steamroller.
+#2665 | Steve Huynh | method | v3Pn71WQmOI 33:04 | Generalize the story so that a non-technical person understands it
+Remove the project names and the internal details of the LLMs and tell it as you would to a person who is merely technology adjacent.
+#2759 | Steve Huynh | method | wc9gBBybgLw 6:03 | Conducting interviews teaches active listening
+You have to spot whether the person answered the question: if not, ask it again differently; if they go too far into detail, bring them back up; if a critical detail is missing, follow up; if they didn't understand, clarify. All of this in real time.
+#2760 | Steve Huynh | opinion | wc9gBBybgLw 7:41 | The interview is the most accessible training ground for communication
+Many people answer beside the point in front of leadership, fall apart on follow-ups or can't keep up with a fast conversation, and it's hard to fix. The interview offers a bounded setting, and the write-up also trains you to write a judgment with its justification.

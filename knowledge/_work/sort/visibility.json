@@ -1,0 +1,250 @@
+{
+ "subtopics": [
+  {
+   "title": "Why the work does not speak for itself",
+   "entries": [
+    {
+     "ids": [
+      1622,
+      2294,
+      2462
+     ],
+     "title": "Your manager sees only about 10% of your work",
+     "detail": "You see 100% of your effort, your manager maybe 10%, in fragments and snapshots: on a development team too much is going on for the manager or evaluator to know what is really happening. Working hard, staying late and meeting deadlines can get you a plain \"meets expectations\". This gap explains why talented people get average reviews and miss promotions; Steve saw it while sitting in many ranking meetings. Work without visibility is invisible and is not rewarded. Over-communicating is in fact just communicating properly, without becoming the person who keeps pestering."
+    },
+    {
+     "ids": [
+      1436,
+      2299
+     ],
+     "title": "Staying quiet is not humility: the choice is between invisible and visible",
+     "detail": "The choice is not between staying yourself and bragging, but between invisible and visible. Many keep quiet about their work for fear of looking like a bootlicker or a braggart and believe that quality speaks for itself: their good work stays invisible, and that is self-sabotage. The manager is swamped by their own fires: what you don't bring up, they assume doesn't exist."
+    },
+    {
+     "ids": [
+      558,
+      1135
+     ],
+     "title": "Commits and metrics don't prove impact: the real risk is being invisible",
+     "detail": "Thinking that good work speaks for itself is a trap: engineers with many commits and successful work have been surprised not to be rated higher. The number of check-ins doesn't say what you worked on, and the standup doesn't make you visible. You must not stay silent: you have to explain the work itself."
+    },
+    1125,
+    1619,
+    612
+   ]
+  },
+  {
+   "title": "First do work that deserves to be seen",
+   "entries": [
+    1081,
+    {
+     "ids": [
+      754,
+      2277,
+      2278
+     ],
+     "title": "To get noticed by management, first excel at the assigned work",
+     "detail": "Advice from a former manager of Gergely Orosz to juniors and mid-levels: crush the assigned work, fit in and ramp up fast, ask your manager and those around you for feedback, place yourself honestly within the team (features shipped, code reviews, feedback given; at first you are at the bottom), then spot the best engineers and imitate them. The priority is to deliver and move things forward reliably: without that, nothing else counts. Only then come the ambitions for advancement, and the key is wanting to help the team and the company, not just yourself. Understanding what is \"impactful\" depends on the place: RFCs and reviews at Uber, business impact at standup in a startup."
+    },
+    364,
+    534,
+    1089,
+    1090,
+    1082,
+    2089,
+    1866
+   ]
+  },
+  {
+   "title": "Choosing problems that matter to the right people",
+   "entries": [
+    2296,
+    1091,
+    1093,
+    1993,
+    1991,
+    {
+     "ids": [
+      369,
+      1087,
+      1088
+     ],
+     "title": "Run toward what others run from: take ownership of the system nobody wants",
+     "detail": "Stand out where competition is weak: take charge of an orphaned system, often data (on-call is only one example). Boring and old tasks are often the critical tasks, and this makes you indispensable. You don't need to do extraordinary work if you zig when everyone goes straight; companies, including Amazon, try to rehire the only people who knew how certain systems worked. Example: Amazon ranks people against each other (those at the bottom put on a PIP then fired), you have to be at least in the top quarter. Steve asked his manager to be taken out of the on-call rotation to take charge of a monthly transaction reconciliation that finance considered urgent and that everyone avoided. He fixed all the problems, took his time returning to on-call and turned it into highly visible work, which became a game."
+    },
+    {
+     "ids": [
+      1387,
+      1805,
+      2295
+     ],
+     "title": "Weeks of refactoring ignored, two hours of scripting celebrated",
+     "detail": "Weeks (nights and weekends) spent reworking legacy code or a legacy system at Amazon (no tests, duplicated logic), objectively improved, earned only a polite \"nice work\" / \"looks good\" in review. A 2-hour Python script automating a manual task for the program management team (a weekly report, about 3 hours saved, hours every week) made Steve a hero: thanks in meetings and requests from other teams. The rework was harder and more useful in the long run, but invisible. The difference: one solved his own problem, the other solved theirs."
+    }
+   ]
+  },
+  {
+   "title": "Measuring impact",
+   "entries": [
+    1083,
+    {
+     "ids": [
+      1084,
+      1360
+     ],
+     "title": "Define the impact measure before starting: what can't be measured earns no credit",
+     "detail": "Before launching a piece of work, ask yourself how its impact will be measured and which graph will go up thanks to it. Productivity or developer experience are very hard to measure: you can have real impact there and get nothing out of it. It's unfair, but that's how it is. If it is not measurable or only indirectly, think about the usefulness of the project as scoped. Don't go looking for evidence after the fact."
+    },
+    2775,
+    {
+     "ids": [
+      1085,
+      1359
+     ],
+     "title": "An A/B test on a missing message: 2 million dollars a year and a promotion",
+     "detail": "A junior friend of Steve's saw that the message \"only a few left / only three left in stock\" was missing on Amazon (German site in one version, results page in the other). Instead of simply adding it, he first set up an A/B test (less than an hour at Amazon) to quantify the gain: about 2 million dollars in gross sales per year. He received the Just Do It award, shook Jeff Bezos's hand and was promoted right away, without writing any code according to one of the versions (the other speaks of adding the message)."
+    },
+    2653,
+    1469
+   ]
+  },
+  {
+   "title": "Communicating your progress and results",
+   "entries": [
+    {
+     "ids": [
+      1096,
+      1132
+     ],
+     "title": "Over-communicate your impactful work, on as many channels as possible",
+     "detail": "Send progress updates and announce your wins: emails to mailing lists (technical or not), Slack channels, conversations with coworkers. Everyone can filter out what doesn't interest them; if you are asked to space them out, or if you fear you're overdoing it, send fewer. The real risk is being invisible, not too noisy. People tune out mostly because the message is badly written: a task list full of jargon."
+    },
+    {
+     "ids": [
+      2301,
+      2469
+     ],
+     "title": "Never make your manager ask where you stand",
+     "detail": "Give your status on your own before being asked: if they have to ask, you've lost. That doesn't mean filling one-on-ones with progress updates. Steve suggests turning it into a game to practice."
+    },
+    1621,
+    1098,
+    1126,
+    1648,
+    291,
+    298,
+    1997,
+    1127,
+    {
+     "ids": [
+      1437,
+      2300,
+      2468
+     ],
+     "title": "A daily status email to thousands of people contributed to his principal promotion",
+     "detail": "On a project with close to 100 teams, a fixed deadline and billions at stake, which contributed to his promotion to the rank of principal, Steve sent, in addition to the TPM's formal reports, his own daily update to thousands of people, from junior to VP: progress, help needed, blockers, next steps. For almost 4 months, everyone saw who was driving; those it bothered or who found it useless filtered it or unsubscribed, and at the on-time launch no one needed to be reminded of his role."
+    }
+   ]
+  },
+  {
+   "title": "Showcasing yourself without awkwardness",
+   "entries": [
+    {
+     "ids": [
+      1439,
+      1440,
+      2302,
+      2470
+     ],
+     "title": "If self-promotion feels awkward, put others forward first, then include yourself factually",
+     "detail": "Praise a coworker's contribution in a public channel or a meeting, or write to their manager \"I wanted you to know that Raj (or Kumar, Roger) really came through on this project\". Thirty seconds, no one is annoyed by it, and you discover that there is nothing dirty about visibility. Then include yourself: \"The team delivered on time. Raj's tests were decisive and I'm proud of the integration work I contributed.\" That isn't bragging, it's an accurate report. Next, take the latest entry in your brag book and share it in a team channel or a progress update."
+    },
+    {
+     "ids": [
+      557,
+      1133
+     ],
+     "title": "Present wins on behalf of the team and name the contributors",
+     "detail": "For someone reserved who is uncomfortable with self-promotion: you have to learn to showcase yourself, and do it on behalf of the group, since you didn't do it all alone. Be the one who communicates \"our team did this\" and name the contributors. The limit depends on the culture (some leaders penalize excess), but it's better to test it than to give up."
+    },
+    {
+     "ids": [
+      1388,
+      1806,
+      1807
+     ],
+     "title": "The value loop: solve for one person, generalize, announce",
+     "detail": "1) Find one person with an annoying problem (the manager's manual report, a flaky test) and solve it completely. 2) Turn it into a reusable tool, template or process: internal site, configurable, documented, in a shared repository. 3) Announce it (team channel, meeting, wiki page) in this form: common problem, tool, how to use it. This is the step where most fail: they solve but say nothing. Announcing attracts other requests and builds a reputation, opportunities and promotion. Steve's script went into production, other teams forked it and with every use people remembered its author."
+    },
+    1979,
+    1480
+   ]
+  },
+  {
+   "title": "Keeping a brag document",
+   "entries": [
+    {
+     "ids": [
+      1286,
+      1625,
+      1864,
+      2752,
+      2753,
+      1626
+     ],
+     "title": "Keep a \"brag document\" of your accomplishments, outside your employer's accounts",
+     "detail": "Memory, yours and your manager's, does not hold over months and the work is scattered (Slack, meetings, docs, PRs): high-impact work that isn't recorded is as if it never happened, and at the annual review, for the resume or the promotion case you no longer remember anything, even from very busy years. Keep a running document of successes, impact and deliveries, not a task list: about one page a year, one file per year. For every notable or high-impact thing, add an entry (30 seconds): a paragraph with when, what, with whom, or a template with summary, context, documented impact, screenshots and files for the details; just enough to remember the situation. Put in it for example: going above and beyond when the team needed it, a new process that saves money, on-call shifts taken over from a coworker. Keep it accessible from anywhere and durable (Notion, Evernote, Google Docs, Notes, personal cloud), not only on your employer's computer or accounts: in case of a layoff you lose access immediately (Steve has seen engineers leave behind 10 years of documentation), and it has to survive a breakdown or a job change. It is also used to redo your resume and prepare behavioral interview stories: think about your career retrospectively (what you have accomplished) and prospectively (what you want to do)."
+    },
+    {
+     "ids": [
+      1630,
+      2755
+     ],
+     "title": "Reuse the brag document for reviews, promotion, resume and interviews",
+     "detail": "Kept over an entire career, it is the source of truth for your story and a reusable highlight reel: annual reviews, promotion cases, resumes, bios, preparing interview stories. For example, have the top 5 written up for the self-assessment (impact and leadership), or resume bullets starting with the action, with measurable impact."
+    },
+    2757,
+    2464,
+    1623,
+    2030,
+    2754,
+    {
+     "ids": [
+      1624,
+      2463
+     ],
+     "title": "A forgotten big launch cost him a better review",
+     "detail": "At Amazon (around 2015), Steve's team delivered a high-impact launch; at review time, neither he in his self-assessment nor his manager mentioned it, and the rating was \"meets expectations\" when he could have aimed for \"exceeds\" and a much better raise. The manager acknowledged that it should have counted, but the rating was locked: recency bias crushes whatever is 10 months old. The accounts differ on the launch date (late January in one, mid-March in the other) and on the manager (\"new manager\" in the first, \"his manager\", a woman, in the second)."
+    }
+   ]
+  },
+  {
+   "title": "Being visible beyond your manager",
+   "entries": [
+    1649,
+    1537,
+    1535,
+    792,
+    2378,
+    {
+     "ids": [
+      186,
+      1819
+     ],
+     "title": "Intern or newcomer: don't waste the attention you get by default",
+     "detail": "To an intern asking how to impress or get a return offer: you already have someone's attention, don't waste it (for example by spending the summer partying; Amazon hired hundreds of interns in Seattle). Never mind the team, the product, the stack or the style: be truly impressive in what sets you apart, whether that's going deep on subjects or presenting your work very well. You just need to show that you care more than average, not be the best in the world."
+    },
+    1818,
+    2664
+   ]
+  },
+  {
+   "title": "Visibility outside the company and recognition",
+   "entries": [
+    973,
+    881,
+    1725
+   ]
+  }
+ ]
+}

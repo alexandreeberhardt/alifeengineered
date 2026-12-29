@@ -1,0 +1,198 @@
+#35 | Steve Huynh | figure | 0Z9RW_hhUT4 2:13 | A bad hire costs 500,000 to 1 million dollars
+It takes 6 months to see that it is not working, then 6 to 12 months to part ways, with salary, bad code, and declining quality and morale. A good hire, on the other hand, solves problems upstream, grows others and attracts good engineers.
+#67 | Steve Huynh | opinion | 0y6ausItcx4 2:49 | Agency as the core of Amazon and the explanation of its pressure
+Ownership, bias for action, customer obsession and working backwards form the core from which the other Leadership Principles flow. The intensity comes from an entire company that refuses "good enough".
+#70 | Carlos Arguelles (name inferred) | example | 1O61WrRE25s 0:00 (clip from _ToZs0OVAUs) | Monorepo at Google versus micro repos at Amazon
+Google has 120,000 engineers working in a single repository with no branches, which requires excellent tests and gives a company-wide blast radius. Amazon used micro repos that limited the blast radius to the "two pizza" team.
+#146 | Steve Huynh | opinion | 2_HxguGi3Ek 46:06 | At Amazon, a small incremental change can have a very big impact.
+Steve considers the search example excellent and says it is an advantage to have this story at Amazon, where scale multiplies the effect of a fix.
+#170 | Steve Huynh | figure | 3gk93625r-o 7:09 | At Amazon, compensation is very heavy in stock with deferred vesting
+Compensation includes a base salary and stock (RSUs) meant to make people act like owners. The stock vests late, sometimes four years later, hence the golden handcuffs. Consequence: the years when you are well paid reward old performance, and you can perform very well and earn less than in a year when you were less effective.
+#217 | Stefan Mai | opinion | 58mpmDJkFI8 3:24 | Hiring processes change slowly, based on mistakes
+Companies experiment (coding with AI, project-oriented interviews) but remain conservative: they mostly adjust after a bad hire, rarely to better spot the best people.
+#259 | Stefan Mai | criterion | 58mpmDJkFI8 58:36 | The quality of an interview depends mostly on interviewer training
+Too scripted, the interview misses what matters; too open, it is scary and unfair. In between, everything rests on interviewer training, which most companies do poorly.
+#261 | Stefan Mai | opinion | 58mpmDJkFI8 1:00:15 | Companies do not measure their false negatives
+To evaluate a process, you would have to hire candidates who failed it, which almost nobody dares to do because of the quarterly horizon. Without a reliable measure, processes mostly aim to avoid hiring mistakes.
+#262 | Stefan Mai | opinion | 58mpmDJkFI8 1:00:47 | Good processes are abandoned for quarterly reasons
+Much better processes could be designed, but a 3-year improvement project goes unnoticed: the short horizon wins.
+#267 | Steve Huynh | anecdote | 58mpmDJkFI8 1:05:45 | Amazon tested work simulations to hire new grads
+Steve ran these sessions: table discussions, a fake customer email with instructions from a boss, groups of about 65 people. It did not turn out to be effective; the fundamental obstacle to a better process is scaling.
+#293 | Steve Huynh | opinion | 67SDQQipZJc 2:43 | Crises always follow the same sequence
+Hiring freezes (sometimes partial), first scattered layoffs (recruiting, moonshots), then deeper cuts and chain bankruptcies, for longer than we would like. It comes back about every 10 to 15 years.
+#294 | Steve Huynh | method | 67SDQQipZJc 3:49 | A layoff works like an algorithm on the organization tree
+Starting from the top, each leader sorts their teams: fully protected (core business, strategic bets), fully eliminated (outside the core, easy to hire back later), or to be triaged. For the third group, the process starts again one level down until it reaches individuals. You can only act in this last case.
+#296 | Steve Huynh | criterion | 67SDQQipZJc 7:06 | The cases in the middle are reduced to a few bullet points
+The very good ones are kept first, the weak ones or those the managers do not like leave; for the others the discussion is difficult and comes down to short points about memorable interactions and accomplishments. It is not personal.
+#324 | Maddy Zhang | opinion | 7FKNmNYAP-4 5:30 | At Google, internal tooling makes shipping to production heavier
+A lot of work consists of configuring internal tools, and releasing or open sourcing takes more steps. Maddy still recommends Google: speed depends heavily on the team (backend or ads, which experimented on 5% of traffic and moved fast).
+#325 | Maddy Zhang | opinion | 7FKNmNYAP-4 8:16 | Competition makes Google speed up
+Google had transformers well before others but it took a competitor for it to release the equivalent of ChatGPT. Once leadership (Sundar) set the priority, the AI teams moved very fast; the first internal versions of Gemini were less polished. She thinks Google will remain very competitive.
+#363 | Steve Huynh | criterion | 7jKH8ROESz0 2:47 | What does not change: the quality of the result for the customer
+Bezos's framework, taken up by a memo from Amazon principal engineers: also look at what will not change. The customer does not care whether AI was used; you own the results.
+#372 | Steve Huynh | opinion | 7jKH8ROESz0 11:06 | Layoffs pushed out critical people who were then called back
+Companies only found out after they were gone. He advises being the expert who knows how everything holds together, like the tiny block that supports the tower of digital infrastructure in the XKCD comic.
+#409 | Dave Anderson | opinion | AJq-bo9tSCs 6:03 | According to Dave, Amazon's slowdown started before Bezos left
+Bezos reportedly stepped back gradually a few years before leaving: projects he would have stopped were no longer being stopped. Groups of 2500 people pile up review meetings, pre-reviews and committees, while small teams still work very well. The slowdown is almost inevitable once you leave the "two pizza" format.
+#425 | Dave Anderson | anecdote | AJq-bo9tSCs 26:37 | The AWS operations meeting, the best meeting and very technically demanding
+The ops meeting brought together about 200 people (Charlie Bell, sometimes Jassy, all principals and above, all L7 managers) to review AWS incidents, at a cost he estimated at around $45,000 an hour. Distinguished engineers debated with VPs and someone non-technical would get torn apart there. Elsewhere, there was no equivalent at the VP level.
+#426 | Steve Huynh | anecdote | AJq-bo9tSCs 29:20 | The wheel of the AWS operations review
+The "wheel" randomly picked an AWS team that had to present its operations and had better be ready. Steve notes that to lead AWS, a business profile was nevertheless chosen rather than the technical person who ran this meeting, who then went elsewhere.
+#427 | Dave Anderson | opinion | AJq-bo9tSCs 31:00 | Meta or Amazon: neither culture is better, he would take from both
+Having stayed a little less than a year at Facebook, he says that when creating his own company he would borrow from both. He left quickly for personal reasons tied to his manager and his organization, not to the company.
+#428 | Dave Anderson | example | AJq-bo9tSCs 31:32 | At Meta, a promotion was decided in 45 seconds; at Amazon, it took a document
+During a cycle at Facebook in California, a manager listed the projects delivered, a few people asked questions and the promotion went through in about 45 seconds. At Amazon, it took a document representing dozens of hours of work.
+#433 | Dave Anderson | opinion | AJq-bo9tSCs 38:45 | There is no single Amazon: it all depends on the organization and the manager
+The idea that Amazon hires to fire is absurd given the time spent interviewing. The company is a set of clusters of very autonomous startups, with little shared culture. He has seen awful people at Amazon and elsewhere: you should avoid certain organizations and certain managers, not necessarily the company.
+#435 | Dave Anderson | anecdote | AJq-bo9tSCs 40:25 | The free transfer policy approved by Bezos
+Before, you had to spend a year on a team before you could move, and a director or VP could block a transfer by declaring the person critical; some teams exceeded 100% annual attrition. HR and the bar raisers wrote two separate documents, Jeff approved and announced the change. The problem moved from the IC to the manager, where it gets solved quickly.
+#443 | Dave Anderson (name inferred) | anecdote | BHgA8wlL1DA 0:00 (clip from AJq-bo9tSCs) | How an Amazon transfer policy was changed
+Locking people into their team for 12 months caused high attrition, because the only way to escape an organizational problem was to quit. The guest first asked whether others thought the rule was bad, bar raisers agreed, and HR compiled a document taken to Jeff Bezos and his team.
+#456 | Philip Su | opinion | BgE6yfblex0 16:37 | Big companies will want to do more with fewer people
+Doubling headcount does not double output, because of coordination costs (meetings, standups, mandatory trainings). Cutting headcount in half and equipping those who remain with AI could produce more than before. According to him, most good CEOs will judge that there is a smaller optimum, with a better result per employee, even if they publicly say the opposite.
+#469 | Philip Su | anecdote | BgE6yfblex0 36:30 | "Move fast and break things" meant delivering value as fast as possible
+When he joined Facebook (500 engineers, a single office), the motivating idea was to quickly release a very useful thing, even a somewhat buggy one, because users tolerate bugs if the value is huge, then fix it afterwards. The culture inevitably changes between 500 and tens of thousands of people.
+#470 | Philip Su | anecdote | BgE6yfblex0 37:03 | At OpenAI, many coworkers believed in the mission
+When he arrived, most of his coworkers said they came less for the money than because they saw an immense possibility for education and health, and wanted to spread it as fast as possible. He notes that these impressions are dated and that the cultures may have changed.
+#527 | Steve Huynh | anecdote | DF5M5CJi9sM 37:41 | Meta reportedly tried to rehire managers after massive cuts
+Steve relays reports that some Meta groups were cut by 75 to 80% despite record profits, then the company reportedly tried to take back managers who knew all the secrets of the systems and to bring people who had become ICs back to management. This is hearsay that he presents as such.
+#529 | Steve Huynh | anecdote | DF5M5CJi9sM 42:06 | Steve thought Twitter would collapse after the layoffs, and was wrong
+He judged that Musk did not understand the technology (notably GraphQL) and that firing almost everyone would bring the service down. That did not happen, and he considers that X is perhaps more relevant than ever. He frankly admits his mistake.
+#530 | Steve Huynh | opinion | DF5M5CJi9sM 43:45 | Layoffs also serve to push up the stock price and remove low performers
+Steve suspects a financial maneuver: the stock goes up when you lay people off. The occasion also serves as cover to get rid of employees who are low performers or difficult to fire by other means. For Meta, with record profits, he considers the cut self-inflicted.
+#544 | Steve Huynh | anecdote | DF5M5CJi9sM 1:06:12 | Amazon plans every year (OP1/OP2) and draws a line under the fundable projects
+They propose all the possible projects for the following year and put numbers on them; headcount often only allows doing about 10 of the 35 identified. A lot of time is spent on the boundary, where everyone argues for their project. Hiring developers who pass the bar is expensive and slow, hence the limit.
+#654 | Ethan Evans | opinion | Gf0pR4_bv-o 1:03:10 | On secret layoffs, the manager often has to deny
+Companies like to keep layoffs secret; asked about a rumor, the manager follows orders and answers no. Same thing for an investigation into a coworker: saying "I can't talk about it" amounts to confirmation. So do not take these denials as guarantees.
+#661 | Demetri Spanos | opinion | Gp92Lqot-V8 1:04 (clip from DF5M5CJi9sM) | The Twitter precedent fuels mass layoffs elsewhere
+Part of the C-suite believes in a radical change, reinforced by Twitter/X: about 80% layoffs and the service did not fall over, it even serves more traffic and live video. Executives may tell themselves that it is worth a year or two of bad press for the savings achieved. The guest notes that this is speculation.
+#662 | Demetri Spanos | opinion | Gp92Lqot-V8 3:14 (clip from DF5M5CJi9sM) | The mood is half reminiscent of 2007-2008
+Curves rising so fast that people allow themselves risky things: the guest sees about 50% resemblance to tech and finance before big layoffs. Back then already, people suspected that the economy served as cover; AI would play that role today.
+#663 | Steve Huynh | opinion | Gp92Lqot-V8 5:59 (clip from DF5M5CJi9sM) | Layoffs push up the stock and serve to remove people who are hard to push out
+Steve suspects a financial maneuver, with the stock rising at the announcement, combined with cover to get rid of people who are low performers or hard to push out otherwise. At Meta, with record profits, he sees it as a self-inflicted wound.
+#667 | Steve Huynh | opinion | Gp92Lqot-V8 10:20 (clip from DF5M5CJi9sM) | Lines of code and tokens are bad metrics because they measure input
+Measuring lines of code produced bloated software; "token maxing" repeats the mistake, since all you have to do is make the AI burn tokens. This encourages producing volume rather than useful software. What matters is outcomes.
+#758 | Steve Huynh | opinion | IMiYawxC6EU 4:22 | The layoffs came from over-hiring and imitation between companies
+Developer headcounts remained above pre-pandemic levels. During the boom, hiring fed on itself across companies; so did the reductions, with cuts that were too deep and whose effects take months or years to show.
+#759 | Steve Huynh | example | IMiYawxC6EU 5:28 | Cutting 20% two years in a row: the work does not disappear
+A team of 100 developers with a promotion freeze drops to 64, with the same roadmap and the same products to maintain. Morale falls, burnout rises and the seniors, who have a choice, leave.
+#767 | Steve Huynh | method | IwFYaDuiqsk 1:04 | At Amazon, five severity levels and a post-mortem (COE) for incidents
+SEV5 is the least serious, SEV4 blocks one person, SEV3 a team, SEV2 requires an on-call to respond within 15 minutes, SEV1 affects the company with a general conference call. SEV1s require a "correction of error" (COE), a valuable mechanism but very uncomfortable when you are the cause.
+#788 | Aneesh Chopra | anecdote | L4-sJcTr0YU 2:45 | The Amazon of the 2000s: very technical and formative
+Aneesh remembers very serious engineers, dogs in the hallways, whiteboards and launch nights. People got early exposure there to service-oriented architecture, distributed computing and two types of large-scale problems: high-volume synchronous requests and supply chain workflows.
+#834 | NeetCode | opinion | LLUldqkvS6g 3:53 | At Amazon, working hard and having done well in school is not enough
+He expected a toxic environment but thought he would get by through work and intelligence. The Leadership Principles are taken very seriously; you have to adapt to them and arrive with the right expectations, and master the soft skills he had neglected.
+#835 | NeetCode | criterion | LLUldqkvS6g 4:28 | At Amazon, the Leadership Principles are applied for real
+You do not need to be born a certain way to succeed, but you have to adapt to these principles by arriving with the right expectations.
+#837 | Steve Huynh | opinion | LLUldqkvS6g 5:34 | At Amazon, some teams throw a beginner into the deep end: sink or swim
+Steve thinks the chosen principles lead teams to load up a junior and replace them if they sink. Having been on the good side of the performance curve, he admits it is easy for him to downplay this damage, and says he is torn because he believes the company would be less successful with fewer principles.
+#838 | Steve Huynh | opinion | LLUldqkvS6g 6:09 | Steve is torn: an Amazon culture with systemic problems but tied to its success
+He considers the systematic problems real and thinks the company would be less successful with fewer principles. AWS and same-day delivery have a human price.
+#850 | NeetCode | opinion | LLUldqkvS6g 23:23 | Big company: polishing and reversals; small project: you deploy fast
+At Google, he spent weeks on work that never went to production because of a change of direction. At Amazon, he liked the "just do it" spirit more, with design and unit tests; he does not write any for his simple projects.
+#877 | Steve Yegge | anecdote | MFsYKQdcdz0 8:45 | The TPM role at Amazon: coordinating and challenging the "we can't"
+Before the two pizza teams, Amazon used very technical TPMs with leadership to push already overloaded teams in the same direction and take apart false impossibilities. Yegge thus led the migration from a two-tier architecture to an n-tier architecture, with 400 customer service tools to fix.
+#879 | Steve Yegge | opinion | MFsYKQdcdz0 11:01 | Amazon imposed untenable deadlines, Google paid for impact
+Amazon set very tight deadlines, launched fast then iterated on what was slightly off. Google promised a lot of money for strong impact and provided the infrastructure, but did not know what to build.
+#925 | Steve Huynh | figure | MrjbQfLX5bI 2:46 | An excellent manager in place of a very bad one is worth one more employee
+According to the study "The Value of Bosses" (nearly 24,000 employees, 2006-2010), replacing a boss from the weakest 10% with one from the best 10% is equivalent to adding one person to a team of nine. The worst bosses leave more than twice as often, well-managed employees stay longer, and the effect is stronger on the best ones.
+#926 | Steve Huynh | opinion | MrjbQfLX5bI 4:24 | Only retention is correlated with manager survey scores
+According to a cited study, subjective evaluations of managers are not correlated with productivity (revenue increases, promotions, patents), only with retention. Nobody knows what a good boss concretely does: what pleases one person is micromanagement to another, and protecting your team can raise the scores but lower effectiveness.
+#1013 | Uncertain | anecdote | PdM0CGAGkbE 0:00 (clip from AJq-bo9tSCs) | The AWS ops meeting, estimated at 45,000 dollars an hour
+His best meeting at Amazon: about 200 people (Charlie Bell, sometimes Jassy, all distinguished, senior principals, principals and L7 managers) reviewed incidents from all of AWS. The person estimated its hourly cost at about 45,000 dollars.
+#1014 | Uncertain | anecdote | PdM0CGAGkbE 0:38 (clip from AJq-bo9tSCs) | The AWS wheel: presenting your operations in front of all of leadership
+All the AWS development teams were loaded into a wheel; if it landed on yours, it was your turn to present and you had to be ready. Without technical mastery, you would get torn apart.
+#1152 | David Markley | opinion | RhGbvprFzGw 45:39 | Cutting the bottom of a good team is rolling the dice again
+In a stable, high-performing team, you remove someone who meets expectations to hire a stranger who will have to adapt to Amazon's culture, where many fail, even with a demanding hiring process.
+#1153 | David Markley | opinion | RhGbvprFzGw 46:11 | Forced ranking with 10% exits: brutal but effective at large scale
+Amazon targets an "unregretted" attrition by level and role. It worked in strong growth, less so in a stable or shrinking team, where one bad quarter is enough to fall to the bottom. David does not like it, considers the 10% arbitrary, but acknowledges that it prevents keeping stagnating juniors for 10 years.
+#1210 | Michael Novati | anecdote | S9ioPP-n-iI 3:22 | At Facebook, strong values justified a lot of behaviors
+Having impact, moving fast, being bold and considering that nothing is someone else's problem were principles that were really applied. Atypical behavior was defensible if it served these values.
+#1232 | Steve Huynh | opinion | S9ioPP-n-iI 37:04 | Amazon's COEs and post-mortems turn big incidents into collective learning
+A COE (correction of errors) is Amazon's post-incident analysis. A big screwup generally requires failures on multiple layers, like the aligned holes of Swiss cheese. Each major COE raised the collective level, provided you have this culture.
+#1247 | Michael Novati | opinion | S9ioPP-n-iI 56:26 | Companies prefer their best engineers to stay discreet
+A few engineers create so much more value than they cost that they fund the margin for error and the projects of others. The employer wants them satisfied, busy and not very visible; speaking in public often requires permission.
+#1331 | Guest (name unknown) | opinion | VQKsAlVVRyE 0:00 (clip from DF5M5CJi9sM) | AI as cover for financial layoffs
+A parallel is drawn with 2007-2008, when companies were suspected of invoking the economy to push up the stock price. Today, AI would play that role: announcing layoffs makes the stock climb.
+#1332 | Guest (name unknown) | opinion | VQKsAlVVRyE 0:33 (clip from DF5M5CJi9sM) | Layoffs also serve to remove low performers
+Beyond the stock market effect, waves of layoffs serve as cover to part ways with low performers who are difficult to fire otherwise.
+#1411 | Sundas Khalid | anecdote | XvtuW0UN4aA 20:34 | At Amazon, an external "bar raiser" approved Weblab experiments
+She was a bar raiser for the Weblab program and trained many others. As in interviews, it is a person from outside the team, who gains nothing from the launch, who examines and approves the experiment to ensure guardrails.
+#1425 | Sundas Khalid | figure | XvtuW0UN4aA 37:52 | A majority of women in college, but still very few in tech
+According to her son, women are about 54% of college students, while her daughter in computer science is one of the few in her class. The imbalance stems from problems at several levels, not just one.
+#1429 | Sundas Khalid | opinion | XvtuW0UN4aA 42:50 | The real warning sign: women leave tech while men stay
+She would be disappointed if passionate young women like her daughter ended up leaving: if they leave and men do not, something specific to their experience is at play. The problem is hard, otherwise it would be solved.
+#1443 | Dave Anderson (name inferred) | example | ZjwmnXzfKHs 0:00 (clip from AJq-bo9tSCs) | Promotion at Facebook: 45 seconds, versus dozens of hours of document at Amazon
+In a review meeting at Facebook, a manager proposes a promotion, two people ask quick questions, it is approved. The person telling the story, coming from Amazon where a document costs dozens of hours, was stunned by the absence of a formal process.
+#1447 | Steve Huynh | figure | _HUqK9LaP0w 0:42 | Tech companies quietly manage out 5 to 20% of their workforce every year
+With AI automating on top of that, performance review becomes a question of job security and not only of progression. He has seen very good engineers stay stuck at senior for years then leave, for lack of knowing the rules (said in a video that promotes his program).
+#1467 | Carlos Arguelles | anecdote | _ToZs0OVAUs 8:18 | After the outage, his director asked how to avoid it in the future
+A mere SDE2, Carlos thought he was going to be fired. The director questioned him for 20 minutes to understand, then asked how to keep it from happening again (8:51). This is Amazon's culture of learning from mistakes.
+#1473 | Carlos Arguelles | opinion | _ToZs0OVAUs 17:06 | Google monorepo versus Amazon micro repos: two testing cultures
+Google has 120,000 engineers on a single repository with no branches, which requires excellent tests before merging. Amazon uses version sets, with a blast radius limited to the team, hence some complacency. Carlos wants to bring tests closer to the development loop, while staying efficient because it is expensive.
+#1495 | Carlos Arguelles | anecdote | _ToZs0OVAUs 46:17 | Microsoft in the 90s targeted competitors, Amazon starts from the customer
+Ballmer would shout that Sun and Netscape had to be destroyed; at Amazon in 2009, a neighbor looked at him like he was crazy when he asked who to destroy. Working for the customer freed and motivated him; according to him, Google starts rather from the technology.
+#1642 | Steve Huynh | figure | e2hf--WnJ-Y 3:16 | At Amazon, about 6% "unregretted" annual departures, turned into a hard target
+Stack ranking, inherited from Jack Welch at GE in the 80s, removes the lowest performers; at Amazon it was around 6% per year, called "unregretted attrition". In the era of free money, it was a soft target and those 6% were backfilled, so staying in the middle was enough. Since the pandemic, the target is hard, the backfill has stopped, and layoffs come on top.
+#1647 | Steve Huynh | anecdote | e2hf--WnJ-Y 7:08 | In calibration, the decision is made without you and under pressure
+Calibration meetings last about three days, spent examining both ends of the distribution under time pressure. Steve, a principal without being a manager, helped the managers clarify expectations by level, and had to leave when his turn came. The distribution is imposed: if a manager rates their whole team high, weak ones still have to be found elsewhere and every name has to be defended. In those rooms, simplicity wins.
+#1718 | Chris Brown | opinion | frqiUkjxAOE 1:05 | According to a former senior principal, Amazon has moved to "day two"
+Chris Brown, who recently left after being a senior principal, believes Amazon has become a very different company: almost everything takes a lot longer. He observes a new stratification between managers and very senior IC engineers, which did not exist before. He is unsure of the cause, perhaps the arrival of outside executives less steeped in the Leadership Principles.
+#1719 | Chris Brown | opinion | frqiUkjxAOE 1:38 | A new separation has formed between managers and very senior ICs at Amazon
+Chris thinks he sees a form of striation that did not exist before between managers and the principal engineer community. Steve recalls that in the past, senior VPs used to tell principals that their door was always open to tell them everything.
+#1720 | Chris Brown | opinion | frqiUkjxAOE 3:16 | Engineering culture holds up better at AWS than elsewhere at Amazon
+At AWS, what is being sold is packaged engineering, so engineers still carry a lot of weight. In a good part of the rest of the company, that weight has shifted. According to him, the AWS culture reflects the leaders who have been there for a very long time.
+#1721 | Chris Brown | anecdote | frqiUkjxAOE 4:23 | Jeff Bezos demanding an ultra simple S3 API
+Steve recounts that Bezos had rejected an overly complicated API proposed by the S3 engineers: get object, put object, redundant and fast, without the complexity showing through. Chris believes Jassy does not do this, but that some leaders around him, like Peter DeSantis, do.
+#1722 | Chris Brown | anecdote | frqiUkjxAOE 6:01 | Months of approvals cause an opportunity to be lost
+A large manufacturing partner abroad went bankrupt and Chris pushed to hire its former employees right away to keep the knowledge and continue producing. The decision went through so many levels, organizations, lawyers and product teams that by the time it came to deciding, the only thing left was to say no. According to him, the old Amazon would have hired first and cleaned up the problems afterwards.
+#1723 | Chris Brown | anecdote | frqiUkjxAOE 8:16 | The origin of AWS as a resale of excess capacity is a myth
+Chris, founder of EC2, states that on the contrary everyone was fighting to get capacity, because everything went to production. One of the starting ideas was to build a more flexible infrastructure for testing. Very early on, someone judged that the tool was good enough to be sold externally.
+#1724 | Chris Brown | anecdote | frqiUkjxAOE 11:32 | The first five EC2 racks wired by hand
+Chris himself wired and installed the first five racks of EC2 servers in an IAD data center. Steve adds that when he started in 2006, production services were running on computers sitting under desks.
+#1738 | Steve Huynh | example | frqiUkjxAOE 27:28 | Amazon's COE: a blameless postmortem that turns failure into a fix
+The COE (Correction of Error) aims for a blameless culture of failure. Steve cites Carlos, a senior principal, then an SDET, who had forgotten to load test a service that went down on a Black Friday: instead of being fired, he was asked how to keep it from happening again, and every service now has a load test by default. The Prime Day outages around 2018-2019 generated about 30 COEs and major decoupling efforts that would never have been prioritized otherwise.
+#1740 | Chris Brown | opinion | frqiUkjxAOE 29:08 | The COE risks becoming a checkbox, or even a punishment
+Chris observes that some teams are now reluctant to write COEs for lack of time, even though it is often this lack of time that causes the outages. The process loses its purpose of blameless learning and becomes a formality with no value. Steve adds that it can also serve as punishment.
+#1758 | Chris Brown | anecdote | frqiUkjxAOE 55:29 | Jeff Bezos demands a 1 dollar lidar for the Scout robot
+The team was considering building its own lidar to go from thousands to hundreds of dollars. Jeff Bezos replied that at the target cost for the robot, the sensor had to cost on the order of a dollar, which was physically impossible when up against a human delivering from a van.
+#1777 | Tuomas Artman | anecdote | g8iO2Z-oJDY 15:34 | At Confluent, the arrival of titles changed behavior
+According to the account of his former manager at Uber, who became head of engineering at Confluent, nobody had a title and everyone worked for the product. Line managers were asking for titles, which he ended up introducing at around 500 engineers. The very same day, people disputed their level and started working for their title.
+#1778 | Tuomas Artman | example | g8iO2Z-oJDY 16:41 | Linear has no promotion game: almost everyone is staff
+About 90% of the engineers there are staff, except a few recent graduates, and everyone is treated simply as an engineer. He entirely rejects the game of titles and promotions.
+#1781 | Tuomas Artman | opinion | g8iO2Z-oJDY 19:25 | Levels become inevitable with thousands of engineers
+Managing 4,000 engineers fairly one by one is very difficult, hence levels with boundaries and lists of criteria; even Netflix reintroduced them. Linear still differentiates the best contributors, through compensation.
+#1784 | Tuomas Artman | example | g8iO2Z-oJDY 22:12 | Organizing the company so that the contributors' work comes first
+At Linear, the product team of 65 people has only three managers, who still contribute; the CEO himself redoes the design. He expects to have to hire more managers one day, but is delaying that moment.
+#1809 | Steve Huynh | method | gUKW-X-If9g 0:00 (clip from 67SDQQipZJc) | Layoffs work like a recursive algorithm
+Starting from the top, each leader sorts their direct teams into three groups: subtree entirely spared, subtree entirely eliminated, or finer cuts. For the third, the process starts again at the level below down to the individual contributors, who end up on the kept or laid off list.
+#1810 | Steve Huynh | advice | gUKW-X-If9g 0:39 (clip from 67SDQQipZJc) | Know which group you are in before a layoff
+In the first group, you have to stay in it; in the second, nothing could have saved you; in the third, where some stay and others do not, there are actions to improve your chances.
+#1896 | NeetCode | anecdote | gyuHsSejrXs 0:00 (clip from LLUldqkvS6g) | Loving problems more than programming
+The guest, who runs the NeetCode site, says he likes problems more than programming: with no money constraint, he would study math or physics. LeetCode brings him closer to theoretical computer science, while building a basic web application interests him less.
+#1897 | NeetCode | method | gyuHsSejrXs 0:00 (clip from LLUldqkvS6g) | On your own product: ship fast, clean up afterwards
+On his own app, there is very little bureaucracy. The approach is to deploy as fast as possible, get it working, then afterwards clean up what was left rough.
+#1972 | Arjay McCandless | opinion | hOYzvUQKq8s 1:28:25 | Incumbent software vendors cannot change abruptly and risk getting crushed
+Long-standing trust and data are moats, but Apple cannot overhaul Siri for its whole user base, nor can Adobe replace the Photoshop shortcuts with a chat. They will have to embrace the technology or be overtaken by AI-native competitors.
+#2071 | Chris Brown (name inferred) | opinion | jFDAHBH1JRo 0:00 (clip from frqiUkjxAOE) | Amazon has moved to "Day Two" according to a former senior principal
+Asked after leaving a senior principal position, the guest answers yes. According to him, the company has changed a lot: almost everything takes much more time, and a new stratification has appeared between senior technical people and managers.
+#2073 | Steve Huynh | opinion | jSleBySk9sI 1:37 | The company adds work until you push back
+The company is a profit-maximizing machine: it neither loves you nor hates you, and its algorithm adds load as long as you do not say no. He cites Ethan Evans, a former Amazon VP: it is not mean, it is business. By default neither your manager nor the company cares about your trajectory, so managing it is up to you.
+#2219 | Steve Huynh | opinion | lbhnKnzb3I4 1:05 | The logic of stack ranking and exit quotas
+The performance of a large population is assumed to follow roughly a normal distribution and the company seeks to move out the bottom of the distribution: out of 20 people, alongside a star there is probably one who is struggling and is not in the right place. This exists where he works (Meta); he explains it without defending it.
+#2504 | Demetri Spanos | example | rMi8-c1T0Ao 55:04 | Epic announces a big "AI first" project with no going back
+Tim Sweeney reportedly said (quoted from memory) that hand-written code is over at Epic for this project with Disney: if there is a problem, you find a solution with AI instead of going back to the old method. Demetri sees it as a milestone in adoption by a large creative company.
+#2525 | Demetri Spanos | opinion | rMi8-c1T0Ao 1:12:10 | Apple may be waiting for a winner before choosing its AI partner
+As with search and Google. He says he does not know if it is true, and notes that nobody dominates AI yet the way Google dominated search.
+#2591 | Steve Huynh | opinion | suZ2Gt6i8do 59:33 | Some leadership teams track tokens consumed per developer
+He has heard that in all the big tech companies, dashboards measure the tokens burned and that those who do not get on board are spotted. You can cheat by asking the AI to produce plausible fake pull requests, hence a race of work about work.
+#2593 | Steve Huynh | figure | suZ2Gt6i8do 1:01:12 | Jensen Huang: a 500,000 dollar engineer should spend 250,000 in tokens
+He relays this remark from the head of Nvidia, who is biased since he sells the hardware, and thinks that CTOs reason this way: everyone tells them to do more with AI, which is very expensive.
+#2594 | Steve Huynh | anecdote | suZ2Gt6i8do 1:01:45 | At a hyperscaler, the internal cloud bill is nearly unlimited, for useful usage
+At Amazon, developers have practically an uncapped AWS bill as long as it is productive. He believes a few people were fired for mining cryptocurrencies on these instances.
+#2595 | Steve Huynh | opinion | suZ2Gt6i8do 1:03:23 | Tokens are a new cost line that will have to be justified
+It comes on top of salary, benefits, offices, cloud and software, with a price that is perhaps subsidized today. At between 5 and 50% of the cost of a developer depending on the assumptions, management will eventually demand the corresponding productivity gain.
+#2603 | Steve Huynh | criterion | suZ2Gt6i8do 1:12:47 | The share of code written by AI measures nothing
+Companies announce 10 or 16% of generated code; what counts is real productivity, visible in the product: does Uber do more Uber, Amazon more Amazon?
+#2807 | Steve Huynh | opinion | zSEgcrsrgUk 13:26 | Why Amazon succeeds and has a reputation for being stressful
+According to Steve, ownership, bias for action, customer obsession and working backwards are the core from which the other Leadership Principles flow. The intensity comes from people who pursue their goals without accepting "good enough". Understanding this helps in interviews, in reviews and in promotions.

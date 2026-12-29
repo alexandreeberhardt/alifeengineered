@@ -1,0 +1,149 @@
+{
+ "subtopics": [
+  {
+   "title": "Why the network matters",
+   "entries": [
+    {
+     "ids": [
+      561,
+      1568
+     ],
+     "title": "The network is underestimated by technical people: who knows you counts a lot",
+     "detail": "\"It's not what you know but who you know\" is very true and annoys technical profiles; Ethan took a long time to admit it. The right people open doors for those they like and trust, rather than for the smartest or most brilliant person they don't know. Steve adds that strengthening your network with as much effort as the rest would have much greater leverage."
+    },
+    225,
+    2373,
+    2375,
+    2421,
+    498,
+    1701,
+    1685
+   ]
+  },
+  {
+   "title": "Getting referrals, leads and information",
+   "entries": [
+    {
+     "ids": [
+      56,
+      1905
+     ],
+     "title": "Getting a referral through your contacts: advice first, referral second",
+     "detail": "Look for your connections at the company and ask for a referral. On LinkedIn, search for the company's employees, look at mutual connections and ask the mutual person for an introduction. Even without knowing anyone, contact engineers on the hiring team, take a sincere interest in their challenges. Don't demand the referral right away: ask what the team is working on, what it is looking for, how to prepare, the stack, the process; at the end, ask whether they would be willing to refer you. At worst they ignore you; most accept, especially since there is often a bonus for them, and they follow your application."
+    },
+    {
+     "ids": [
+      1714,
+      2528,
+      2740
+     ],
+     "title": "Everyone has a network: say what you're looking for and maintain your connections, including outside tech",
+     "detail": "Networking is not begging everyone for a job but keeping solid connections with the people you know. Explain to family and friends the role you're aiming for: an uncle who knows nothing about computing may know a lot of people (for example at his church) and pass the word along. Contact college or bootcamp classmates for advice, leads and referrals; there is nothing strange about asking, and those who can help will, because the roles may be reversed. Give too: help someone code, introduce two people."
+    },
+    2716,
+    2714,
+    2725,
+    621,
+    1671,
+    1246
+   ]
+  },
+  {
+   "title": "Creating and maintaining connections",
+   "entries": [
+    {
+     "ids": [
+      579,
+      2474
+     ],
+     "title": "Maintain your friendships and contacts, for example with a birthday meme",
+     "detail": "Making friends gets harder with age: you have to make an effort to create them and keep the connections, with at least one conversation a year, a birthday message or a meme. A birthday is a natural moment to maintain a relationship; instead of a boring message, send a meme, because humor creates a stronger bond."
+    },
+    1182,
+    1433,
+    {
+     "ids": [
+      1278,
+      2374
+     ],
+     "title": "Three messages a day: a person you admire, a senior at a target company, a peer",
+     "detail": "15 minutes every day (every morning). 1) To someone you admire, without expecting a reply, saying what you admire and why, and suggest a coffee (the CEO of HackerRank replied). 2) To a senior engineer or manager at a target company, explaining why you deserve an internship. 3) To a peer, with a reciprocal offer to connect each other with recruiters (introducing your Meta recruiter in exchange for the Google one). This third type had the most impact: peers reply the most and then scatter everywhere."
+    },
+    791,
+    1036,
+    871,
+    1534,
+    789,
+    1813
+   ]
+  },
+  {
+   "title": "Online presence, communities and visibility",
+   "entries": [
+    {
+     "ids": [
+      868,
+      2352,
+      2353
+     ],
+     "title": "Have an online presence before you need it: at least one post a week",
+     "detail": "Even without wanting to become an influencer: you can't reappear on LinkedIn only when you're looking for a job, write to contacts you lost touch with six years ago and hope for a reply. At a minimum, publish once a week, five minutes (on the weekend for example). LinkedIn is the simplest (text, scheduling). Topics: what you're working on, an interesting article summarized or shared, a project (with nothing confidential, if need be only the skills learned). People know what you do and opportunities arrive in private messages."
+    },
+    1248,
+    1909,
+    2354,
+    587,
+    {
+     "ids": [
+      867,
+      2768
+     ],
+     "title": "Follow Twitter to see tech news arrive first, filtering out the noise",
+     "detail": "After years of not understanding Twitter, NeetCode sees in it a raw space where, once the spam is filtered, you follow tech debates. Big news and major industry events sometimes come out there before the Wall Street Journal or the New York Times. Steve adds that you have to accept being the filter and be wary of Grok's hallucinations."
+    },
+    866,
+    1403,
+    349
+   ]
+  },
+  {
+   "title": "Choosing whom to take advice from",
+   "entries": [
+    {
+     "ids": [
+      1038,
+      1340
+     ],
+     "title": "Take advice and look for a mentor one or two steps above you",
+     "detail": "To judge a piece of advice, look at the context: who gives it and how. Ideally, the person is one or two career progressions further along than you. The distribution of levels is a very flat pyramid: three steps above or more, people are rare, busy and in high demand. Aim for the next level without skipping steps: a junior works at becoming mid-level, not senior. A mentor can even be at the same level as you; writing to a distinguished engineer is premature and a bit disrespectful. Steve applies the test to himself: principal engineer at Amazon, his advice is valid for someone in tech who is aiming for senior, staff or principal, not for becoming an actor."
+    },
+    1977,
+    1978,
+    1976,
+    1039,
+    775,
+    569
+   ]
+  },
+  {
+   "title": "Working with a mentor, a coach or a sponsor",
+   "entries": [
+    {
+     "ids": [
+      1341,
+      1348
+     ],
+     "title": "Distinguish sponsor, coach and mentor",
+     "detail": "The sponsor uses their authority to create opportunities (getting you into a training program). The coach assesses where you are and proposes a tailored action plan (for example: learning to design large-scale systems). With a mentor, it is the mentee who arrives with a specific topic, and the mentor tells how they did it in a similar situation. \"I'm not getting promoted, do something\" calls for a sponsor; \"I don't know why\" a coach; \"I need to become a better team lead\" a mentor. Prolonged mentorship can turn into coaching, but it is the mentee who provides the starting point."
+    },
+    1343,
+    1342,
+    1344,
+    1345,
+    1346,
+    1352,
+    2093
+   ]
+  }
+ ]
+}

@@ -1,0 +1,360 @@
+{
+ "subtopics": [
+  {
+   "title": "Learning to learn: speed of acquisition before accumulated knowledge",
+   "entries": [
+    {
+     "ids": [
+      784,
+      2540
+     ],
+     "title": "It is not what you know that counts, but how fast you learn",
+     "detail": "High-potential profiles do not know everything: they choose very selectively what they aim for, then put all their energy into ramping up fast. Steve has learned about twenty languages and frameworks since he started at Amazon, when the company ran mostly on Perl. Faced with a gap, admit that you don't know, then show how fast you close it."
+    },
+    2751,
+    563,
+    573,
+    1479,
+    2053,
+    1281,
+    1279,
+    1280,
+    1656
+   ]
+  },
+  {
+   "title": "Effort, difficulty and directed curiosity",
+   "entries": [
+    595,
+    596,
+    601,
+    603,
+    578,
+    1307,
+    598,
+    2369,
+    597
+   ]
+  },
+  {
+   "title": "Continuing to learn and staying up to date once on the job",
+   "entries": [
+    {
+     "ids": [
+      2042,
+      2381
+     ],
+     "title": "The monthly test: what can I do this month that I couldn't do last month?",
+     "detail": "This monthly question detects stagnation early: waiting for a missed promotion is a very late indicator, you have already lost at least a year. If for a few months you do not have a good answer, you are no longer growing, even if you do the same things faster. Two ways out: look with your manager for assignments that stretch you, or gain a completely different experience, without necessarily changing companies (2:12). The period needs to be shortened further as AI makes the tools evolve."
+    },
+    2043,
+    206,
+    {
+     "ids": [
+      53,
+      1908
+     ],
+     "title": "Become an expert through the release notes of a technology you use",
+     "detail": "Watch the release notes of the technologies you use: when a major feature comes out, nobody is an expert, there are no best practices or documentation. Examples: React Server Components, Postgres JSON path operators, Redis client-side caching. Dive in right away while others wait for tutorials. Spot a little-known feature even if you don't understand everything, learn it up to implementing it in a small project, handle the edge cases, then publish an article or a video. Depth is found where there are no more tutorials."
+    },
+    1030,
+    2224,
+    316,
+    285,
+    287,
+    1890,
+    1029,
+    556,
+    355,
+    1681
+   ]
+  },
+  {
+   "title": "Joining a new team: sorting what you learn",
+   "entries": [
+    {
+     "ids": [
+      59,
+      60,
+      1657,
+      2238
+     ],
+     "title": "Sort every piece of information as it arrives into four buckets: facts, procedures, concepts, questions",
+     "detail": "A method for ramping up very fast: create four headings in your notes. Facts (the what: teams, key systems, stakeholders), to memorize, summarizing aggressively with an LLM. Procedures (the how: SOPs, build and deployment steps), learned by doing under supervision. Concepts (the ideas and their links), to understand. Questions, which reveal what you assume you know and what you don't know. Sort each piece of information the moment it arrives (meeting, reading, training), because the brain organizes poorly after the fact: this framework given from the start noticeably speeds up onboarding, even without doing anything else. Not all knowledge is treated the same way. When in doubt, put it in questions. Preferable to reading the documentation from the first page to the last."
+    },
+    1658,
+    96,
+    2250,
+    2068,
+    581,
+    2240,
+    2136
+   ]
+  },
+  {
+   "title": "Learning from experts: diagrams, questions and guided practice",
+   "entries": [
+    {
+     "ids": [
+      1661,
+      1663,
+      1007,
+      2241,
+      2249
+     ],
+     "title": "Draw your mental model and have an expert correct it",
+     "detail": "On Excalidraw or paper, place the central concept in the middle, draw the components and label the links (sends data to, depends on, triggers, enables, is a type of). 12 boxes at most: beyond that you drown in details, group them into more abstract boxes. Start with your own boxes, even incomplete, because the expert does not know what you know. Instead of a list of questions or asking to have things explained to you, say: \"Here is my high-level understanding of how it fits together, where am I wrong, what's missing?\", then hand them the pen. Experts love correcting a diagram and hate creating one from scratch: errors and gaps show up immediately, about 10 times faster than an explanation from scratch. Aim for the five key components and their links before memorizing what you can look up: you ramp up in hours rather than weeks."
+    },
+    1008,
+    {
+     "ids": [
+      1659,
+      2239,
+      2745,
+      2746
+     ],
+     "title": "Learn procedures by executing them in front of someone experienced, not by reading them",
+     "detail": "Reading SOPs, runbooks, build and deployment while waiting to be ready is a trap: at Amazon, Steve saw new hires disappear for weeks into hundreds of pages and still not be ready. Ask to watch the next run, or better: \"Can I drive while you watch?\". The person who never had time suddenly finds some, and every minute spent training you will save them some. By practicing with someone alongside, you ask all your questions, you learn what to watch out for or what to ignore, you get what is not written down and you fix the documentation on the spot. For on-call, shadow the person on duty rather than reading all the procedures."
+    },
+    {
+     "ids": [
+      1660,
+      2244
+     ],
+     "title": "Join the on-call rotation early with a safety net",
+     "detail": "New hires avoid on-call because they don't feel ready, even though it relieves the team. From the second week, ask to shadow on-call: a week of observation, then secondary on-call, paged only if the primary can't manage, or with the option to call if you can't do it. Steve would respond to such a request with enthusiasm. Those who wanted 6 months of reading before on-call ramped up more slowly than those who joined it early: the possibility of being paged forces you to learn the critical systems and frequent problems from real incidents."
+    },
+    {
+     "ids": [
+      2039,
+      2124,
+      2139
+     ],
+     "title": "Ask beginner questions early, without being afraid of showing your ignorance",
+     "detail": "Some of the best engineers Steve knows refuse to move forward until they have understood the concepts and context. Asking in a meeting, especially at the beginning, may seem to betray your ignorance, but it is better to build the foundation early than to reveal late that you don't know the fundamentals. The team wants you to succeed: it expects the new person to grow enough to pay back the time invested, helping with ramp-up is rewarded by employers, and many remember having been beginners; but everyone only wins if you ask. The new person has a free pass for \"dumb\" questions, which sometimes have an unexpected and significant effect on the team's direction. Since you will often be new, it is better to learn to question well."
+    },
+    2125,
+    2126,
+    2127,
+    1001,
+    {
+     "ids": [
+      1664,
+      2248
+     ],
+     "title": "Keep a document of questions and never delete them",
+     "detail": "Keep the list in four sections: answerable on your own, to research, to ask someone, with no known answer; questions move down as you learn. Never delete them, mark them answered. The list traces your progress (from \"what does this API do?\" to \"how does it handle rate limiting on Black Friday?\"), surfaces patterns, serves to welcome and onboard the next newcomer and gives the best framework for a document or a presentation."
+    },
+    {
+     "ids": [
+      1665,
+      2247
+     ],
+     "title": "Your questions measure your learning: you are no longer the new person when the expert is also looking for the answer",
+     "detail": "The quality of questions evolves: from \"what does this system do?\" to \"why this architecture? what happens if this component goes down?\". Keep a list of everything that comes up, even silly things. When a question makes the experts say they are trying to answer it themselves, you are at the frontier of the team's knowledge and up to speed. Most people know their slice well and move forward with partial information, hence the possibility of catching up with them fast."
+    },
+    2627,
+    2040,
+    422,
+    2264,
+    2266
+   ]
+  },
+  {
+   "title": "Learning by doing: projects, short loops and hands-on experience",
+   "entries": [
+    1455,
+    2246,
+    2243,
+    1357,
+    1988,
+    2342,
+    2358,
+    2360,
+    2361,
+    2024,
+    810,
+    2415,
+    1967,
+    2251,
+    255,
+    1745,
+    2385,
+    2253,
+    241
+   ]
+  },
+  {
+   "title": "Getting started in programming: languages, basics and habits",
+   "entries": [
+    1450,
+    2379,
+    1453,
+    1454,
+    1456,
+    1451,
+    2064,
+    2362,
+    857,
+    858,
+    {
+     "ids": [
+      1814,
+      870
+     ],
+     "title": "Breaking through requires working and showing it, and someone giving you a chance",
+     "detail": "Success has two sides. A few people are so exceptional that they force their way in (Muratori does not count himself among them). The others must work a lot and show that they practice a lot, so that people believe they deserve a chance, then cross paths with a more experienced person who decides to give it: so there is a real element of luck. Muratori himself got an internship at Microsoft in high school thanks to someone from his town, then went to work with the people he met there instead of going to university."
+    },
+    {
+     "ids": [
+      1816,
+      163
+     ],
+     "title": "Beginner or career changer: stay pleasant, let your passion show and make yourself visible",
+     "detail": "Muratori says he does not know how to decide between bootcamp, self-teaching and degree. His only advice: be pleasant and easy to approach, avoid what puts off those who could give you a chance, let your passion speak, publish things, stream while coding, participate, because otherwise nobody has a way to find you. The possible surface of exposure has never been so large and nobody needs to ask permission."
+    },
+    {
+     "ids": [
+      1817,
+      164
+     ],
+     "title": "Free tools and knowledge: produce to increase your surface area of luck in the \"lottery\"",
+     "detail": "The lottery is not totally random. With a computer or a phone, free tools and YouTube, resources that did not exist before are accessible almost everywhere, even in very poor regions. You can stream without asking permission. Whatever the motivation, you can let yourself be carried by curiosity and simply make something to get noticed."
+    },
+    1822,
+    1845,
+    2609
+   ]
+  },
+  {
+   "title": "Degree, bootcamp, self-teaching and career paths",
+   "entries": [
+    314,
+    1449,
+    1767,
+    {
+     "ids": [
+      825,
+      2109
+     ],
+     "title": "A computer science degree is still a good idea",
+     "detail": "Insiders (Stanford, Harvard) know that the computer science degree matters enormously, while the media announce the end of computer science and discourage those who are already outside the bubble. Aneesh considers this a mistake: AI is just a new level of abstraction."
+    },
+    2371,
+    2372,
+    1221,
+    1225,
+    1226,
+    2365,
+    852,
+    756,
+    912,
+    153,
+    {
+     "ids": [
+      1400,
+      1401
+     ],
+     "title": "Sundas: learning English with Friends, then preparing for the TOEFL with a baby",
+     "detail": "English as a second language: she did not speak English when she arrived and learned it by watching shows like Friends, which according to her explains why she has little accent (some words still give her trouble, like Massachusetts). First step: she prepared for the TOEFL while recovering and taking care of her baby, then started at community college when her son was eight months old."
+    },
+    1766,
+    1811,
+    1812,
+    2383,
+    2384,
+    2366,
+    {
+     "ids": [
+      2535,
+      1336
+     ],
+     "title": "Newspaper carrier at 12: his first lesson in ownership",
+     "detail": "Steve delivered 40 newspapers before 7 a.m. in Seattle. On rainy days, he took about five extra minutes to bag them and set them on the doormat, facing up. Two weeks after he left, customers were complaining that the replacement was leaving papers soaked or scattered (thrown into the bushes), and some refused to pay."
+    },
+    1337,
+    2539
+   ]
+  },
+  {
+   "title": "Learning in the age of AI: fundamentals and durable skills",
+   "entries": [
+    {
+     "ids": [
+      502,
+      1015,
+      1016
+     ],
+     "title": "Keep knowing how to write quality code by hand while using AI",
+     "detail": "Demetri Spanos follows about seven engineers in their early twenties who care about knowing how to write good code by hand, which he presents as a personal preference and not an obligation; he recommends it, with some apparent success, even if the role of this skill in the industry is changing. At work, however, they already do about 70 to 80% with AI and 20 to 30% human review and touch-ups, an AI share that will probably only go up. Ten years ago (in 2016) he could say with confidence to invest in Go or Rust; it is harder today, and the only certainty is that you cannot ignore AI."
+    },
+    371,
+    503,
+    {
+     "ids": [
+      894,
+      21
+     ],
+     "title": "Students must learn engineering, not just code, and early",
+     "detail": "Computer science education will move from code to engineering: judgment about the modularity, decoupling and resilience of a system, which used to be acquired by becoming a senior, must be learned from the start. Students and new grads can lean on AI to learn it, because you become the lead of a team of agents, without half the human headaches."
+    },
+    893,
+    854,
+    856,
+    1193,
+    1192,
+    1733,
+    1734,
+    2477,
+    2478,
+    {
+     "ids": [
+      797,
+      1347
+     ],
+     "title": "Try all the new AI products, with a personal project as an exploration chassis",
+     "detail": "Number one advice to beginners: try all the major new products and models, obsess over them, to build your own intuition from primary sources. If you had to do only one thing, it would be that one. Aneesh maintains personal products and applications mainly to have a support (chassis) on which to test new technologies. Even a still unsophisticated use is worth it."
+    },
+    1966,
+    887,
+    984,
+    2562,
+    2519,
+    2520,
+    472,
+    2492
+   ]
+  },
+  {
+   "title": "Training juniors: mentoring, apprenticeship and sharing experience",
+   "entries": [
+    {
+     "ids": [
+      2516,
+      2517
+     ],
+     "title": "Apprenticeship is the fastest way to train highly skilled people, because technique alone sets people apart less and less",
+     "detail": "Demetri Spanos has been advocating apprenticeship-style learning for years. Transmission through personal mentoring has always mattered and will matter more, because at the beginner level technical skills differentiate less and less. Limits: you have to be able to pay for it and have seniors whose temperament can bear the friction of having apprentices around them."
+    },
+    2512,
+    2515,
+    1230,
+    1231,
+    2499,
+    253
+   ]
+  },
+  {
+   "title": "Advice and coaches: choosing, testing, applying",
+   "entries": [
+    1041,
+    1042,
+    1043,
+    1998,
+    2092,
+    1540,
+    1542
+   ]
+  }
+ ]
+}

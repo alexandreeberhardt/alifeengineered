@@ -1,0 +1,344 @@
+{
+ "subtopics": [
+  {
+   "title": "What a promotion rewards and why it is rare",
+   "entries": [
+    {
+     "ids": [
+      191,
+      1432,
+      2105
+     ],
+     "title": "People who already operate at the next level get promoted, not those who excel at their own level",
+     "detail": "A promotion rewards evidence of the next level, not performance at the current level: people often stay stuck at the intermediate level because what got them there is no longer enough. Tech companies are cautious in order to avoid the Peter principle (tech is \"anti Peter principle\"): there is no demotion there, only the performance improvement plan or being fired. So they require working for a while at the next level before considering promotion, with several pieces of evidence of a broader scope; you have to clearly demonstrate the traits of the next level, even with gaps. When that level is a different job (taking on a leadership role, not just coding well), you do two jobs at once, hence the exhaustion and getting stuck if you don't rethink your work. Some promotions come down to circumstances; focus on what you control. Example: Lance, an excellent coder liked by everyone, was not getting the support of his reviewers; he took on more than planned on his next project and was promoted 3 months later."
+    },
+    {
+     "ids": [
+      1109,
+      1005,
+      1607
+     ],
+     "title": "A promotion is the argument that you deserve a broader scope, not the reward for volume or good work",
+     "detail": "Being promoted is not the reward for a job very well done: it is the recognition that you can take on more scope. You don't prove that you excel in your current scope but that you are ready for a bigger one, which means making progress in uncomfortable areas. Going from 2 to 3 projects does not broaden your scope. A senior excels at receiving and finishing a project; the level above creates the projects handed to others (\"being upstream\"): for every project you receive, ask who scoped it and how they knew it was worth doing. Since the old role would feel like a vacation once you're promoted, act as if you had just been promoted: drop what is incidental, do what has impact very well and accept not doing the rest."
+    },
+    1361,
+    279,
+    2531,
+    107,
+    106,
+    2103
+   ]
+  },
+  {
+   "title": "What is expected at each level",
+   "entries": [
+    195,
+    190,
+    111,
+    133,
+    1869,
+    562,
+    1216,
+    {
+     "ids": [
+      102,
+      1893,
+      2624
+     ],
+     "title": "Growing others is key evidence at the higher levels",
+     "detail": "At the higher levels you are expected to grow the people around you: passing on your skills shows that you are becoming a force multiplier instead of simply working more, with a return that multiplies over time; you make \"copies of yourself\". At the staff level, you have to be very strong as an individual contributor and bring others up. At the senior level, distributing or splitting up the work is not enough: \"Steve creates copies of himself\" is a powerful sentence in a case. The student gains a skill, you get the credit for their growth and the satisfaction."
+    },
+    374,
+    2298,
+    2650,
+    2666,
+    2761,
+    2772,
+    2776,
+    {
+     "ids": [
+      504,
+      1294
+     ],
+     "title": "A senior stands out through decisions whose consequences are long-lasting and hard to measure",
+     "detail": "Junior work is narrow: a feature or a group of bugs, with a clear success and failure, and once shipped you don't think about it anymore. As you move up, the systems you build and especially those you choose to integrate or adopt have long-term effects, harder to assess and isolate (rewriting in Rust: does the gain come from the language, the rewrite, the load?). That is where intuition counts."
+    },
+    1301,
+    424,
+    1199,
+    486,
+    2130,
+    2132,
+    128
+   ]
+  },
+  {
+   "title": "Talking to your manager and getting their support",
+   "entries": [
+    {
+     "ids": [
+      634,
+      2017
+     ],
+     "title": "Without the manager's support, no promotion: change teams",
+     "detail": "Someone in the chain has to put their reputation on the line for you. With a manager who won't support you or who is incompetent (style, incompetence, manipulation), no workaround strategy works: it is a sufficient signal to change teams, even if the current project checks the boxes of the next level."
+    },
+    1105,
+    997,
+    998,
+    {
+     "ids": [
+      2460,
+      2461
+     ],
+     "title": "Ask \"what would have to be true?\" and track the rubric every quarter, with no date or ultimatum",
+     "detail": "Asking \"when will I be promoted?\" demands a commitment that the manager dodges (\"titles will come\"). Name the target level in a one-on-one and say: \"My goal is to be senior one day, what would have to be true for me to get there?\". Assess yourself privately on each criterion of the level rubric, then have your manager rate you and ask them to confirm or not. Everything below the bar becomes the focus for the quarter, tracked in one-on-ones. Impose neither a date nor an ultimatum. If the honest timeline is two years or more, you have time to change teams or companies."
+    },
+    1119,
+    95,
+    302,
+    639,
+    649,
+    614,
+    996
+   ]
+  },
+  {
+   "title": "Building your plan and measuring the gap",
+   "entries": [
+    {
+     "ids": [
+      65,
+      2805
+     ],
+     "title": "Start from the target role and work back to the first action",
+     "detail": "Work backwards from the goal. Example for staff engineer: lead cross-team initiatives, so build influence outside your team, so write design docs that other teams use, so look for what would have impact this quarter. First step: study influential documents and ask their authors how they went about it."
+    },
+    1110,
+    1363,
+    313,
+    192,
+    1981,
+    346,
+    345,
+    1315,
+    1040,
+    68,
+    1111
+   ]
+  },
+  {
+   "title": "Choosing the projects and team that lead to promotion",
+   "entries": [
+    {
+     "ids": [
+      394,
+      2147,
+      2150
+     ],
+     "title": "Choose a project aligned with what the company values and develop a nose for impact",
+     "detail": "The best promotion project is the one aligned with the company's needs and values. Automation, scalable architecture, cost savings or a new framework or platform look the most deserving on paper (\"promotion-worthy\"), but work that isn't needed can set you back. Depending on the context, it will be a big automation, or else accumulating technical debt to ship features; automating tests is worth it if the team loses a lot of time testing by hand, not right in the middle of a delivery deadline. Develop a nose for impact and find it before committing, otherwise you work a lot without moving forward. If you don't know what your company values and what it needs, start by finding out."
+    },
+    957,
+    232,
+    1366,
+    2631,
+    312,
+    1808,
+    2406,
+    814,
+    2809,
+    2773,
+    2780,
+    412,
+    413,
+    414,
+    1882,
+    295,
+    2797,
+    606
+   ]
+  },
+  {
+   "title": "Holding up your current level, working on the right target",
+   "entries": [
+    {
+     "ids": [
+      318,
+      1364,
+      2151
+     ],
+     "title": "The \"promotion donut\": don't neglect your current level while aiming for the next",
+     "detail": "This is the main failure Steve has seen, especially from senior onward and even more so for staff and principal, jobs often very different from senior: 100% of the effort on next-level projects, 0% on current expectations. The cross-team project succeeds and you get congratulated, but you coded little, neglected maintenance and operations and missed team meetings. Most companies rate on the expectations of the current level but promote on next-level work: an average or bad review, and promotion delayed or denied. If current responsibilities slip, the conclusion is that you can't handle more scope. Keep time for your responsibilities, which require little effort from a good performer. Anecdote: in support, with hundreds of alerts a week, Steve was preparing for interviews and doing small dev tasks without neglecting his job, because he was applying internally."
+    },
+    2152,
+    1365,
+    2135,
+    2392,
+    1380,
+    2630,
+    1103,
+    1643
+   ]
+  },
+  {
+   "title": "Taking initiative and behaving at the target level",
+   "entries": [
+    1101,
+    1102,
+    1362,
+    1863,
+    2536,
+    1821,
+    2391,
+    2408,
+    347,
+    411,
+    1481,
+    1482,
+    1483,
+    1486,
+    1538,
+    1539,
+    {
+     "ids": [
+      1545,
+      2786
+     ],
+     "title": "Without taking risks, you get overtaken",
+     "detail": "Some of those who take risks will fail, but others will succeed, through talent or luck, will claim it was talent and will move up faster than those who stayed on the safe path. Wanting to be a high performer involves an element of gambling."
+    },
+    {
+     "ids": [
+      2533,
+      2376,
+      2377
+     ],
+     "title": "Potential is the trend of performance over time: improve without relapsing",
+     "detail": "Alice always delivers well; Bob is inconsistent and puts the blame elsewhere (finds excuses for himself); Chad started very badly (his first projects failed) but has been improving for five projects, without yet reaching their level. Performance is velocity, potential is acceleration: Alice is very high-performing but low-potential, Chad has the highest potential because managers project the trend into the future. In case of a forced layoff, Bob or Chad would be on the line, and Steve would let Bob go. A pattern of improvement without regression gets you classified as \"high potential\" even without the best absolute performance; with inconsistent performance, no one can draw the curve. After a mistake, treat it as a starting point, own it and straighten out the curve."
+    },
+    {
+     "ids": [
+      2410,
+      2619
+     ],
+     "title": "When a project runs on its own, look for a step change",
+     "detail": "Many see chaos as a flaw and dream of calm waters. Kun Chen, on the other hand, worries (panics) when everything is running smoothly: if the project moves forward with or without him, he is no longer adding value. He then looks for step changes: not more of the same, but rethinking the story and strategy to take the project to a whole other level, or doing something else more useful."
+    },
+    {
+     "ids": [
+      1492,
+      2618
+     ],
+     "title": "Coding better is not enough: learn to influence without authority",
+     "detail": "Carlos Arguelles believed that writing better code was enough and neglected the non-technical side, which kept him stuck at the L5 level. Software is a team sport: you have to build relationships. Going from L5 to L6 required in good part learning to influence without authority, then to influence ever larger scopes by articulating ideas and convincing people."
+    },
+    2387,
+    2405,
+    2409,
+    1490,
+    1494
+   ]
+  },
+  {
+   "title": "Building the case: evidence, narrative and process",
+   "entries": [
+    1441,
+    2104,
+    2106,
+    2227,
+    2107,
+    2108,
+    1367,
+    1368,
+    1428,
+    {
+     "ids": [
+      755,
+      2279
+     ],
+     "title": "Conference talks with no goal for the team don't count toward promotion",
+     "detail": "At Skype, Gergely Orosz had given two conference talks, more than anyone on his team, the way staff engineers do, and was told he was simply meeting expectations. Once he became a manager, he understood that this helped neither the team nor the business, whereas staff engineers went to conferences with a precise goal agreed with their manager, for example recruiting senior platform engineers at Droidcon. Same logic for LinkedIn or YouTube posts: it doesn't count against you but won't be taken into account."
+    },
+    2280,
+    1099,
+    1128,
+    1130,
+    110,
+    112,
+    2231,
+    1775
+   ]
+  },
+  {
+   "title": "Timing: don't wait, but don't skip steps either",
+   "entries": [
+    91,
+    1113,
+    1114,
+    344,
+    {
+     "ids": [
+      429,
+      1444
+     ],
+     "title": "Better to promote a bit early than too late",
+     "detail": "Meta's logic: promoted too early, you grow into the role or you fail, and the manager is penalized. Far worse is the case of a high potential promoted too late: they should have been a year earlier, miss cycle after cycle for not checking the right boxes, wear themselves out jumping over hurdles, get discouraged and leave. Dave Anderson considers Amazon's process \"stupid\" and has seen many people who were asked to wait another 6 months burn out or quit."
+    },
+    2134,
+    2141,
+    445,
+    446,
+    448,
+    176,
+    1172
+   ]
+  },
+  {
+   "title": "Blockers, rejections and stagnation: diagnose or leave",
+   "entries": [
+    1314,
+    2146,
+    2142,
+    2075,
+    1108,
+    178,
+    {
+     "ids": [
+      417,
+      2055
+     ],
+     "title": "Reward next-level impact, even when achieved through longer days",
+     "detail": "Dave Anderson looks to promote those who will have even more impact at the next level: someone who succeeds at one project and then another, whom he wants to see influencing as an L7 rather than an L6. If this result comes from 12 hours of work when others put in 8, he does not punish the latter but rewards the former, even if it isn't fair and even though efficiency also counts."
+    },
+    416
+   ]
+  },
+  {
+   "title": "Career paths and trajectories told",
+   "entries": [
+    {
+     "ids": [
+      98,
+      171,
+      1313,
+      1442,
+      1448,
+      2102,
+      2771
+     ],
+     "title": "Steve's path: senior quickly, then five failures and eight years before becoming principal",
+     "detail": "Contractor in support in 2006 at Amazon (joined as a support engineer), SDE1 developer in 2007 (late 2007), promoted to SDE2 in April 2009, senior in 2012, with a liberal arts degree earned in 2005, without a computer science degree. From junior to senior, the accounts differ: \"three years\" or \"3 and a half years\". He thought he was ready for L7 in 2016; the promotion to Principal came in 2020, eight years (more than eight years) after senior, after repeated failures over four years (the accounts differ: \"five attempts\" in total or \"five failures\" before succeeding); he says that succeeding did him less good than the failures had done him harm. It was not a lack of technical depth: he had moved forward on instinct, didn't know how to get unstuck and it took him eight years to understand the unwritten rules, to which he attributes the breakthrough. Mentors, books and the internet gave him only part of what he needed to know; he thinks he lost 3 to 4 years. He told this long and painful path to someone who had been stuck for 6 years at the same level. Approximate compensation: $85,000 in 2008, $100,000 in 2009, $173,000 in 2012, $527,000 in 2020; he says he then earned more than $300,000 more per year. In 18 years at Amazon, he trained thousands of people in career progression, interviewing and talent assessment, conducted close to a thousand technical interviews and sat on promotion committees, then coached engineers with his accelerated promotion program."
+    },
+    2781,
+    1173,
+    1488,
+    1552,
+    1207,
+    1208,
+    1213,
+    2044
+   ]
+  }
+ ]
+}

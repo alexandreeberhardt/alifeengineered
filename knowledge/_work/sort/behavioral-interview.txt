@@ -1,0 +1,584 @@
+#14 | Steve Huynh | criterion | -LBUjaNEHcs 10:26 | Don't neglect the behavioral part: it can cost a level and hundreds of thousands of dollars
+A weakness in this part can lead to an offer at a lower level (down level).
+#40 | Steve Huynh | method | 0Z9RW_hhUT4 6:02 | Distinguish a situational question from a behavioral question
+Situational: "what would you do" (any coding problem). Behavioral: "tell me about a time" with what you did exactly. Leadership is asked about behaviorally because an abstract answer would be too easy to imitate.
+#42 | Steve Huynh | criterion | 0Z9RW_hhUT4 8:14 | The scale of behavioral answers determines the level
+The same question asked to a junior, a senior or a principal reveals fit and level through the scale of the answer. Even if very strong in coding and design, small-scale answers lead to a down level or a rejection.
+#43 | Steve Huynh | example | 0Z9RW_hhUT4 8:14 | Disagreement with the team: answers of increasing scale
+Question: "tell me about a strong disagreement with your team". Examples of increasing scale: tabs versus spaces (trivial); refactoring to test despite tight deadlines; moving a big API to asynchronous processing judged too expensive; on an acquisition that the VP wanted to turn into an AWS service, preferring high-level APIs for developers rather than low-level ones.
+#46 | Steve Huynh | advice | 0Z9RW_hhUT4 11:38 | Answer behavioral questions with a good story
+A story with characters, a beginning, middle and end is memorable, conveys several dimensions at once and reduces the interviewer's effort.
+#47 | Steve Huynh | method | 0Z9RW_hhUT4 12:11 | Build a stable of stories at the target level
+You need stories proving you have the expected experience. If you don't show that you have operated at the senior level, it's like failing all the coding exercises: rejection.
+#69 | Steve Huynh (name inferred) | criterion | 1Ck0ETSfSf8 0:00 (clip from QbFgSk70Or0) | The stakes of a story reveal the candidate's level
+The level of the people involved matters. A disagreement with a vice president evokes the principal level, being able to stand up to a principal engineer is impressive, whereas a mid-level engineer who doesn't like an aspect of your design places the story at the mid level.
+#113 | Steve Huynh | anecdote | 2_HxguGi3Ek 0:00 | Steve's path: nearly 20 years at Amazon, principal engineer and nearly a thousand interviews conducted as a bar raiser.
+This is how he introduces himself before coaching Drew, an L5 for five and a half years who is aiming for L6. According to him, 90% of smart engineers tell stories in interviews that seem excellent to them but get them down-leveled, without understanding what happened.
+#114 | Steve Huynh | method | 2_HxguGi3Ek 0:33 | Three skills prevent the down-level in a behavioral interview: decode, choose, package.
+You first need to decode what the interviewer is really asking, then pick a story that lands at the target level, and finally package it so the interviewer can pick up the signal. The story chosen determines the level assigned. The basic story is told in less than two minutes, in simple language. Smart engineers often fail with stories that seem excellent to them but get them down-leveled.
+#115 | Steve Huynh | method | 2_HxguGi3Ek 1:06 | Practice decoding questions by asking yourself why each one is asked.
+Take a list of interview questions and, for each one, ask yourself why it is asked. The hidden meaning matters more than the surface wording. The surface question is only a means of getting at what is actually being evaluated.
+#116 | Steve Huynh | question | 2_HxguGi3Ek 2:48 | "Tell me about a conflict with a coworker" tests whether you will be a pain to live with when there is disagreement.
+Between smart people, disagreements are inevitable. The interviewer looks at whether the disagreement is understandable, whether work could move forward anyway, and, once outvoted, whether you go along with the decision and commit fully or whether you blow up. Learnings also count, but they are not the core. The detailed resolution of the conflict is secondary to this projection: "how would they behave on my team?".
+#117 | Steve Huynh | question | 2_HxguGi3Ek 3:55 | "Tell me about a delivery with a tight deadline" seeks to find out whether you deliver, and at what scale.
+The question simply aims for evidence that you got results, and the size of the scope over which you met the deadline. The company has big projects with deadlines and wants to know whether it can put you there to deliver on time. Flagging risks or asking for resources are details that come after.
+#118 | Steve Huynh | advice | 2_HxguGi3Ek 5:00 | Decode a question one layer higher: the company is looking for someone who acts in its interest.
+You shouldn't pick apart the individual steps the question could be evaluating. The right reading is simple: these situations exist there, and they are looking for someone who would behave in them in a way that benefits the company. The details are added afterwards.
+#119 | Steve Huynh | criterion | 2_HxguGi3Ek 5:33 | The interviewer takes notes and looks for two or three signals to defend their position at the debrief.
+Too little detail and you come across as superficial, with nothing to write down. Too much detail, a complete dump, and the interviewer gets lost in what doesn't matter to them. The right level is the one that gives them enough to support their opinion at the debrief.
+#120 | Steve Huynh | method | 2_HxguGi3Ek 6:05 | High signal storytelling: a three-tier pyramid, headline, two-minute core, depth in reserve.
+At the top, a headline that gives the whole story in about 15 seconds. In the middle, a two-minute behavioral core about what you actually did. At the base, prepared depth that you only bring out if the interviewer asks for it. The principle is to start from the interviewer's ideal notes and tell the story so that it goes straight into those notes. It is the framework of chapter 3 of his book on the technical behavioral interview.
+#122 | Steve Huynh | method | 2_HxguGi3Ek 11:33 | Answer the question in one sentence before anything else, zooming in on a concrete case and its result.
+For "tell me about a time when…", immediately give a precise, lived instance, with what happened. For example: "I work on a very technical search team, and I'm thinking of a new hire who was struggling with query understanding". In two sentences, the interviewer knows that you really lived the situation, and you then move on to the actions. Don't start with a hypothetical answer or generalities.
+#123 | Steve Huynh | example | 2_HxguGi3Ek 12:38 | Bad answer: a philosophy about helping others that drifts without ever landing.
+Asked to tell how he helped a struggling coworker, Drew talked about team resilience, knowledge sharing, then about a bug that only seven people at Amazon knew how to solve. Steve compares this to a leaf floating in the wind: you wonder whether it's going to land. The cause was answering hypothetically or about the why of his mentoring role. The fix is to answer right away with a precise case.
+#124 | Steve Huynh | method | 2_HxguGi3Ek 12:38 | Give context just in time, after the answer, then check that the interviewer is following.
+Answer as quickly as possible, then say that a bit of context is needed to understand and add it immediately. After the actions, do a checkpoint such as "does search query understanding make sense to you?". This avoids a long preamble while keeping the interviewer with you.
+#125 | Steve Huynh | advice | 2_HxguGi3Ek 13:45 | An answer must be understandable without knowing the domain or the company you come from.
+Ban domain jargon (for example "QU" for query understanding) and in-house jargon (amazonisms) when applying elsewhere. To test it, tell the story to the least technical friend you have: they must understand what you did without knowing the technology or the business.
+#127 | Steve Huynh | advice | 2_HxguGi3Ek 18:15 | Never forget the end of the story: what became of the person or the project.
+Drew had told his actions without saying what happened to the new hire. A successful ending looks like: there was resistance, we tracked their progress with intermediate milestones, we eased off, they are still on the team, now an L5 and performing very well, and the method was used for the other subdomains.
+#129 | Steve Huynh | method | 2_HxguGi3Ek 22:00 | Rehearse your stories with non-technical people, not only with engineers.
+Other engineers fill in the gaps for you, so the rehearsal seems productive but is misleading: the interviewer may be a manager from a completely different domain. Tell the story to a partner or a neighbor in marketing. If they can't say back why it was difficult, simplify the language. The depth remains available if the interviewer asks for it.
+#131 | Steve Huynh | advice | 2_HxguGi3Ek 23:41 | Keep technical depth for the coding and system design interviews.
+Show your technical depth in the system design and coding interviews, not in behavioral questions. Exception: if you are asked about the project you are proudest of and the interviewer follows up on the technical design, go as far as they want. Even at OpenAI or Anthropic, don't assume the interviewer knows how a search index works.
+#132 | Steve Huynh | criterion | 2_HxguGi3Ek 24:43 | The interviewer projects your past behavior onto their team.
+The logic of a behavioral question is: if this person had joined my team and acted this way in a comparable situation, would that be excellent? For "helping a struggling coworker", the chaotic company with many subdomains wants a senior who notices people who are struggling and helps them.
+#134 | Steve Huynh | advice | 2_HxguGi3Ek 26:22 | Answer the question within the first 30 seconds, otherwise stop.
+If the first 30 seconds don't contain some form of answer to the question, you need to interrupt yourself. The order to follow is: answer, explain, then educate, and not ramble and answer at the end.
+#138 | Steve Huynh | criterion | 2_HxguGi3Ek 34:37 | An exemplary answer teaches the interviewer something.
+You make them understand the problem of a domain they don't know, then the solution, and they feel smarter for having been with you. They conclude that, if they hire you, you will teach them things, and people want to work with people stronger than themselves.
+#139 | Steve Huynh | example | 2_HxguGi3Ek 36:20 | Set the stakes concretely: "a simple query in Ireland returned racy results and could block the launch".
+Suggested wording: Amazon has one site per country, we were launching amazon.ie, you can't just deploy the services and hope search works, the query "dress" was surfacing inappropriate results, and the pressure came from above because this could block the launch of a new region. Even a non-technical person understands the problem and what is at stake. Drew's original talked about "marketplace launches" and the search stack without explaining them.
+#140 | Steve Huynh | method | 2_HxguGi3Ek 37:54 | Tell the whole story, result included, in the first 30 seconds, then fill in the blanks.
+Give right away the problem, the difficulty (about ten layers to go through) and the result (Ireland launched on time, a published research paper he contributed to). The interviewer can then judge that, if it's true, you are clearly senior, and the rest only demonstrates it.
+#141 | Steve Huynh | advice | 2_HxguGi3Ek 38:59 | Put numbers on the stakes: whoever has handled 100 million can handle 10 million.
+Mentioning what was at stake (for example millions of euros if search delayed the launch) lets the interviewer transpose it to the scale of their own company. Whether their problems are bigger or smaller, they can judge your ability.
+#142 | Steve Huynh | advice | 2_HxguGi3Ek 39:33 | Giving the short version first lets the interviewer redirect you if you misunderstood.
+If you recognized the wrong type of question and are serving the wrong story, the interviewer can only stop you if they know the beginning, middle and end from the start. Otherwise they discover at the end that they are missing data. Announcing everything first reduces this risk.
+#143 | Steve Huynh | advice | 2_HxguGi3Ek 39:33 | On the interviewer side: stop the candidate when their answer goes off track.
+Drew notes that, as an interviewer, he sometimes ends up without enough material. Steve answers that it was up to the interviewer to interrupt, while acknowledging that you don't always know whether the ending will answer the question; hence the value for the candidate of announcing everything first.
+#144 | Steve Huynh | method | 2_HxguGi3Ek 40:06 | To go from a good story to an exceptional story, teach your domain as you would to a 5-year-old.
+Search comes down to: you type a query and results come back. Then explain the steps you own (query rewriting, query understanding, ranking), say that you compared with other countries, followed a mentor's playbook layer by layer, then reasoned that the problem came from ranking. No need to detail each layer or the exact technique.
+#147 | Steve Huynh | method | 2_HxguGi3Ek 46:06 | Reuse the same story for another question by changing the angle.
+In the question about technical investigation, mention the director's pressure only to set the stakes. For a question about stakeholder management, take the same episode again, emphasizing the relationships and the project, with only one layer of technical detail.
+#149 | Steve Huynh | advice | 2_HxguGi3Ek 48:48 | Say "I" and not "we", and specify when the work was collaborative.
+The interviewer must identify exactly your part. He congratulated Drew on this point: clearly describe what you did yourself, and explicitly flag the parts done with others.
+#150 | Steve Huynh | question | 2_HxguGi3Ek 52:13 | "What is your biggest weakness?" looks for a deal-breaking flaw and, above all, self-awareness.
+At the first level, the interviewer checks that there is nothing disqualifying. Above all, they want people who are aware they are not perfect, who look at themselves and take active steps to improve. So you need a real problem, not a fake one.
+#151 | Steve Huynh | example | 2_HxguGi3Ek 52:13 | Bad answers: "I'm a perfectionist" or "I'm a workaholic".
+These answers are dodges. Real perfectionism is very debilitating, because you ship nothing, which is almost disqualifying; and otherwise the answer is not true. "I'm addicted to work" signals an unhealthy relationship with work that nobody wants. Difficulty estimating timelines, on the other hand, is a good weakness.
+#152 | Steve Huynh | method | 2_HxguGi3Ek 53:17 | Structure the answer about your weakness: a real problem, how you know it, what you do.
+If you're stuck, start from your last performance review, where the manager pointed out an area for growth. Say how the problem was identified (review, feedback from other people), then the specific actions to close the gap.
+#154 | Steve Huynh | example | 2_HxguGi3Ek 54:53 | "I'll try harder" is worthless: you need a mechanism that explains why it will be different.
+Bad answer: "now I try hard to estimate better". Good answers: have your estimate checked by peers and your manager, or give the optimistic estimate with the list of assumptions that, if they fail, blow it up.
+#155 | Steve Huynh | advice | 2_HxguGi3Ek 56:33 | Show the consequences of the weakness before saying how you deal with it.
+Drew went straight to the verification processes without proving that the problem is a problem. You need to say what an overly optimistic estimate costs before talking about remedies.
+#156 | Steve Huynh | example | 2_HxguGi3Ek 58:11 | Frame the impact of a weakness in three affected groups: me, my team, my partners.
+Me: I'm responsible for the deadlines and I have to work much more when I'm wrong. My team: I lose its trust because I'm also committing it to overly aggressive timelines. My partners: the date arrives and they ask where their deliverable is. The three-part structure is tighter and clearer than a vague account of imbalance.
+#157 | Drew | example | 2_HxguGi3Ek 1:00:24 | Example of diagnosing a weakness: identified causes, remedy, honest limit.
+Drew explains his too-short estimates by new domains and by the desire to understand the whole problem before the solution. He now allocates more time to exploration, says only the future will tell whether it works, and notes that the problem doesn't show on already familiar work. Steve asks him to remove an unnecessary remark about his role change.
+#161 | Steve Huynh | advice | 2_HxguGi3Ek 1:04:52 | A weakness not yet overcome is a good answer.
+The question is about your biggest weakness, not about a weakness already crushed. End by saying that it is less serious than before but still a challenge, with the reasons. Honestly stating your inner dilemma (for example not being able to give a number you don't believe) shows critical thinking; you need to put your own reasoning into it, not copy his.
+#162 | Steve Huynh | advice | 2_HxguGi3Ek 1:06:30 | Explain what is going on in your head rather than fear looking like you're deflecting blame.
+Drew fears that listing four causes will come across as dodging responsibility. Steve advises showing that you think critically in your own words, for example: "I want to take ownership, and I can't give a number I don't believe; I'm not calibrated yet, coming from science".
+#182 | Steve Huynh (name inferred) | question | 3sTR7e_BF38 0:00 (clip from QbFgSk70Or0) | "Tell me about a conflict": show that you move forward despite disagreement
+A company that brings together smart people will have conflicts; for example, the weekly meetings of principals at Amazon where nobody agreed. They want to know whether you move things forward anyway. Present a simple difference of opinion and explain how the other person could also have been right.
+#183 | Steve Huynh (name inferred) | advice | 3sTR7e_BF38 0:41 (clip from QbFgSk70Or0) | Avoid conflict stories where you are obviously right
+A story where you are clearly right and the other person clearly wrong is generally not a good conflict story. Choose a disagreement where both positions were defensible.
+#189 | Steve Huynh | question | 4i5iFlP01mQ 4:51 | "What do you need to work on to become senior?"
+Steve asks every SDE aiming for senior this question; the usual answer (more technical depth, delivering bigger projects under their name) misses the point: that's what all SDEs do. Necessary but not sufficient, you need to add leadership.
+#201 | Uncertain | method | 4yzAmU1utkk 0:00 | Question about a mistake: start from a loss of trust
+According to Ethan Evans, former Amazon VP, delivery is the currency of trust. The question is often about a time when you lost someone's trust, usually for failing to deliver what you had promised. State the reason, acknowledge that it turned out to be wrong, in a context of ambiguity and risk.
+#266 | Stefan Mai | method | 58mpmDJkFI8 1:04:41 | Prepare in advance the stories you want to tell
+The interviewer asks specific questions to build a case of evidence that you should be hired, not to judge whether they like you. Stefan helps people pass this type of interview in part by making sure the candidate knows what they want to talk about. Recruiters ask you to: prepare.
+#304 | Uncertain | question | 6WRGN4Be7C8 0:00 | "Tell me about a big mistake": reflection and level
+They want to see how you reacted and what you learned to improve, so your ability to reflect. The magnitude of the mistake indicates the level: a truly big mistake implies a scope where the blast radius was not contained. They're not looking for people who pile up mistakes.
+#381 | Steve Huynh | opinion | 93ukyYipfRs 0:00 | The interview is an artificial and unfair game that you must learn to play ethically
+A principal engineer and bar raiser at Amazon, with nearly a thousand interviews conducted, Steve asserts that you will have to lie in a certain way to get into a big company, and that five situations lend themselves to it. His limit: what is said remains true and you don't compromise your values, but you choose what you show.
+#382 | Steve Huynh | example | 93ukyYipfRs 0:32 | "How are you doing today?": answer positively, even after a bad night
+Bad answer: saying that you slept poorly, that you have a headache and that you are very stressed; the interviewer thinks the candidate didn't get it. Good answer: "I'm doing great", in a slightly upbeat tone with a slight smile. The question is a pleasantry, not a request for a review of the week, and frankness brings no advantage here.
+#383 | Steve Huynh | criterion | 93ukyYipfRs 1:05 | Never break the frame of the interview
+You're looking for a job, they have one and have to evaluate you. If you refuse to play the game or answer in too blunt and stiff a way, the interviewer no longer knows how to play their role, finds it strange and doesn't hire you. Play the role of a very competent person who gets it and is ready to work.
+#384 | Steve Huynh | method | 93ukyYipfRs 3:14 | "Tell me about yourself": choose three true traits the company is looking for
+Nobody can answer this question completely, so you necessarily leave things out. Prepare a list of three items that represent you, that match the traits the company selects for and that show why you fit the job. Everything must be true, chosen to show you in a flattering light. Don't recite your resume and above all don't overshare.
+#385 | Steve Huynh | question | 93ukyYipfRs 3:46 | "What was your specific contribution to this project?" exposes exaggeration
+A typical follow-up after mentioning a big project. A candidate coming from Microsoft said he had worked on the Azure launch; on the question about his contribution, the claim of having carried the whole launch was ridiculous, when he had only worked on one part. The interviewer can't check the details, hence the temptation to inflate one's role.
+#386 | Steve Huynh | example | 93ukyYipfRs 4:21 | Describe your contribution from the biggest scope down to yours, with "I"
+Example: "I was part of the Azure launch team", then the team's mission (capacity planning and procurement), why it mattered (not running out of computing power), then your main contribution: a system automatically verifying that the purchased hardware was ready to be allocated to customers. This top-down context, with as many "I" sentences as possible, lets you associate yourself with a big success without overstating your role.
+#387 | Steve Huynh | advice | 93ukyYipfRs 6:01 | Tell an imperfect success: it is more believable
+For "what is your greatest accomplishment", keep an impact that is big but not outsized, and add an imperfection. Inflating all the numbers and painting everything rosy hurts credibility. Analogy: at Amazon, teams would boast of hitting 100% of their annual goals, and he remembers Jeff Bezos pointing out that this meant the goals were not ambitious enough, the ideal being 70 to 80%.
+#388 | Steve Huynh | method | 93ukyYipfRs 7:09 | Story recipe: the goal, three chained obstacles, then an imperfect success
+Start with the big achievement you were aiming for. Then give in order the three biggest obstacles and what you did for each, chaining them with "but then this new challenge popped up". End with the results with an imperfect success. You can depart from the exact chronology: the interviewer wants the essence of what happened, and the journey counts as much as the destination.
+#389 | Steve Huynh | anecdote | 93ukyYipfRs 8:13 | The scholarship won by answering Thomas Edison
+As a high school student, he applies for a big scholarship offered by the semi-trailer maker where his mother worked, with the essay "Who is your biggest inspiration?". His friend Brian honestly answers Jesus Christ; Steve asks himself who will read it and what those readers value (hardworking people with great impact) and chooses Edison, even though he had no particular inspiration. He got the scholarship.
+#390 | Steve Huynh | method | 93ukyYipfRs 9:20 | "Why do you want to work here?": three sincere things that overlap with their expectations
+The question serves to judge what it would be like to work with you: they want people who are enthusiastic and suited to the team. Saying you need a job or want the free food doesn't answer it. Before the interview, look for three things about the job that genuinely interest you (industry, technology), keep those that best overlap with what the company expects, and answer with a bit of enthusiasm.
+#391 | Steve Huynh | opinion | 93ukyYipfRs 9:53 | See the interview as a performance, with a character to make likable
+This kind of lie is neither good nor bad according to him: it's theater, where you play a character you try to make pleasant. The cardinal sin is to break the frame by rejecting the premise. He also recalls that companies show the version of themselves that makes you want to join and hide the painful or toxic sides.
+#487 | Steve Huynh | method | BpD4PXAUAtI 1:39 | Prepare 6 to 8 stories that prove the target level
+Draw from your experience six to eight very good stories, engaging for the interviewer, that demonstrate you are operating at the level of the job. Don't overcomplicate: a good story has a shape.
+#495 | Steve Huynh (name inferred) | criterion | CKNh1zdwY6Q 0:00 (clip from kt7HzEMHYbU) | An interviewer who moves on often has what they wanted
+The person says they have trained many interviewers and advise them not to follow up once they have the signal. If you are told "very good" and they move on to something else without getting to the end of the story, don't conclude that the answer was bad.
+#559 | Steve Huynh (name inferred) | method | DWct6VKwtF8 0:00 (clip from QbFgSk70Or0) | Tell a tight deadline like a movie with an impossible situation
+Set up from the start how impossible the situation seemed, so that the way out is impressive. Give a comparison of size: for example, delivering in 4 weeks something whose equivalent had taken 4 months the year before. The candidate in the example, Amed, had 4 to 6 weeks.
+#560 | Steve Huynh (name inferred) | criterion | DWct6VKwtF8 0:35 (clip from QbFgSk70Or0) | A 400% acceleration signals a staff level
+Quantifying the gap (going about 400% faster) changes the perception: if the candidate managed to navigate such a constraint, it looks like a staff-level engineer.
+#724 | Guest (name unknown) | advice | HVZ-vEyQt5k 0:00 (clip from XvtuW0UN4aA) | In an interview, tell how you used AI on a project
+AI will not take the job but will be part of it: adopt it early. When talking about a project, mentioning the task solved with AI shows technical skill and that you work smart.
+#731 | Steve Huynh | criterion | HXFX9yrenzQ 6:39 | The behavioral interview sets the hiring level
+The "Tell me about a time when..." questions (incomplete requirements, project you are proudest of) determine whether you come in as mid-level, senior or staff, and can eliminate you. Amazon weighs it more than most. Candidates put about 3% of their preparation into it versus 97% into the technical part.
+#732 | Steve Huynh | example | HXFX9yrenzQ 7:12 | Telling a disagreement: understand the other side rather than blame them
+To "tell me about a technical disagreement", one candidate said his team was unreasonable and that he was applying because he couldn't stand his coworkers. The other said he had sought to understand their point of view, held his position on this important decision, was outvoted, and had ultimately been right. With equal technical skill, the second one is convincing.
+#733 | Steve Huynh | advice | HXFX9yrenzQ 7:44 | Spend 15 to 25% of your preparation on your stories
+Not 80%, but enough to have good stories about your experience. This will matter more and more with AI: when it does routine code and design, judgment, initiative and handling disagreements weigh more.
+#734 | Steve Huynh | method | HXFX9yrenzQ 8:50 | Ask closing questions that show your seniority
+Avoid "what is it like to work here?", perks or the typical day. Ask "if I were hired today, what would I be assigned to?" (the interviewer imagines you on the team), what they learned from a recent launch, what share of the roadmap was done in 6 months, or the KPIs and whether they were met. This also reveals whether the team does nothing but put out fires.
+#735 | Steve Huynh | criterion | HXFX9yrenzQ 9:23 | Being likable matters more than being technically competent
+When you arrive at the interview, you are already about 90% qualified through the resume and the filters. One hour doesn't allow a deep technical examination: the loop mainly looks at whether you fit the team and whether people will want to work with you for years.
+#736 | Steve Huynh | advice | HXFX9yrenzQ 10:29 | See the interview as a first date, not an exam
+You need to pass the technical part, but also check compatibility in both directions. Thinking conversation rather than test reduces anxiety, especially in back-and-forth rounds.
+#738 | Steve Huynh | method | HXFX9yrenzQ 12:08 | Reverse-engineer the intent of each question
+Ask yourself why the interviewer is asking this question; understanding what they are looking for lets you answer differently from the "right answer" reflex.
+#739 | Steve Huynh | anecdote | HXFX9yrenzQ 13:47 | The scholarship won by thinking about the review committee
+In high school, for a scholarship at PACCAR (a truck maker), Steve had no real inspiration and chose Thomas Edison, thinking about what the committee of an industry would like, without writing anything false. His friend Brian sincerely answered Jesus Christ; Steve got the scholarship, not him. A panel, like an interviewer, wants someone to work with.
+#750 | Steve Huynh (name inferred) | method | HotPesCSypw 0:00 (clip from v3Pn71WQmOI) | Announce a solved problem without giving the solution right away
+Right from the introduction, say you solved a hard problem without explaining how: a developer interviewer spontaneously tries to solve it and, if they don't find a high-level solution, judges the candidate clever. "We" is acceptable for a big initiative, provided you identify the subproblem you handled personally.
+#766 | Steve Huynh | advice | Iuni7rj6OlQ 0:40 | Also prepare the behavioral questions
+Prepare answers to "tell me about yourself" or "what is the hardest project you've worked on". Recruiters also evaluate these answers. Structured code, an immediate start and behavioral questions are enough, according to him, to outperform 90% of candidates.
+#768 | Steve Huynh | anecdote | IwFYaDuiqsk 5:36 | Failure story 1: an unescaped "#" prefix deleted almost all the video files
+On the ingestion team of Unbox (the precursor of Prime Video), his code guessed that a transfer was finished when the size stopped changing, not knowing that the partner software prefixed temporary files with "#". The deletion of old S3 chunks with this unescaped prefix became "delete everything". He stopped the code, S3 (internal to Amazon) restored within a few days, instead of at least a year of asking the studios again; he fixed the filtering and the escaping, and kept his job.
+#769 | Steve Huynh | anecdote | IwFYaDuiqsk 9:31 | Failure story 2: an order of more than a billion items blocked all of Amazon's US orders
+For lack of a test environment, a bug bash placed real orders in production and then canceled them. A huge quantity entered by someone on the team reached the tax calculation service, which looped over each item, exhausted the memory, crashed, and picked up the same order again ("poison pill") after each restart.
+#914 | Steve Huynh | question | MHdPt46R6ec 2:44 | "Why did you leave your last job?" when the cause is a bad manager
+According to Steve, the question is rare and even seems illegal to him in most places (his claim, to be verified). If the subject comes up, stay very diplomatic: someone who only says bad things about their previous job is worrying, because they could say the same about the new company. Frame it positively: wanting to grow in a specific area, being a big fish in a small pond, a team that didn't offer the direction you wanted. Never attack your former manager.
+#930 | Steve Huynh | criterion | NOzYRvhV-o4 1:37 | The real question of the interview: do I want to work with this person on my team?
+A genius who solves hard LeetCode problems but is condescending, criticizes former coworkers and smells bad would pass a technical exam, not the interview.
+#931 | Steve Huynh | criterion | NOzYRvhV-o4 2:44 | Qualifications are not enough, fit decides because a bad hire is expensive
+Like a house that checks the boxes on the listing: you don't buy it without visiting it. Don't treat the interview as a test where only the right answer counts.
+#932 | Steve Huynh | advice | NOzYRvhV-o4 6:01 | Treat the interview like a sale: showcase your experience
+Like a staged house sells before the same house left messy. Without being inauthentic, you speak differently from everyday life, the way you speak differently to your grandmother or to a barista. Not doing it only works if employers are desperate, which is not the case.
+#933 | Steve Huynh | criterion | NOzYRvhV-o4 7:09 | Be impressive without being arrogant
+Arrogance consists of putting others down to raise yourself up. Show abilities, achievements and confidence, especially through stories, without devaluing anyone. The phrase comes from his friend Matt.
+#934 | Steve Huynh | advice | NOzYRvhV-o4 7:42 | Stories package experience; tell them with enthusiasm and a smile
+Professional enthusiasm is contagious and people want to work with impressive and enthusiastic people. Smile at least from time to time (in a country where it is well received).
+#938 | Uncertain | method | O6iiV6kJbNg 0:00 | Strong opinions, loosely held, applied to interview stories
+Following Jeff Bezos's principle, you need to have a very firm opinion while having the courage to change it in the face of new information. To prepare your interview stories, quickly form an opinion on a subject, then revise it as your understanding evolves.
+#1044 | Steve Huynh | method | QbFgSk70Or0 0:33 | The three things to fix in an interview: answer the question, show your level, make the scope visible
+Steve coaches Ahmed, a former AWS senior with 12 years of experience aiming for staff, on three points: actually answer the question asked, tell stories that signal staff rather than senior, and communicate the scale so the impact is understood. Having the material is not enough if you tell it badly.
+#1045 | Ahmed | example | QbFgSk70Or0 0:33 | The typical fear: not knowing what the interviewer is looking for
+Ahmed has many situations in mind, but doesn't know which one fits, and wonders in the middle of the story whether he is still answering the question. This problem of choice and framing is the starting point of the coaching.
+#1046 | Steve Huynh | question | QbFgSk70Or0 1:41 | "Tell me about yourself", then how long at this level
+The mock interview starts with "Tell me about yourself", followed by factual follow-ups: how long have you been a senior, how long at such and such place. They establish the level and the path before the behavioral questions.
+#1047 | Steve Huynh | question | QbFgSk70Or0 2:47 | "Tell me about a conflict with a coworker or a manager"
+Question asked for a staff position, with follow-ups: what was the conflict, was the other person senior, what was the actual trade-off, why did you escalate. It seeks to see the level of the stakes and of the people involved, and whether you know how to move forward despite disagreements.
+#1048 | Steve Huynh | method | QbFgSk70Or0 6:41 | Open the story with a headline sentence that sums it up entirely
+Most people lose the interviewer by piling up context about the company, the team and the technology. The first sentence must state the problem, your action and why it matters. This confirms that you understood the question and announces where you are going.
+#1049 | Steve Huynh | example | QbFgSk70Or0 7:15 | Example of a good headline sentence
+"I discovered that our processing delays came from database locks and not from the network as everyone assumed, and I redid the update logic, which made the system 16 times faster." The sentence contains the problem, the action and a quantified result. After that, pause and let the interviewer steer.
+#1050 | Steve Huynh | method | QbFgSk70Or0 7:49 | Write the interviewer's notes backwards
+Give them the sentence you want them to write down, then stop and let them steer what comes next.
+#1051 | Steve Huynh | question | QbFgSk70Or0 7:49 | After an answer: "How do you think you did? Is this a staff-level example?"
+Steve has the candidate self-assess before giving his opinion, then asks what level a third party would assign to the answer. This shows whether the person can distinguish mid-level, senior and staff.
+#1052 | Steve Huynh | criterion | QbFgSk70Or0 8:23 | Every answer reveals your level, whatever the question
+Any type of conflict will do; the interviewer infers the level from the content. Test to run: if a stranger heard only this answer, what level would they assign? Ahmed's story, settled by a senior who sided with him, sounded mid-level: not senior, even less staff.
+#1053 | Steve Huynh | criterion | QbFgSk70Or0 10:34 | The level of the people in disagreement signals your level
+A disagreement with a principal shows that you can stand up to a principal; with a mid-level engineer on a design detail, the stakes are mid-level. Steve cites his disagreement with a vice president outside his chain, which suggests a principal. Choose the conflict at the highest level of your experience.
+#1054 | Steve Huynh | advice | QbFgSk70Or0 11:41 | In a conflict, show how the other person could have been right
+Stories where you are obviously right are weak. The question serves to find out whether, among brilliant people, you make progress despite disagreements instead of dying on every hill. At Amazon, his weekly meeting of principals and senior principals agreed on nothing.
+#1055 | Steve Huynh | method | QbFgSk70Or0 12:48 | Go down just one notch in detail to expose the actual trade-off
+"Complicated versus simple" is not a good framing: say what was at stake (here data loss, keeping the old values). There is no need to go all the way to the strong consistency versus eventual consistency debate.
+#1056 | Steve Huynh | example | QbFgSk70Or0 14:26 | Rewording of a disagreement between two rational positions
+Context: a control plane system where customers define values. "I wanted a more robust system that keeps the old values to be able to roll back, with guardrails; my coworker wanted to trust the customers, avoid overloading the team and add the complexity later." Both have an argument, which makes the choice real.
+#1057 | Steve Huynh | example | QbFgSk70Or0 14:59 | Present escalation as a last resort, not as a victory
+Bad version: "we went to see the senior and he agreed with me", which is a red flag. Better version: I tried to settle this between the two of us, I collected data and showed it to him, he didn't budge, then I proposed that each of us plead our case before a senior. Doing your research only to prove you're right sounds bad; it's better to share the result with the person.
+#1058 | Steve Huynh | method | QbFgSk70Or0 18:18 | Give context just in time, starting with the conflict
+For a question about a conflict, go straight in with the disagreement and only add the context needed to understand it, at the moment it is useful.
+#1059 | Steve Huynh | example | QbFgSk70Or0 19:25 | Rewording of a conflict with a principal
+"I thought my team could handle more data and load for the downstream customers, which would satisfy them; my principal thought that was their responsibility." Give just the necessary context, without explaining the data architecture. This framing alone, with you a senior facing a principal, sounds staff.
+#1060 | Ahmed | example | QbFgSk70Or0 20:29 | A "disagree and commit" where the rejected solution was eventually built
+Ahmed accepted not implementing his protection of the downstream services, while keeping the idea in his design. About two months after going into production, the downstream services couldn't handle the load and his solution was implemented.
+#1061 | Steve Huynh | question | QbFgSk70Or0 21:36 | "Does this story seem satisfying to you for the interviewer?"
+Ahmed cites the principles "have backbone, disagree and commit" and "are right, a lot". Steve answers that, as told, it is rather the principal who seems to have been right: naming a principle is not enough if the story doesn't demonstrate it.
+#1062 | Steve Huynh | method | QbFgSk70Or0 22:46 | After a "disagree and commit", show that you made the decision reversible
+Say that you stated your opinion, that the decision was the principal's, then that you designed the solution to make it easy to go back if the traffic ended up falling to you. When the case occurred, the work already anticipated made the fix simpler. That's what makes the story shine.
+#1063 | Steve Huynh | advice | QbFgSk70Or0 24:29 | Close the loop with the person without judging the decision on the outcome alone
+Don't rub the result in the principal's face. Go back to them: with what we knew at the time, did we make the right choice, and what should we take away? Information is imperfect, as in poker and not chess, and understanding this risk is a senior reflex.
+#1064 | Steve Huynh | criterion | QbFgSk70Or0 26:40 | If someone above acknowledges that you were right, put them in the story
+Ahmed had almost forgotten that the principal had come back to say they should follow his approach. If you claim you were right, you seem arrogant; when the other person admits it, it shows conviction and commitment. Don't end on "we followed that plan": the validation of your judgment is what the interviewer writes down.
+#1065 | Steve Huynh | question | QbFgSk70Or0 27:14 | "Tell me about a delivery under intense time constraints"
+Follow-ups: how many weeks, why was it hard, how many teams, how many P0s refused, how many delivered, what was the project, why that deadline. The question looks for the stakes, the real size of the challenge and your personal actions.
+#1066 | Steve Huynh | criterion | QbFgSk70Or0 32:16 | Working with several teams is not enough to prove the staff level
+Ahmed judges his story to be staff level thanks to the coordination. Steve only agrees if the numbers and the scope show it; the story had remained too general.
+#1067 | Steve Huynh | method | QbFgSk70Or0 32:48 | Tell the deadline like a movie: show how impossible the situation is
+A story skimmed too quickly proves nothing. Establish from the start how aggressive the timeline is (for example 4 weeks) and the gap between that timeline and what had to be delivered. The more untenable the situation seems, the more impressive getting out of it is.
+#1068 | Steve Huynh | method | QbFgSk70Or0 33:54 | Communicate the size with a relative comparison and telling numbers
+"Big", "huge" or story points say nothing. Say instead that a similar project had taken 4 months and you were given 1, or give the number of dependencies: 20 upstream and downstream teams in 30 days is obviously very tight.
+#1070 | Steve Huynh | method | QbFgSk70Or0 35:32 | Quantify the gap between the P0s requested and the P0s delivered
+The initial list of priorities generally differs from the delivered list. Saying how many big features were pushed back (here three or four, each at least four weeks) and how many were launched (more than twenty) shows the scale of the negotiation.
+#1071 | Steve Huynh | example | QbFgSk70Or0 38:18 | A solid delivery answer, on the actions side
+"We were doing heavyweight Scrum; given the timeline, I imposed Kanban with a single priority queue, assigned a part to everyone with immediate escalation if blocked to avoid spreading ourselves thin, then I went back to the stakeholders to cut the P0s." The actions are concrete and personal.
+#1073 | Steve Huynh | example | QbFgSk70Or0 41:04 | Set the stakes of a project in a few sentences
+"We were building a new incident management system for large-scale events; leadership didn't want to push it back anymore after years of postponements; everything had to be migrated into a new system that works from day one, in 4 weeks." Without this context, the interviewer doesn't see that the deadline is real.
+#1074 | Steve Huynh | advice | QbFgSk70Or0 41:36 | In the result, go beyond "delivered on time"
+Add an early delivery, the absence of incidents, the "fast follows" actually done, or the measured satisfaction of partners, for example the congratulations from the 20 teams.
+#1075 | Steve Huynh | advice | QbFgSk70Or0 42:41 | Split your biggest project into several stories
+A 2-year project where you were a senior, tech lead and practically project manager can provide several distinct stories for different questions.
+#1077 | Steve Huynh | method | QbFgSk70Or0 46:01 | Add the last-minute obstacle that threatens the project
+After getting the project on track, tell what put it back in jeopardy: an assumption that didn't hold, a cut piece of scope that has to come back (here deduplication). Acknowledging that the other person was right and integrating the feature, with a design reduced to the essentials, makes the story more realistic. Real life is messier than stories that are too smooth.
+#1078 | Steve Huynh | advice | QbFgSk70Or0 46:35 | Aim for an intermediate level of detail
+Ahmed went from a summary that was too high-level to tiny details. Don't detail what every engineer or manager has experienced, such as haggling over requirements with a PM; reserve the details for the difficulty specific to your situation.
+#1079 | Steve Huynh | question | QbFgSk70Or0 48:13 | "Which question do you fear the most, for lack of a story to answer it?"
+Steve presents the answer as the starting point of the best coaching: it reveals the hole in the repertoire of stories. The rest of the exchange is not in the public video.
+#1080 | Steve Huynh | method | QbFgSk70Or0 48:46 | The three pillars of a good interview story
+One: easy to follow, with a headline of about 15 seconds then the core in about 2 minutes. Two: strong enough for the target level, because a mid-level story doesn't get a senior offer, even if well told. Three: adapted to what the company values, since the same story can succeed at a startup and fall flat at a big company.
+#1154 | David Markley | advice | RhGbvprFzGw 48:56 | Interviews: prepare the predictable questions and make nothing up
+Former bar raiser: most people fail for lack of preparation. At Amazon, prepare stories on the Leadership Principles and know how to explain your use of AI. Never fabricate a story: the interviewer digs with follow-ups and the lie doesn't hold.
+#1156 | Steve Huynh | opinion | RhGbvprFzGw 50:34 | With AI, behavioral stories will weigh more
+Steve thinks he may have written his last line of code; stories about experience will become more important. Apart from technical questions, you know roughly what will be asked, and yet many candidates show up without preparation.
+#1157 | David Markley | method | RhGbvprFzGw 51:07 | Practice interviews with an AI as the recruiter
+Ask Claude or ChatGPT to play the hiring manager, ask questions (even out loud) and then evaluate the answers. Not doing it is missing a big opportunity.
+#1259 | Steve Huynh (name inferred) | method | SY-JjpPqYck 0:00 (clip from 2_HxguGi3Ek) | Give the whole story in 30 seconds at the start
+First summarize the complete story (beginning, middle, end) in the first 30 seconds. If you misunderstood the question, the interviewer can then interrupt and redirect. They can only do so if they know right away where you are going.
+#1265 | Steve Huynh | criterion | Sb0p1-TGjmc 7:37 | The technical part is only the ante; the behavioral part decides
+Focusing only on the technical part can lead to a lower level or no offer despite perfect answers. The stories must show performance, seniority and relevant experience, without a red flag such as seeming difficult. With three technical interviews (one failed, one very good, one average), a good behavioral one can save the offer.
+#1266 | Steve Huynh | anecdote | Sb0p1-TGjmc 8:09 | Average technical performance, but three offers thanks to the soft questions
+In his SDE interviews, he did decently without shining on the technical part, but his answers showed that he learned fast, was thorough, a good coworker and ambitious. This is not enough without a decent technical performance, but preparing good answers takes little effort.
+#1339 | Steve Huynh | anecdote | W6CRToLYHig 0:00 | His first job, Chuck E. Cheese mascot, taught him customer experience
+In the costume, hot and smelly, children cried or hit him; he adapted his approach to each one: high fives for the enthusiastic ones, redirecting the disruptive ones to their parents, gentle gestures for the fearful ones. Years later, as a Principal Engineer at Amazon, he took up the lesson again: understanding varied customers and adapting their experience requires empathy and adaptability.
+#1379 | Steve Huynh | criterion | XLTM3HCzg0o 8:50 | The bar raiser's criterion: better than the average for the level
+The Amazon bar raiser must judge whether the person being given an offer is better than the average employee at that level.
+#1397 | Steve Huynh | criterion | Xq0Fo0W4ttQ 7:19 | The technical part is the ante, the behavioral part decides
+You need to pass coding and system design, but that is not enough. The stories must show high performance, seniority and relevant experience, without a red flag such as seeming difficult to live with. Neglecting this part can cost the offer or a down level.
+#1398 | Steve Huynh | criterion | Xq0Fo0W4ttQ 7:57 | A good behavioral interview can save a lukewarm technical performance
+With three technical interviews (one failed, one very good, one average), the discussion turns to the behavioral part. He himself had been only decent technically, but his answers showed that he learned fast, worked carefully, was a good coworker and was hungry.
+#1421 | Sundas Khalid | advice | XvtuW0UN4aA 34:29 | In an interview, say where AI was used in a project
+When you describe a project, mention a task solved with AI: this shows both technical skills and the fact of working smart. She adds that it is better to choose one or two tools and focus on them rather than try everything that comes out.
+#1489 | Carlos Arguelles | question | _ToZs0OVAUs 38:36 | Failure question: what counts is what came after
+An interviewer at Amazon, he likes to ask about failure to assess the trust earned, self-criticism and learning. He avoids the blunt "your biggest failure" and digs (39:08): what did you learn, what measures did you take afterwards, did you help others avoid the same mistake?
+#1497 | Muhan | anecdote | _aUO6n-m4pM 1:41 | Improvising "tell me about yourself" leads to digressions
+In a Meta loop for a mid-level security position, Muhan had stories but had prepared neither the introduction nor the answers: he went off on tangents and felt a bit caught off guard on almost every question.
+#1498 | Muhan | example | _aUO6n-m4pM 2:14 | First version of his introduction: background, tools, and only then the results
+He strings together years of experience, a static analysis pipeline with Claude, a detailed write-up, CVEs, then pentesting at his former employer and AWS. The content is judged rather good, but the results come after the process and the third point, AWS, says nothing about him: it should be reordered results first and end on motivation.
+#1499 | Steve Huynh | method | _aUO6n-m4pM 3:20 | "Tell me about yourself": name and job, then three essential things about yourself
+Clearly say your name and what you do, then give the three most important things to remember. For Muhan, Steve proposes: the CVEs found, the major vulnerabilities discovered in pentests for big customers, then the passion for security. The third point works better as motivation or a distinctive talent than as a general technical skill.
+#1500 | Steve Huynh | example | _aUO6n-m4pM 3:54 | Start with the result, not the tool: "I found seven CVEs"
+Bad: "I built a pipeline with a static analysis tool and Claude", and only then the CVEs found. Better: "I found seven CVEs in WordPress plugins, four public, three not yet, and I'm helping to fix them". Telling the process even diminishes the feat, because these tools seem easy to use. The number must remain factual.
+#1501 | Steve Huynh | advice | _aUO6n-m4pM 7:11 | Cite the impact of a pentest even without being able to name the client
+Don't drown the result under several sentences: say that you found injection flaws at a confidential client. At Amazon, many flaws reported by contractors were of no interest, whereas an injection allowing code execution on a server stopped everything: highlighting the severity sets you apart.
+#1502 | Steve Huynh | advice | _aUO6n-m4pM 7:43 | Define yourself by what motivates you rather than by a generic skill
+"I know AWS well" doesn't define a person. Replace that point with what drives you and what you are naturally good at, for example: security as a puzzle, the desire to harden systems, doing it in your free time. With equal skills, the passionate one gets hired; the AWS skill can go on the resume or in a question at the end of the interview.
+#1503 | Steve Huynh | criterion | _aUO6n-m4pM 9:18 | With equal technical skill, the one hired is the one the craft defines
+Between a candidate who says they know AWS well and another who lives pentesting, including in their free time, you take the second. The passion must be real; it also shows culture fit.
+#1504 | Steve Huynh | question | _aUO6n-m4pM 12:05 | "What is your strongest story?", then dig into the underlying problem
+Steve asks for the strongest story (here initiative or leadership), then follows up: what was the fundamental problem solved? The follow-up reveals that Muhan made a test possible, and documented it for everyone, rather than just saving time.
+#1505 | Steve Huynh | criterion | _aUO6n-m4pM 15:19 | The scope of a story must match the target level
+Muhan's story (a wiki explaining how to test IPv6 through an EC2 instance) shows initiative and documentation, but only touches 5 to 10% of test cases: it is a really good junior story. For a mid-level position, aim for something like half of the tests, speeding up all tests or changing a broader process.
+#1506 | Muhan | example | _aUO6n-m4pM 17:00 | Second story: a dependency tool brought from 15 minutes down to 1
+Situation: a tool checked each dependency against an online database that throttled it. Action: he discovered that there was an API instead of the scraped website, and rewrote the program (then added a cache). Result: one minute instead of 15. It is a clear quantified result, judged between junior and mid-level as long as the team context is missing.
+#1507 | Steve Huynh | method | _aUO6n-m4pM 17:00 | Set the team context before the technical action
+Start with the human situation: "pentesters are good at finding flaws, not necessarily at writing their tools; someone had cobbled together a Python script that collected dependencies and kept getting throttled". This backdrop gives meaning to what the candidate did next.
+#1508 | Steve Huynh | example | _aUO6n-m4pM 19:09 | Elevate a technical story by showing that you changed the team culture
+Facts: a homemade dependency-checking script scraped a website, was throttled and took 15 minutes. Muhan found the API, rewrote it (1 minute) and added a cache. Proposed framing: "the whole team waited for the limit to clear and reran later; I showed that you could call the API and cache, and the problem disappeared". It is the change of habit, more than the Python code, that elevates the story.
+#1509 | Steve Huynh | advice | _aUO6n-m4pM 19:42 | To reach the mid level, tie the story to a process change
+Even with the culture angle, Steve rates the script story at 1.5 or 1.75 on a scale where security engineer 3 would be senior. He suggests looking for the broader review of which dependency checking was one step and what changed in it. If it is the best story available, it remains acceptable.
+#1510 | Muhan | question | _aUO6n-m4pM 20:15 | "Tell me about an initiative or a moment of leadership": what it looks for
+The question aims to find out whether the person proactively solves problems. The frequent difficulty: many small or medium improvements and no big one, hard to blend into a single story.
+#1512 | Steve Huynh | method | _aUO6n-m4pM 23:01 | Question about the biggest weakness: origin of the realization, actions under way, without sabotaging yourself
+Answer two things: how did you know it was a problem, and what are you doing now to fix it. Good triggers: feedback from your manager, or noticing that you had to log back on in the evening to finish. Be careful not to paint yourself unnecessarily in a bad light. The question is at bottom about the ability to reflect and improve.
+#1513 | Steve Huynh | criterion | _aUO6n-m4pM 23:34 | Some admissions disqualify: anything suggesting that you do personal stuff at work
+Mentioning Reddit, scrolling or LinkedIn makes people think the candidate doesn't separate personal life and work, an admission closer to "I have an addiction problem" than to an area for growth.
+#1514 | Steve Huynh | example | _aUO6n-m4pM 24:38 | Another wording: "I drop my task as soon as someone asks me a question"
+"Someone asks for my help and I drop what I'm doing to help them. It's bad for two reasons: I don't make progress on my work and I pay a context-switching cost; the other person gets what they want at my expense." The weakness is real without devaluing the candidate.
+#1515 | Steve Huynh | example | _aUO6n-m4pM 25:42 | "Distraction" weakness: talk about interruptions and notifications, not Reddit
+Bad: "I'm on Reddit and YouTube at work", which signals a confusion between personal and work life (citing LinkedIn too). Better: "a notification forces me to switch context immediately; I deal with it in three ways: blockers, supplement, meditation". You stay honest, without lying, by choosing a diplomatic wording.
+#1516 | Steve Huynh | question | _aUO6n-m4pM 27:20 | "What are you learning, how are you trying to better yourself?"
+Steve doesn't much like the biggest weakness question, but variants about learning and progress are asked. They seek to measure the capacity for self-reflection and improvement; you must be honest without giving details like "I hang around on YouTube all day".
+#1517 | Muhan | question | _aUO6n-m4pM 27:20 | "Tell me about a difficult coworker": the question Muhan dreads
+He fears the questions that force you to speak badly of someone: a bad experience with an employer or coworker who wronged him. Steve proposes starting from a real conflict and then rewording it with coaching.
+#1518 | Muhan | anecdote | _aUO6n-m4pM 30:37 | Muhan's raw dilemma: a client who wanted flaws at all costs
+A client wanted a pentest in one day (instead of four or five) to use it against another contractor and break the contract, hinting at more business down the line. Muhan judged that lying was unethical and also against his own interest, since another tester could check. After negotiating up to a day and a half and extra hours, he found only one low-severity flaw.
+#1519 | Steve Huynh | method | _aUO6n-m4pM 31:42 | Tell a conflict while leaving the other person reasonable
+Present the other person as having understandable motives, asking for something that made you uncomfortable, then how you refused and moved forward despite the disagreement. Avoid "he was sleazy and I said no". Assume good intent: someone who wants the best for their company is not a villain.
+#1520 | Steve Huynh | criterion | _aUO6n-m4pM 33:20 | A hero-versus-villain story marks you as a risk
+The other party is not there to give their version: the recruiter wonders whether you aren't the problem and whether they will be the next "villain". The interview is not a court; they have little time and are evaluating your behaviors. State the facts without judgment, then what you did.
+#1521 | Steve Huynh | example | _aUO6n-m4pM 35:28 | Model dilemma story: the client who wants a 4-day test in 1 day
+Context: a client unhappy with another contractor quickly needs vulnerabilities to break the contract. Dilemma: "it's my name and the company's name on the report, we can't fit 4 days into 1". Action: propose a day and a half with a reduced scope, do it. Result: a single minor vulnerability, disappointed client, but no botched report signed. The story is good because it has neither hero nor villain.
+#1523 | Steve Huynh | criterion | _aUO6n-m4pM 37:42 | The conflict question tests how you will deliver bad news internally
+At Meta or Amazon, an internal pentester's partner is a development team, not a shady client. Steve says he didn't get along well with many security teams that blocked his development work. The developer who asks "can we ship anyway?" is not a villain, and treating them that way worries the interviewer.
+#1524 | Steve Huynh | example | _aUO6n-m4pM 39:52 | Faced with an unreasonable person, tell of a professional reaction
+You will meet painful people; the interviewer wants to know whether you collapse, blow up or stay professional. Good form: "a vendor had very unreasonable demands; I told them so and we went to another one". The behavior matters more than the judgment passed on the other person.
+#1525 | Steve Huynh | anecdote | _aUO6n-m4pM 40:26 | A candidate who threw his team under the bus, and whom Steve didn't want to hire
+Early in his career as an interviewer, Steve asked a candidate coming from a CDN about a production incident: in his story, he was right and his coworkers were idiots who were lucky to have him. Steve imagined himself in their place, becoming the villain of his next story, and didn't want to work with him.
+#1527 | Muhan | question | _aUO6n-m4pM 43:43 | Should you act enthusiastic in an interview?
+Muhan asks whether showing much more energy than usual isn't play-acting. Steve's answer: you need to make up for what nervousness and the camera take away, while remaining yourself and without inventing anything.
+#1528 | Steve Huynh | advice | _aUO6n-m4pM 44:17 | In an interview, raise your energy: nervousness and the camera take away about three points out of ten
+An energy felt as 7 is perceived as 4, because of nervousness, hard questions and judgment. So you need to overdo it a little to get to your normal level, without lying or playing another character.
+#1529 | Steve Huynh | opinion | _aUO6n-m4pM 45:25 | Adapting your register to the interview is not being fake
+You speak differently to your mother, your manager, a coworker or your partner without ceasing to be yourself (no swear words in front of your mother). In an interview, the question is how to be the most genuine version of yourself given the professional context.
+#1530 | Steve Huynh | criterion | _aUO6n-m4pM 45:57 | People want to work with enthusiastic people: let the passion show
+Muhan said he loved security as a puzzle and practiced it in his free time: this contagious enthusiasm must come through. It is not faking, it is bringing to the surface what already exists. Conversely, one-word answers and a nervous look suggest someone who drags the mood down, even if technically good.
+#1531 | Steve Huynh | method | _aUO6n-m4pM 47:02 | Practice by filming yourself on "tell me about yourself"
+Turn on the camera, answer the question, then watch the recording: you see the lost energy points and adjust. Steve says he recommends this in his book too.
+#1532 | Steve Huynh | advice | _aUO6n-m4pM 47:36 | Make up for your energy without lying or betraying yourself
+You never lie and you don't act the opposite of your character. But someone who smiles little and loses another three points looks depressed; raising the energy only corrects the effect of the environment.
+#1533 | Muhan | anecdote | _aUO6n-m4pM 49:14 | Doing well on the technical part is not enough: Muhan failed the behavioral at Meta
+Muhan, with about three years of experience in application security, did well on the technical part at Meta but failed on the behavioral, which he had improvised with STAR and a question bank. He takes from this that you need to put forward stories with more responsibility and remove the details that mislead the interviewer.
+#1841 | Steve Huynh | criterion | gZ2V5VtwrCw 42:03 | Amazon bets on behavioral questions because the past predicts the future
+To judge whether the candidate will succeed in the job, Amazon asks questions like "tell me about a tough deadline": they want to see whether the candidate has a story, because the team will have deadlines. The company relies heavily on past performance as an indicator of future performance, and other companies are starting to imitate it.
+#1842 | Steve Huynh | question | gZ2V5VtwrCw 42:03 | "Tell me about a time you had to deal with a tough deadline"
+A typical Amazon behavioral question: they check that the candidate has a story and how they would act, because deadlines are constant in software.
+#1912 | Steve Huynh | example | hKpY693YUo8 12:08 | Founder with 12 customers versus a GitHub of tutorials
+Candidate 1: "here are my projects, a chatbot, a to-do app". Candidate 2: founder of Pet Match Pro, a playmate app for dogs, limited to Seattle, 53 users, 12 paying, about $200 a month. The second one showed that he can ship something people pay for; even if the business shuts down, he keeps a unique story.
+#1986 | Rahul | example | hQPrILnHlpQ 10:35 | Reframe "I was laid off" as a chosen transition
+Bad: "I got laid off" and the company is very mean. Better: say that you left that company, that you wanted to try building from scratch in a smaller organization and that you're glad you managed to. You don't change the facts, but you can change the meaning you give them. A striking story (for example an activation rate problem handled in three or four months) makes people remember you.
+#2000 | Steve Huynh | criterion | hU6BVxtGd5g 1:08 | When in doubt about the level, the company down-levels to protect itself.
+Hiring at too high a level has lasting consequences, slow to correct, which often end in firing, and the team doesn't have that time. Any ambiguity during the interview about the current level therefore leads to caution.
+#2003 | Steve Huynh | criterion | hU6BVxtGd5g 3:19 | The down-level is decided mostly on the behavioral part.
+Risk zone: passable coding but good behavioral, or good coding and design but poor showcasing of your experience. A solid behavioral part avoids the down-level after good technical results, and can save a loop with average technical results. If both are failed, no offer.
+#2004 | Steve Huynh | advice | hU6BVxtGd5g 3:51 | Show how good you are rather than saying it.
+The most common cause of a bad story is wanting to say you are good instead of showing it. People are storytelling animals.
+#2005 | Steve Huynh | opinion | hU6BVxtGd5g 4:28 | STAR is a bad story generator.
+Situation, task, action, result focuses too much on what happened and not enough on the character you are. The purpose of the questions is to check the match between you and the company's need.
+#2006 | Steve Huynh | method | hU6BVxtGd5g 5:01 | Use Kurt Vonnegut's "man in a hole" shape.
+First anchor your status and responsibilities on the team with the terms from the job description. Then pile up conflict, difficulties and obstacles, in several layers, then conclude with the success. The U-shaped curve makes the victory more satisfying.
+#2007 | Steve Huynh | criterion | hU6BVxtGd5g 5:34 | The depth and height of the U tell the interviewer your level.
+The beginning and the end show what level you were operating at and what impact to expect if you join the team. The depth of the dip shows the size of the problems you can handle. STAR then serves to check that the story has substance, like a linter.
+#2008 | Steve Huynh | example | hU6BVxtGd5g 7:15 | Weak answer to "simplified a system": a flat list of facts, with no role or stakes.
+Weak version: the team inherited buggy software with a risky dependency, we migrated the customers, we decommissioned it, we get woken up less at night. We know neither the person's role nor the extent of the difficulties.
+#2009 | Steve Huynh | example | hU6BVxtGd5g 7:49 | Strong version: anchor the role (team lead of eight engineers, responsible for the architecture) before the conflict.
+"I was team lead of eight SDEs responsible for several critical services of the flagship product, responsible not only for the features but for the team's whole architecture." Then you introduce the service taken over from a neighboring team because it matched the charter, and the problems that mount.
+#2010 | Steve Huynh | example | hU6BVxtGd5g 9:30 | Actions to tell for decommissioning a service: identify the customers, rally the team, get an exception.
+Pass-through mode to force customers to identify themselves, log analysis, discovery of 27 teams using it, meetings, deprecation campaign spread across the team, exception requested from the VP, three months' notice with support. Then one team resisted and escalated, which adds depth to the story.
+#2011 | Steve Huynh | advice | hU6BVxtGd5g 10:36 | The difficulties and responsibilities must be commensurate with the target level.
+The ending of the example is positive but imperfect (strained relations with the other team). The magnitude of both sides of the U and the depth of the challenges must match the targeted level, otherwise a down-level discussion follows. Make sure these challenges fall within the responsibilities of that level.
+#2012 | Steve Huynh | criterion | hU6BVxtGd5g 11:08 | Stories of junior problems don't get a senior offer.
+Make the relative judgment easy: anchor your status, show that you meet the challenges of that level and that you have perspective on what it requires.
+#2013 | Steve Huynh | advice | hU6BVxtGd5g 11:40 | Make nothing up: follow-ups expose false stories and the result is generally a rejection.
+You can simplify details or reorder for flow, but without risking your credibility. The U shape doesn't prevent you from putting your own style into it, funny or dramatic.
+#2014 | Steve Huynh | advice | hU6BVxtGd5g 12:47 | Don't tell someone else's story or portray a villain.
+Even if close to the action, you won't withstand the follow-ups. If you blacken an opponent, the interviewer may conclude that the villain is you; stay professional, especially on a difficult coworker question.
+#2015 | Steve Huynh | advice | hU6BVxtGd5g 13:19 | Never describe a perfect success.
+The ending must be positive overall but imperfect: this shows perspective and adds realism. An ending that is too clean casts doubt on authenticity.
+#2051 | Carlos Arguelles | criterion | i8xSpSwm-90 8:48 | In an interview, failure matters less than what you did after
+His story: we skipped the tests and caused an outage, we built the infrastructure and trained the company. The average engineer fixes quickly and hopes people forget; the excellent one asks what they can change so that nobody makes the mistake again.
+#2058 | Steve Huynh (name inferred) | example | j3nZR93bf5E 0:00 (clip from _aUO6n-m4pM) | Conflict story: don't play the hero against the villain
+The interviewer only has your version; if you are the hero and the other person the villain, they wonder whether it isn't the reverse. It's not a court: simply say that you were put in such a situation, that you disagreed, and how you moved forward despite that.
+#2059 | Uncertain | method | j6eqC2mZI_0 0:00 | Tell it as a pyramid, not depth first
+Going into details makes you lose the thread, as when following Wikipedia links. Start with a headline of one or two sentences that sums up the whole story, give just enough details to understand the ending, then stop and offer to say more. The person refers to their book.
+#2060 | Uncertain | advice | j6eqC2mZI_0 0:45 | Progressive detail lets the interviewer steer
+Many details don't change anything in the story, or the interviewer wanted to take the question elsewhere. Start from the high level and go down progressively, then go straight to a detail only when it is asked for.
+#2140 | Steve Huynh (name inferred) | question | ko_B5Ez0QuQ 0:00 (clip from 2_HxguGi3Ek) | "Tell me about a delivery under a tight deadline": what they're looking for
+The question aims to see delivered results, how you behave and the scale of the project kept on schedule. The company has many big projects with deadlines and wonders whether it can put you on them to deliver on time, with conduct that benefits it.
+#2153 | Steve Huynh | example | kt7HzEMHYbU 0:00 | The typical profile: good stories that sound mid-level for lack of telling them well
+Kennan, a senior front-end with 6 years of experience, has solid stories (rework of a questionnaire that was losing money, a production bug that was hard to reproduce, end-to-end tests imposed against the team's resistance) but doesn't know how to tell them at his level. Steve says he has conducted nearly a thousand interviews as a Bar Raiser at Amazon.
+#2154 | Steve Huynh | advice | kt7HzEMHYbU 0:32 | Three levers to go from mid-level to senior in a behavioral interview
+The three fixes to aim for: put your actions up front so the impact lands in the first 30 seconds, cut the superfluous so the personal contribution is unambiguous, and tie each story to a business impact. Without that, even an engineer who has good stories sounds mid-level.
+#2155 | Steve Huynh | advice | kt7HzEMHYbU 4:24 | Open with your actions, with just enough context to understand them
+Detailed context is useful but at other moments of the story. The interviewer is not going to work on the product: they don't need to know that the company does white labeling or the number of questions in the form.
+#2156 | Steve Huynh | example | kt7HzEMHYbU 4:57 | Good story opening: action, problem, stakes in two or three sentences
+Rewording proposed to the candidate: "I rearchitected an onboarding questionnaire that was complicated and fundamentally misdesigned: customers paid for a coaching call and discovered that their answers had not been saved." You add the choice between a short-term fix and an extensible solution. Any developer then understands what was done, the stakes and the problem.
+#2157 | Steve Huynh | criterion | kt7HzEMHYbU 6:04 | The chronological STAR account delays what the interviewer wants: your actions
+With STAR or CAR, you often end up telling it chronologically from the company's point of view. The interviewer wants to know what you did, to project it onto the context of the job: if you solved a big problem quickly over there, you will be able to do it here.
+#2158 | Steve Huynh | method | kt7HzEMHYbU 6:36 | Build each story as a three-layer pyramid
+1) The headline: the result in one or two sentences (extensible questionnaire delivered fast, no more errors, satisfied customers). 2) The 2-minute version (the "behavioral core") with a bit of context, the breakdown of the problem, the obstacles. 3) The base: the answers to follow-up questions (technologies, error cases, business), which you only bring out if asked.
+#2159 | Steve Huynh | advice | kt7HzEMHYbU 7:43 | Don't anticipate follow-up questions in the initial account
+You can't guess what interests the interviewer. Putting everything at the start inflates the context, with a high chance of picking the wrong details and opening threads that you don't close.
+#2160 | Steve Huynh | method | kt7HzEMHYbU 9:56 | After the short version, stop and invite questions
+Ask for example "is there a point you'd like to dig into?". This keeps you from rambling, turns the monologue into a conversation, and lets the interviewer steer you.
+#2161 | Steve Huynh | criterion | kt7HzEMHYbU 10:28 | An interviewer who quickly moves on has often gotten what they wanted
+You shouldn't infer that you answered badly. Steve, who has trained many interviewers, told them that once you have the data point, there is no need to push the story to the end.
+#2162 | Steve Huynh | method | kt7HzEMHYbU 11:34 | Slip hooks into the 2-minute version
+You mention an interesting thread without developing it, so that the interviewer asks to explore it. The inverted pyramid, where you give all the breadth and depth up front, makes you ramble and burdens the interviewer, who has to filter in real time.
+#2163 | Steve Huynh | method | kt7HzEMHYbU 12:08 | Give the interviewer the sentence they will write down
+Imagine you are the interviewer taking notes and sum up your story as they would write it: "The candidate was working on a long and rigid questionnaire, without error handling, and answers were lost; he built a flexible solution that eliminated empty answers and guaranteed availability."
+#2164 | Steve Huynh | method | kt7HzEMHYbU 14:18 | Decode the question to choose the story
+For the same story, the good angles are a disagreement, a lack of requirements or direction, a tight deadline or unreasonable stakeholders. "Cross-team work" on its own is too generic.
+#2165 | Steve Huynh | question | kt7HzEMHYbU 15:57 | What would make this project difficult for a junior?
+Coaching question to test the level of a story: could a junior present this same broken questionnaire as their greatest feat? If the account doesn't show what required a mid or a senior, you need to add stakes. The interviewer won't ask it that way but judges it during the account.
+#2166 | Steve Huynh | criterion | kt7HzEMHYbU 16:29 | The level of a story is judged on four dimensions: scope, impact, contribution, difficulty
+Scope: personal, team, cross-team or organization. Impact: higher expectations at each level. Contribution: exactly what you did. Difficulty: code, technology or other. The level of each dimension is noted and the average or median gives the level the interviewer assigns to the story.
+#2167 | Steve Huynh | advice | kt7HzEMHYbU 17:02 | Eliminate "we" when telling what happened
+The interviewer wants to know precisely what you did; "we" is of no use to them and forces them to ask for your contribution.
+#2168 | Steve Huynh | question | kt7HzEMHYbU 18:07 | Could your teammates tell this same story?
+Question that serves to isolate the personal contribution when the project belonged to the team. Good answer from the candidate: the architecture, the coordination with the back end and the breakdown of tickets with the product manager were his, the implementation was the team's.
+#2169 | Steve Huynh | advice | kt7HzEMHYbU 18:40 | Clearly delimit your part to show that you led a project with several people
+Say that you designed and architected it, did part of the implementation, and that others did the rest. The interviewer then understands that it was a five-person job with you at the head.
+#2170 | Steve Huynh | anecdote | kt7HzEMHYbU 19:13 | The candidate who claimed to have created Microsoft Azure alone
+Steve interviewed someone who claimed to be solely responsible for Microsoft Azure, even though he wasn't aiming for a high position. You shouldn't take all the glory for yourself, but you shouldn't get lost in the detail of your part either.
+#2171 | Steve Huynh | method | kt7HzEMHYbU 21:22 | State your contribution in coarse grain and with confidence (coastline metaphor)
+Just as a coastline seems longer when you measure it more finely, detailing each share makes the contribution blurry. If you designed most of it and a mid-level engineer built a small secondary subsystem, you can say "I designed and implemented the solution" without specifying 84%. The interviewer wants the contribution in broad strokes.
+#2172 | Kennan | question | kt7HzEMHYbU 22:29 | What to do when a story has no metric?
+The candidate improved robustness and testability without numbers, and refuses to make any up. Steve's answer: an impact is a measurable change; lacking a number, a qualitative measure is acceptable.
+#2173 | Steve Huynh | criterion | kt7HzEMHYbU 23:05 | Impact is a measurable change, preferably quantified, otherwise qualitative
+A trade-off between shipping fast and all the features product wanted is not an impact. A qualitative effect, such as furious coaches at the other end, counts: if that's what you have, you must use it.
+#2174 | Steve Huynh | method | kt7HzEMHYbU 25:51 | Raise the stakes by explaining the customer's business
+Without result numbers, describe who pays and what is lost: customers with 50,000 to 200,000 pounds to invest, hard to find, coaches who can't sell without the answers, other firms using the product as white label. Conclusion: the questionnaire had to be rock solid for the company to make money.
+#2175 | Steve Huynh | opinion | kt7HzEMHYbU 25:51 | Many engineers downplay their contribution for lack of seeing the business
+Without access to the income statement, you can reason about how the business works: a failed onboarding at the moment when the customer has just invested and can still back out is very costly.
+#2176 | Steve Huynh | question | kt7HzEMHYbU 28:07 | You talk about trade-offs: which ones exactly, and for what advantage?
+Follow-ups asked of the candidate who announced trade-offs without stating them: why would there be several endpoints, why was it such a big decision, what advantage and what drawback on each side? A choice presented without clear stakes sounds like an implementation detail, and Steve shows that the "rollback complexity" invoked existed in both options.
+#2178 | Steve Huynh | example | kt7HzEMHYbU 31:56 | Phrasing a trade-off in an interview without explaining everything
+"There were two perfectly valid ways of doing it, neither satisfied everyone. The better one, a single endpoint, required a dedicated back-end engineer that the other team refused because of other priorities." Any developer or manager understands without details.
+#2179 | Steve Huynh | advice | kt7HzEMHYbU 33:32 | Trust the interviewer: they know common situations
+The person you're talking to is a developer or someone who knows these scenarios. They don't need you to over-explain a resource conflict or an API choice.
+#2180 | Steve Huynh | example | kt7HzEMHYbU 34:38 | The same trade-off becomes senior when it is about a refused resource
+Final rewording: "a single endpoint or several; the better option required a dedicated back end that other teams refused". Completed with the context (buggy questionnaire, unhappy customers, extensibility goal), it is according to Steve a senior-level story: a junior doesn't run into this situation.
+#2181 | Steve Huynh | criterion | kt7HzEMHYbU 35:10 | Influence without authority is a senior signal to put forward
+Getting a back-end engineer from another team when you are a front-end individual contributor is exactly influence without authority. Solving the resource problem is part of the technical solution and deserves to be told.
+#2183 | Steve Huynh | method | kt7HzEMHYbU 37:25 | Replace each "we" with the first domino you pushed
+Each time you say "we", look for what you did to act on someone else: I pushed my manager, who pushed another, who reassigned the engineer. Without that first move, nothing would have happened.
+#2184 | Steve Huynh | method | kt7HzEMHYbU 38:29 | Build each story around what you did ("high signal storytelling")
+The biggest trap in interviews is not claiming what you accomplished, especially with "we". By building each story around your own actions, you don't have to recover your contribution afterwards.
+#2185 | Steve Huynh | question | kt7HzEMHYbU 39:02 | Is this truly your best work?
+If this is the project a candidate at the senior level is proudest of, the interviewer may see it as their ceiling. Steve asks the question to get them to look for another story or a better framing.
+#2186 | Steve Huynh | criterion | kt7HzEMHYbU 40:41 | The project you're proudest of reveals your ceiling
+A 2-month project represents only about 1/36 of a 6-year career; more scale or duration is expected for "the project you're proudest of". You need a story that is very strong in scope, contribution, difficulty or impact.
+#2187 | Steve Huynh | method | kt7HzEMHYbU 41:15 | Choose a story that is exceptional on at least one dimension
+A short project with very high impact or an ordinary project but of exceptional difficulty can serve better than a story that is medium-high everywhere.
+#2188 | Steve Huynh | question | kt7HzEMHYbU 41:47 | What is the most innovative thing you've done at work?
+The candidate tells of introducing end-to-end tests (comparing Playwright and Cypress, group of volunteer engineers, presentation to the tech leads, workarounds). The novelty and the collective effort check the innovation box, but the benefit must be shown. The same story can serve for taking initiative.
+#2189 | Steve Huynh | example | kt7HzEMHYbU 43:29 | "The result is that we now have end-to-end tests" is not enough
+Circular answer: the need was tests, we did the tests. Better: testers are more efficient, fewer incidents, bugs caught before production, for example a bug that would have taken the site down.
+#2190 | Steve Huynh | criterion | kt7HzEMHYbU 44:36 | Novelty and mobilizing others validate an innovation story
+The root of innovation is novelty: introducing something that didn't exist, with an effort that goes beyond adding a dependency and involves several people.
+#2191 | Steve Huynh | criterion | kt7HzEMHYbU 45:10 | A refactor or a tool only has value through what it changes
+A refactor after which the code does the same thing more cleanly raises questions. It becomes convincing with an effect: a feature takes 2 days instead of 3 weeks, and that gain counts as long as the software exists. The question to ask yourself: how is the world different?
+#2192 | Steve Huynh | criterion | kt7HzEMHYbU 46:15 | Claiming "fewer defects, faster deployments" calls for anecdotes to back it up
+The interviewer will expect one or two sub-stories: what the tests caught, or by how much the delivery cycles shortened.
+#2193 | Steve Huynh | method | kt7HzEMHYbU 47:49 | Set up the initial pain with vivid details
+Say that the team was so small, with no dedicated testers, that the product managers tested by hand, and that the PM bought in because it took that work off them. What seems obvious at home is not obvious to someone coming from a big company with a QA team.
+#2194 | Steve Huynh | method | kt7HzEMHYbU 48:55 | Let a detail stick out to provoke the follow-up, and reuse the story
+The same story also serves for taking initiative (bias for action): nobody had asked for it. Briefly mentioning the problems with the staging environment and access gives the interviewer a thread to dig into.
+#2195 | Steve Huynh | example | kt7HzEMHYbU 49:27 | Quote an opponent's actual sentence rather than summarizing the disagreement
+"The DevOps team pushed back a lot" is flat. "We can't create a new test environment for you, sorry" hits home, because everyone has heard this kind of line. Then tell the workaround: a suffix on fake email accounts to wipe them from the dev environment.
+#2196 | Steve Huynh | criterion | kt7HzEMHYbU 51:06 | Overcoming resistance distinguishes the senior from the mid or junior
+An engineer who cares less gets discouraged as soon as DevOps refuses and gives up; you obviously wouldn't go and tell that. Show that you held on despite the obstacles, then conclude on the impact.
+#2197 | Steve Huynh | method | kt7HzEMHYbU 52:13 | Hierarchy of evidence of impact: quantitative, then qualitative, then your word
+First numbers (incidents avoided), failing that a qualitative effect (the PM no longer has to test), and as a last resort the claim that it's better.
+#2198 | Steve Huynh | opinion | kt7HzEMHYbU 52:13 | Many seniors don't know how to choose their stories
+They don't lack material but struggle to select which ones to tell and how, and almost nobody teaches it.
+#2199 | Steve Huynh | method | kt7HzEMHYbU 52:46 | Score each story on the four dimensions
+Scope, contribution, impact, difficulty. If at least one or two reach the target level, the story is acceptable; at three or four, it is excellent.
+#2214 | Steve Huynh | criterion | l7JHKa_Qocw 15:29 | Behavioral: the hidden question is "do I want to work with this person?"
+The "tell me about a time" questions assume that past behavior predicts the future. For "a difficult coworker", the real question is "are you the difficult coworker?".
+#2215 | Steve Huynh | method | l7JHKa_Qocw 16:02 | Tell what you were thinking before acting, not only what you did
+The motivation and reasoning behind each action are the differentiating factor that almost all candidates omit. Add to each story what you told yourself at the moment of deciding.
+#2216 | Steve Huynh | example | l7JHKa_Qocw 17:08 | Disagreement with the team: weak version and strong version
+Weak: "the team wanted to ship without tests, I convinced them to wait for the critical bugs to be fixed", no visible thinking. Strong: under the pressure of a deadline on a payment system, I saw three uncovered edge cases, feared data corruption affecting thousands of customers, documented the scenarios, did a demo of the failures and proposed a modified timeline that respected the goals. The second shows that you weren't simply being difficult.
+#2218 | Steve Huynh | opinion | l7JHKa_Qocw 18:14 | An interview is more like a date than an exam: you optimize for fit
+Both sides size each other up. The best thing to offer is a view into your way of thinking when facing a hard problem.
+#2221 | Steve Huynh | criterion | lbhnKnzb3I4 2:10 | People reveal their level through the stories they tell
+If the greatest innovation of your career is a small CRUD application made in your free time, you're probably not at distinguished level. Without good stories, you may lack experience for the target job. Don't make anything up.
+#2222 | Steve Huynh | criterion | lbhnKnzb3I4 2:42 | Stories expected from a senior engineer
+They must show that you led a team of engineers through tight deadlines, unclear requirements, a lack of resources and production-blocking bugs. A junior can't talk about these for lack of experience.
+#2229 | Steve Huynh | example | lbhnKnzb3I4 9:51 | The candidate who blamed all his coworkers
+Asked about a difficult coworker, he talked about all the awful people he had worked with, to the point where it was clear he was the common element. You don't always see what's glaringly obvious: tell the interview to others to discover it. If you have no idea about the answers, you may be aiming too high.
+#2232 | Steve Huynh | example | lbhnKnzb3I4 11:28 | "I left for the money": justify why you won't leave again
+Example: "they were offering 50% more, but it was chaos, we shipped nothing, and I miss the stability and the culture here". The risk being assessed is flight: bring up a different aspect of the culture with each interviewer while repeating the main one.
+#2233 | Uncertain | method | lp1b29j0IB0 0:00 | Adapt your stories to the company's values
+Impact can also be demonstrated outside the classic measures, and each company or organization values something else. At Amazon, at least at the time the person was there, customer satisfaction came first: prepare stories that show the customers loved it. Elsewhere, this criterion may not count.
+#2236 | Uncertain | advice | m9pWPf7fHP0 0:00 (clip from _aUO6n-m4pM) | Raise your energy to compensate for the camera
+As in video or podcasting, the camera takes away about three points of energy out of ten: arriving at seven means being perceived as four. In an interview, facing hard questions and judgment, you need to compensate.
+#2237 | Uncertain | opinion | m9pWPf7fHP0 0:33 (clip from _aUO6n-m4pM) | Overdoing it a little is not being fake
+Slightly overplaying compensates for nervousness and the loss due to the camera, so as to be perceived as you really are. It's about being the most genuine version of yourself in the context of the interview.
+#2308 | Steve Huynh | criterion | oNxRxSE_eog 0:00 | Great experience is not enough if the stories don't show leadership
+John spent 19 years building and leading software at Microsoft, but after a year and many interviews as an engineering manager, he has no offer. Steve says he sees this all the time: the problem is not the experience, it's that the stories don't show the leadership. The three fixes aimed for are to cut the corporate context, own your mistakes in a way that raises your status and show your technical depth instead of talking around it.
+#2309 | Steve Huynh | advice | oNxRxSE_eog 6:03 | Remove your company's particularities to show transferable skills
+John was telling about the reorganizations and how Microsoft works. The interviewer may come from a company structured differently: you need to distill the skills necessary at your former employer into general skills, with fewer "Microsoft-isms". The hierarchy, the reorgs and decisions coming from above, even if true, make the account dull.
+#2310 | Steve Huynh | example | oNxRxSE_eog 8:12 | Open the story with the interesting part: your role and the mission
+Bad opening: explaining that he wasn't yet the manager, that it was implied, then that a series of reorganizations decided far above him had made the team inherit this scope. Better opening: "I was the manager of the team responsible for hybrid connectivity", followed by a simple definition (the teams' workloads in Azure must connect to the company's network, and the team provides the self-service to request it).
+#2311 | Steve Huynh | method | oNxRxSE_eog 8:48 | Calibrate the technical explanation to the interviewer
+Explain the problem so that a technical person understands it, without assuming they are a specialist in the domain. Facing a networking team at Netflix, John can dive straight into the subject ("connecting people in Azure to the corporate network"); at an ordinary software company, he would need to explain more.
+#2312 | Steve Huynh | method | oNxRxSE_eog 10:26 | Set up the magnitude of the problem before talking about the solution
+John went straight to what he had done (talking with the customers). Steve asks him to first frame the magnitude: connectivity requests took up to 2 weeks, which blocked big initiatives in Azure. Without the explanation of the consequence, an interviewer might think that a delay of 2 weeks instead of one is acceptable.
+#2313 | Steve Huynh | advice | oNxRxSE_eog 12:40 | Prioritize the problems: customer impact before internal efficiency
+John was putting forward the 200 hours per month of manual work by the network engineers. For Steve, the big problem is that customers couldn't ship critical workloads in Azure because the network was the bottleneck; once the customers are served, you can add efficiency gains progressively. There are levels between problems and you have to lead with the biggest.
+#2314 | Steve Huynh | criterion | oNxRxSE_eog 13:14 | An obvious point like "we automated" deserves one sentence, because it doesn't differentiate you
+Any manager who saw this manual work would say it needs to be automated: telling it at length brings no differentiation, it is only its absence that would signal a bad manager. Automation only becomes a topic if there was real finesse or a trade-off, for example applying automation in stages without stopping service to customers for 3 months, since it is an investment that only pays off later.
+#2315 | Steve Huynh | advice | oNxRxSE_eog 14:55 | Show the human stakes: how to retain a team on thankless work
+John had taken part in hiring and wanted excellent profiles, but it is hard to attract someone to a team where you process tickets to modify network configuration with no time to automate. Steve says this piques his interest as an interviewer: what John did as a leader to frame this work and keep these people is good material.
+#2316 | Steve Huynh | criterion | oNxRxSE_eog 15:28 | The interviewer grades the candidate, not the project
+Many competent people can't distinguish the parts of a story that show their agency from those that deserve one sentence. What John decided and the hard choice made when the plan failed, that is the story. You need to separate the "we" from the "me" and build the answer on the latter.
+#2317 | Steve Huynh | method | oNxRxSE_eog 16:35 | Tell the story as a choice to be made
+Presented as "whether or not to invest in automation", the decision seems obvious and the interviewer answers "of course". You need to look for the real choice or the real difficulty. Here: previous teams had already invested to bring the manual effort down to zero and had failed, so it had to be done differently.
+#2318 | Steve Huynh | question | oNxRxSE_eog 17:42 | Follow-up: why did the previous ones fail, and how did you see it when they didn't?
+Steve digs: "Why didn't it work?", "Why didn't they use good data?", "How did your team identify it when the team before didn't see it, if we assume they were rational?". He seeks to check that the story holds up and that the root cause is real. John answers that the configuration errors came back as incidents, for example an already allocated IP assigned to a second system, creating network conflicts.
+#2319 | Steve Huynh | advice | oNxRxSE_eog 19:20 | Explain your predecessors' mistakes diplomatically, without "I guess"
+You need to be able to say why the team before, professionals, did questionable things: for example juniors assigned to the subject, a culture without tests, and network things that are hard to test. Removing the "I'm just guessing" from the answer shows tact: you don't throw anyone under the bus while staying realistic.
+#2320 | Steve Huynh | example | oNxRxSE_eog 19:54 | Model turnaround story for a manager
+Proposed outline: I inherited the team, I didn't shake everything up at first; so as not to repeat past mistakes, I decided to devote time to research, which was hard because we were blocking many Azure teams. The analysis identified three root causes of the previous failures, reviewed and then confirmed, and our automation avoided them. The story is complete, shows leadership and does without the reorgs and Microsoft particularities.
+#2322 | John | anecdote | oNxRxSE_eog 21:33 | John realizes that the organizational context made his answers longer and hid the essential
+His aha moment: remove the organizational stuff and focus on what he brings as a manager, what the team brings thanks to his leadership and the direction he gives. He admits having insisted, in previous interviews, on the fact that things came from a reorganization.
+#2329 | Steve Huynh | question | oNxRxSE_eog 28:39 | Question: your goals were not aligned with those of a team you depended on
+Wording: "Tell me about a time your team's goals were out of alignment with another team that you relied on in order to reach your goal." It reveals how you handle a disagreement between teams without direct authority. Steve's follow-ups: what was this team responsible for, who was the counterpart and what management chain they reported to, what did you do when they said no.
+#2331 | Steve Huynh | criterion | oNxRxSE_eog 31:24 | A good disagreement story shows bargaining, not an immediate escalation
+Steve appreciates that John neither escalated right away nor brought out the nuclear option. There was give and take, John didn't get everything he wanted, and the compromise seems reasonable: auto-approval in specific cases, not across the board, and taking back responsibilities that should have belonged to his team.
+#2332 | Steve Huynh | advice | oNxRxSE_eog 31:57 | A story that is too smooth is not believable: put the friction back in
+An account where you ask, get a no, propose something else and everyone says yes rings false. Replace the "and then"s with "but"s: for example the other team had already finished its planning and had committed to its stakeholders, it would have been necessary to drop a commitment or fit in the work.
+#2333 | Steve Huynh | method | oNxRxSE_eog 33:36 | Enrich a cross-team conflict: opposing priorities and a misunderstanding about effort
+Give their roadmap and acknowledge that their priorities were sometimes more important than the request. Show the misunderstanding about effort: their seniors had inflated the estimate (about three times, 6 months), while the requesting team had done a lot of work on its side to minimize their load. Present the solution as a migration of responsibilities that made sense architecturally.
+#2335 | Steve Huynh | method | oNxRxSE_eog 35:48 | The three pillars: right scope, yourself at the center, link to impact
+1) Choose stories according to the target role and level: the one whose scope matches the job you want, not necessarily the one you're proudest of. 2) Put yourself at the center: build the answer on your decisions and judgment, otherwise the interviewer will ask the inevitable follow-up. 3) Connect your contributions to the result that matters to them, so as not to hope they make the link themselves.
+#2336 | John | advice | oNxRxSE_eog 37:31 | Coaching is worth it, even paid, because it is practice
+John takes away that there are places to add technical depth and others where you shouldn't dig too much. He recommends coaching, especially to nervous people: it's an opportunity to practice that never hurts.
+#2543 | Uncertain | advice | sgAZe8jOf9Y 0:00 | Your mistakes are less serious than you think
+About "tell me about a time you really screwed up": at work, information is imperfect, as in poker and unlike chess. There are more problems than people, systems too big to hold in your head, and risk everywhere. So mistakes are inevitable.
+#2544 | Uncertain | method | sgAZe8jOf9Y 0:40 | Separate the decision from the outcome to tell a mistake
+A bad decision can have a fine outcome, and a good one a bad outcome: judge the decision separately. Phrase the mistake this way: "I should have done this, I didn't do it because I thought reality was different, and it turned out it wasn't".
+#2639 | Steve Huynh | criterion | v3Pn71WQmOI 0:00 | A good resume is not enough: you must tell it sounding senior
+Many mid-level engineers get stuck at senior interviews despite a fine track record, for not knowing how to tell their stories at that level. Steve speaks as a former principal at Amazon and bar raiser, with nearly a thousand interviews conducted.
+#2640 | Steve Huynh | method | v3Pn71WQmOI 1:10 | Rehearse your introduction until you no longer think about the words
+An introduction is an art: say it so many times that you no longer think about each word. This lets you focus on the message rather than the wording.
+#2641 | Steve Huynh | example | v3Pn71WQmOI 3:25 | Bad introduction: the chronology of the teams instead of the person
+Aaron went through the teams (Alexa then Bedrock), what they did and their organizations. Steve answers that he wants to know Aaron, that there is too much context about organization and projects. An intro must talk about the candidate, not give the history of their teams.
+#2642 | Steve Huynh | criterion | v3Pn71WQmOI 3:57 | The employer doesn't hire the team: state your own contribution
+Too much "we did" blurs what the candidate achieved themselves. You must be clear about your contribution and results. "We" remains acceptable for a very big initiative, provided you identify the subproblem you carried.
+#2643 | Steve Huynh | advice | v3Pn71WQmOI 5:04 | The introduction must send a signal of fit with the company
+Each element of the intro must help the recruiter judge whether you fit the target company. E.g. rewording for Aaron: "I've been at Amazon for 6 years, on the engineering side of language science and understanding, at Alexa and AWS Bedrock", which signals that he is an engineer and not a scientist.
+#2644 | Steve Huynh | method | v3Pn71WQmOI 6:11 | Extract a single hard problem, simple to state, to spark interest
+In a complex project, isolate a subproblem that can be phrased simply, so that the interviewer thinks "I wouldn't know how to solve it". E.g.: Alexa without a wake word without triggering during a movie.
+#2645 | Steve Huynh | method | v3Pn71WQmOI 7:18 | State the problem without giving the solution in the intro
+Say "I solved this problem" without explaining how: if the interviewer doesn't see the solution immediately, they judge the candidate clever. Giving the solution right away (a rules engine with conditions) removes the magic, because solutions are often mundane.
+#2646 | Steve Huynh | advice | v3Pn71WQmOI 8:23 | A well-defined problem is 90% of the solution
+Phrasing the problem in few words does most of the work: once the framing is given, the solution seems obvious ("everyone has built a rules engine").
+#2647 | Steve Huynh | criterion | v3Pn71WQmOI 11:40 | Cut details that are true but useless
+Mentioning for example the internal/external service distinction makes the interviewer prepare to have to remember it and wastes attention. If no story depends on that detail, don't say it: aim for a high signal-to-noise ratio.
+#2648 | Steve Huynh | example | v3Pn71WQmOI 13:19 | Good framing of the Bedrock problem: text only versus multimodal
+Instead of citing S3 and sizes: "The LLM evaluation framework only handled text, easy because it's small, with shortcuts to go faster. The scientists wanted multimodal evaluations, but videos are gigantic and those shortcuts no longer work." This shows a hard problem without drowning the listener.
+#2649 | Steve Huynh | criterion | v3Pn71WQmOI 14:27 | The interviewer compares the size of your problems to their own
+They do pattern matching: are your problems junior, mid-level or senior level, and do they match those of the hiring team? The size of the solution follows that of the problem, which must therefore be described clearly.
+#2654 | Steve Huynh | question | v3Pn71WQmOI 22:14 | Key follow-up on a technical story: "Why is it hard?"
+When a candidate describes a rework to extend a system, Steve asks why it is hard when a simple interface seems to suffice. The expected answer is about a cluster of constraints: not breaking what exists, tight deadline, disagreements about the degree of extensibility, particularities of the domain.
+#2655 | Steve Huynh | method | v3Pn71WQmOI 23:50 | Bring out the constraints (especially the deadline) to make the story hard
+Without constraints, the story sounds like "we'll get it done eventually". Find in your notes the deadline (e.g. three weeks, date promised without having been consulted) and the choice between hacking together a specific path or building something generic.
+#2656 | Steve Huynh | example | v3Pn71WQmOI 25:29 | Improved version of the extensibility story
+"My manager wanted more flexibility on the data, multimodal, and to get out of a very specific Docker, with little time. I could hack something together or do a bit more; I designed something fairly robust and met the deadline. I no longer work on it, but I see that others have extended my code." The emphasis is on the choice and the lasting impact.
+#2658 | Steve Huynh | advice | v3Pn71WQmOI 27:07 | Add concrete numbers and names to the result
+Say for example that the target was three customers and there are now fifteen, and cite the exact models and versions added. Since you are still in the job, go and get the real numbers.
+#2659 | Steve Huynh | question | v3Pn71WQmOI 27:38 | "Tell me about a conflict with a coworker"
+Question asked to Aaron. It aims to see whether the candidate crushes others or knows how to move forward with people who think differently. Follow-ups: how did you move forward despite the disagreement (new arguments, new data, escalation, commitment), and what was the framing.
+#2660 | Aaron | example | v3Pn71WQmOI 28:12 | "I avoid conflicts, I don't have a story"
+Aaron explains that when there are two defensible designs, he lets the passionate coworker win, and so finds no real conflict. Steve answers that this very situation can make a very good story, provided you show the assessment of the stakes.
+#2661 | Steve Huynh | criterion | v3Pn71WQmOI 29:17 | The conflict question checks that you make progress despite disagreements
+Capable people are bound to diverge. The interviewer wants to rule out the stubborn one who never changes their mind and turns everything into a battle. Sometimes you must insist, sometimes give in; the important thing is to show that you move forward.
+#2662 | Steve Huynh | method | v3Pn71WQmOI 30:22 | Present the opposing point of view as rational
+Explain "I wanted to do it this way for X, Y, Z" and "they did for A, B, C." Avoid the story "they wanted to do the stupid thing, I pushed through the right one and everything went well." Then show how things moved forward.
+#2663 | Steve Huynh | criterion | v3Pn71WQmOI 30:53 | The disagreement you choose reveals your level
+A conflict over tabs versus spaces proves nothing. Choose a disagreement with a person and on a subject that show the target level (with a senior engineer, or setting the reality on the ground against an "armchair" principal who doesn't see the details).
+#2668 | Steve Huynh | example | v3Pn71WQmOI 41:23 | Example of a conflict story: SQL versus NoSQL
+"I wanted SQL: range queries, indexes unknown at the start, relational data to join. The team wanted Dynamo, a table in three seconds, with no complex schema or approval to get." Nobody is right: you show the reasons on both sides (Dynamo offers global tables and DAX) and then how things moved forward.
+#2669 | Steve Huynh | method | v3Pn71WQmOI 42:29 | Closing the conflict story: move forward, without triumphalism or demonizing
+Possible outcomes: escalation with an objective third party, a reversible decision (two-way door) that can be migrated later, or disagree and commit. Don't invent a success with applause, don't come across as stubborn, don't vilify the other side.
+#2671 | Steve Huynh | anecdote | v3Pn71WQmOI 44:06 | Steve's book: don't cheat about effort, aim for fit
+A first draft of his book advised talking about working nights and weekends; readers found it toxic. His conclusion: the interview is for showing fit. If you care about balance and the company has none, it's not a matter of storytelling, you're better off not going there.
+#2673 | Steve Huynh | example | v3Pn71WQmOI 45:46 | Show a thoughtful concession, not submission
+Don't say "I do what the other person wants." Say: "I evaluated it, and it wasn't that important" when the options are equivalent. Aaron, who avoids conflict, can tell about a disagreement this way without seeming passive.
+#2674 | Aaron | opinion | v3Pn71WQmOI 47:28 | Getting coached helps shape your stories
+Aaron says these nuanced questions are hard to work on alone and that the opinion of a very experienced person helps a lot. He also said he used to tell his stories differently every time; the framing of the problem, especially for someone outside Amazon, was what made it click.
+#2686 | Colin Lernout | criterion | v87stFQMFNY 12:08 | The manager looks for the highest success rate with the least effort
+What makes them pay more is being a shortcut: having already done projects close to the ones the team is going to do. The manager is ready to pay more and to fight behind the scenes for it. Fit for the role weighs more than a number found online.
+#2747 | Steve Huynh | question | w1fasv4ffuY 0:00 | Amazon: "Tell me about an important disagreement with your team or your manager"
+The question assesses the "Have Backbone; Disagree and Commit" principle. Three elements are expected: backbone (you dared to speak up), the disagreement (stating your position clearly and understanding the other person's) and commitment (how you react when you don't get your way: you invest yourself instead of slamming the door). A good answer checks all three.
+#2769 | Steve Huynh (name inferred) | criterion | wpn4H9BrbE0 0:00 (clip from v3Pn71WQmOI) | The interviewer compares the size of your problems with their own
+They do pattern recognition: is the problem described at a junior, mid-level or senior level? They set it against the problems of the role to be filled. Even without the solution, describing your problems places your level; they want to hear that you have handled problems as big or bigger.

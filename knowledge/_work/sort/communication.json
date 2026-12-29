@@ -1,0 +1,204 @@
+{
+ "subtopics": [
+  {
+   "title": "Give the answer first and dose the context",
+   "entries": [
+    {
+     "ids": [
+      2115,
+      2116,
+      1578,
+      1316
+     ],
+     "title": "Conclusion first (BLUF, bottom line up front), context on demand",
+     "detail": "A stalled career often comes from the way you communicate, not from technical skill: you build up to your conclusion instead of starting with it, and you give everything you know when two sentences were enough (Steve, nearly 20 years at Amazon and then principal engineer, says he has coached thousands of engineers on this). If you remember only one technique: state your point first. Picture a pyramid with the point at the top and the rest supporting it; ask yourself what your point is before explaining. Start with the answer and not with the project history, especially with senior people, so they know why it matters. Check that you understood the question, otherwise ask for clarification. At Amazon, they say the answer is yes, no, a number or \"I don't know, I'll find out\". Give the shortest accurate answer, then stop: the follow-up shows which context is of interest, and only then do you go down into the detail (\"just-in-time context\"). A sign that you started from the bottom: after 3 minutes, you say \"basically, what I mean is…\". Practice with no stakes: put the request or conclusion in the first sentence of your next email; record yourself for one minute and watch yourself until the awkwardness passes. Have clear ideas, so know your subject, before opening your mouth."
+    },
+    2118,
+    2120,
+    2121,
+    135,
+    1579,
+    2117,
+    1576,
+    2123
+   ]
+  },
+  {
+   "title": "Adapting to the audience and simplifying",
+   "entries": [
+    2467,
+    1385,
+    1092,
+    1069,
+    130,
+    920,
+    2665,
+    2177,
+    1162,
+    2466,
+    2119,
+    2122,
+    2357,
+    2356
+   ]
+  },
+  {
+   "title": "Listening and asking good questions",
+   "entries": [
+    1575,
+    {
+     "ids": [
+      1573,
+      1142
+     ],
+     "title": "Ask questions that contain your expertise rather than lecturing",
+     "detail": "Start from the conclusion you want to announce, look for the single fact that led to it, then ask the question about that fact. Instead of \"we'll never make the date\", ask \"When does the security review start?\" (it takes at least 6 weeks) and let the room draw the conclusion. Likewise, on the scaling of permissions management, asking the question instead of announcing \"this is going to break\" shows deep understanding without trying to impress: a question carries a premise within it. The lecture makes you look junior, and in a big company others often know just as much."
+    },
+    1574,
+    1183,
+    2759,
+    2760,
+    1572,
+    239
+   ]
+  },
+  {
+   "title": "Preparing for a meeting",
+   "entries": [
+    1138,
+    {
+     "ids": [
+      1581,
+      1140
+     ],
+     "title": "List in advance the questions that will come up and prepare the answers",
+     "detail": "Before a big meeting, take 30 minutes to list the likely questions: which questions would it be strange for no one to ask, what matters to this group, which objections will come. There are only a limited number of them: for each one write a good one-sentence answer, polished, with a few metrics, that you give immediately. If no one asks one of them, ask it yourself, which shows that you explore and anticipate. Few people do this: so you come across as the most senior person in the room, and you are free to listen."
+    },
+    3,
+    1580
+   ]
+  },
+  {
+   "title": "Speaking up in meetings",
+   "entries": [
+    1137,
+    1571,
+    1190,
+    1115,
+    1577,
+    1186,
+    2620,
+    {
+     "ids": [
+      2452,
+      2454
+     ],
+     "title": "Don't answer with a bare \"I don't know\" when you're expected to lead",
+     "detail": "Interesting work is ambiguous: sending the problem back to the manager, who is themselves waited on by their stakeholders, costs you the next topics. In a no-stakes situation, freely say you don't know in order to learn. When people are counting on you, add what comes next: where you are stuck, what you have tried, the options you are hesitating between. Caught off guard in a meeting, use the formula \"I don't know the answer to that specific question, but here's what I do know\", followed by a solid ending that gets the group back on track. If you have time, come to your manager with \"here's where I'm stuck and what I'm doing next\" so that they only have to say yes or no."
+    },
+    2537,
+    1139
+   ]
+  },
+  {
+   "title": "Speaking confidence and practice",
+   "entries": [
+    4,
+    2,
+    6,
+    5,
+    921,
+    1191,
+    604,
+    1,
+    2347
+   ]
+  },
+  {
+   "title": "Flagging problems, progress and bad news",
+   "entries": [
+    1095,
+    1590,
+    1097,
+    1990,
+    159,
+    2459,
+    1886,
+    1887,
+    1591,
+    1549
+   ]
+  },
+  {
+   "title": "Convincing and selling an idea",
+   "entries": [
+    490,
+    1472,
+    617,
+    1536,
+    491,
+    1985
+   ]
+  },
+  {
+   "title": "Disagreements, boundaries and workload",
+   "entries": [
+    1356,
+    2456,
+    2457,
+    1522,
+    1526,
+    {
+     "ids": [
+      645,
+      646
+     ],
+     "title": "Make the real cost and your workload visible before assuming malice",
+     "detail": "A manager, away from the details, always imagines the task as simpler (\"can't you just add a column?\") and thinks they are asking for 10 minutes when it's 10 hours, even with AI; product managers too. Be wary of the word \"just\": ignorance is not malice. Explain the difficulty, list for example your eight responsibilities and what has blown up, ask them to prioritize, or point out \"this is the sixth request this week\". The manager is often unaware of your constraints, and a good part of the work produced is useless (reports no one reads anymore, zombie projects). Those who answer \"too bad\" despite the information are to be avoided."
+    },
+    653,
+    641
+   ]
+  },
+  {
+   "title": "Writing: documents, plans and proposals",
+   "entries": [
+    1996,
+    {
+     "ids": [
+      1570,
+      748
+     ],
+     "title": "Turn the chain of questions and answers into a document to bring others on board",
+     "detail": "Each answer leads to more precise questions. The chain that leads to the path forward keeps a trace of the journey and provides the material for a document or presentation that brings others up to speed on what was discovered; it also makes it possible to lead others to your findings through the Socratic method."
+    },
+    1145,
+    1871,
+    286,
+    2465,
+    716,
+    2614,
+    2242
+   ]
+  },
+  {
+   "title": "Relationships with coworkers and tone",
+   "entries": [
+    {
+     "ids": [
+      842,
+      2087
+     ],
+     "title": "Social skills are learned like programming, by starting small",
+     "detail": "Greeting and smiling at coworkers or at someone you know seems negligible to a logical mind, but familiarity opens many doors and lets you get closer to them. Once these gestures are practiced, you learn many other things."
+    },
+    1181,
+    2407,
+    2297,
+    1891,
+    1457,
+    2569
+   ]
+  }
+ ]
+}

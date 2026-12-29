@@ -1,0 +1,230 @@
+{
+ "subtopics": [
+  {
+   "title": "Amazon's culture and its Leadership Principles",
+   "entries": [
+    {
+     "ids": [
+      67,
+      2807
+     ],
+     "title": "Why Amazon is intense and succeeds: the Leadership Principles at the core",
+     "detail": "According to Steve, ownership, bias for action, customer obsession and working backwards form the core from which the other Leadership Principles flow; ownership and agency are at the heart of Amazon. The intensity, and the reputation as a stressful company, come from an entire company whose people pursue their goals by refusing \"good enough\". This is also what explains Amazon's success. Understanding this helps in interviews, in reviews and in promotions."
+    },
+    835,
+    838,
+    363,
+    146,
+    834,
+    837,
+    788,
+    1411,
+    877,
+    879,
+    1495
+   ]
+  },
+  {
+   "title": "Evolution and internal differences at Amazon",
+   "entries": [
+    {
+     "ids": [
+      1718,
+      1719,
+      2071
+     ],
+     "title": "According to Chris Brown, former senior principal, Amazon has moved to \"day two\"",
+     "detail": "Having recently left after being a senior principal, Chris Brown (name inferred for the excerpt) answers yes: Amazon has become a very different company, where almost everything takes a lot longer. He thinks he observes a new stratification, which did not exist before, between managers and very senior IC engineers (the principal engineer community). He is unsure of the cause, perhaps the arrival of outside executives less steeped in the Leadership Principles. Steve recalls that in the past, senior VPs used to tell principals that their door was always open to tell them everything."
+    },
+    409,
+    1720,
+    433,
+    1722,
+    1721,
+    1758,
+    1723,
+    1724
+   ]
+  },
+  {
+   "title": "Comparing companies: culture, speed and tooling",
+   "entries": [
+    427,
+    324,
+    325,
+    469,
+    470,
+    {
+     "ids": [
+      850,
+      1897
+     ],
+     "title": "NeetCode: in a big company you polish and reverse course, on your own product you ship fast",
+     "detail": "At Google, he spent weeks on work that never went to production because of a change of direction. At Amazon, he liked the \"just do it\" spirit more, with design and unit tests. On his own app and his simple projects, there is very little bureaucracy: he deploys as fast as possible, gets it working, then afterwards cleans up what was left rough, and he does not write unit tests."
+    },
+    1896,
+    1210
+   ]
+  },
+  {
+   "title": "Titles, levels, promotions and team organization",
+   "entries": [
+    1781,
+    {
+     "ids": [
+      428,
+      1443
+     ],
+     "title": "Promotion: 45 seconds at Facebook, a document of dozens of hours at Amazon",
+     "detail": "Dave Anderson (name inferred for the excerpt), who came from Amazon, recounts a review cycle at Facebook in California: a manager proposes a promotion and lists the projects delivered, a few people (two in one version) ask quick questions, and it is approved in about 45 seconds. At Amazon, it took a document representing dozens of hours of work. He was stunned by the absence of a formal process."
+    },
+    1777,
+    1778,
+    1784,
+    {
+     "ids": [
+      435,
+      443
+     ],
+     "title": "How Amazon introduced free transfer between teams, approved by Bezos",
+     "detail": "Before, you had to spend a year (12 months) on a team before you could move, and a director or VP could block a transfer by declaring the person critical. The only way to escape an organizational problem was to quit: high attrition, some teams exceeded 100% per year. Dave Anderson (name inferred for the excerpt) first asked whether others thought the rule was bad; bar raisers agreed. HR and the bar raisers wrote documents (two separate documents), taken to Jeff Bezos and his team; Jeff approved and announced the change. The problem moved from the IC to the manager, where it gets solved quickly."
+    }
+   ]
+  },
+  {
+   "title": "Performance review, stack ranking and managers",
+   "entries": [
+    2219,
+    1642,
+    1153,
+    1152,
+    1447,
+    1647,
+    925,
+    926
+   ]
+  },
+  {
+   "title": "Layoffs: mechanisms and causes",
+   "entries": [
+    293,
+    758,
+    {
+     "ids": [
+      294,
+      1809,
+      1810
+     ],
+     "title": "A layoff is a recursive algorithm on the org chart: know which group you are in",
+     "detail": "Starting from the top, each leader sorts their direct teams into three groups: subtree fully protected (core business, strategic bets), subtree fully eliminated (outside the core, easy to hire back later), or to be triaged with finer cuts. For the third group, the process starts again at the level below down to the individual contributors, who end up on the kept or laid off list. You have to know which group you are in: in the first, stay in it; in the second, nothing could have saved you; you can only act in the third, where some stay and others do not, and where actions improve your chances."
+    },
+    296,
+    {
+     "ids": [
+      530,
+      663,
+      1332
+     ],
+     "title": "Layoffs push up the stock and serve as cover to remove people",
+     "detail": "Steve suspects a financial maneuver: the stock goes up when layoffs are announced. The waves also serve as cover to part ways with people who are low performers or difficult to fire or push out otherwise. At Meta, with record profits (earnings), he considers the cut self-inflicted, a wound you inflict on yourself."
+    },
+    {
+     "ids": [
+      662,
+      1331
+     ],
+     "title": "AI as cover, like the economy in 2007-2008",
+     "detail": "The guest (Demetri Spanos) sees about 50% resemblance to tech and finance before big layoffs (2007-2008): curves rising so fast that people allow themselves risky things. Back then, companies were already suspected of invoking the economy to push up the stock price; today AI would play that role: announcing layoffs makes the stock climb."
+    },
+    661,
+    456,
+    759,
+    372,
+    654,
+    529,
+    527
+   ]
+  },
+  {
+   "title": "Hiring: processes and limits of interviews",
+   "entries": [
+    35,
+    217,
+    259,
+    261,
+    262,
+    267,
+    544
+   ]
+  },
+  {
+   "title": "Incidents, post-mortems and operations reviews",
+   "entries": [
+    767,
+    {
+     "ids": [
+      1232,
+      1738
+     ],
+     "title": "Amazon's COE: a blameless post-mortem that turns failure into collective learning and a fix",
+     "detail": "The COE (correction of errors) is Amazon's post-incident analysis, which aims for a blameless culture of failure. A big screwup generally requires failures on multiple layers, like the aligned holes of Swiss cheese. Each major COE raised the collective level, provided you have this culture. Steve cites Carlos, a senior principal, then an SDET, who had forgotten to load test a service that went down on a Black Friday: instead of being fired, he was asked how to keep it from happening again, and every service now has a load test by default. The Prime Day outages around 2018-2019 generated about 30 COEs and major decoupling efforts that would never have been prioritized otherwise."
+    },
+    1467,
+    1740,
+    {
+     "ids": [
+      70,
+      1473
+     ],
+     "title": "Google monorepo versus Amazon micro repos: two testing cultures",
+     "detail": "Google has 120,000 engineers working in a single repository with no branches, which requires excellent tests before merging and gives a company-wide blast radius. Amazon used micro repos and version sets, with a blast radius limited to the \"two pizza\" team, hence some complacency. Carlos Arguelles wants to bring tests closer to the development loop, while staying efficient because it is expensive."
+    },
+    {
+     "ids": [
+      425,
+      1013
+     ],
+     "title": "The AWS operations meeting: very demanding, at about $45,000 an hour",
+     "detail": "For Dave Anderson (name inferred), it was his best meeting at Amazon: about 200 people (Charlie Bell, sometimes Jassy, all distinguished, senior principals, principals and L7 managers) reviewed incidents from all of AWS, at a cost estimated at around 45,000 dollars an hour. Distinguished engineers debated with VPs and someone non-technical would get torn apart there. Elsewhere, there was no equivalent at the VP level."
+    },
+    {
+     "ids": [
+      426,
+      1014
+     ],
+     "title": "The AWS wheel: presenting your operations in front of all of leadership",
+     "detail": "The \"wheel\" randomly picked, among all the AWS development teams, the one that had to present its operations: you had to be ready, and without technical mastery you would get torn apart. Steve notes that to lead AWS, a business profile was nevertheless chosen rather than the technical person who ran this meeting, who then went elsewhere."
+    }
+   ]
+  },
+  {
+   "title": "AI in companies: metrics, tokens and adoption",
+   "entries": [
+    667,
+    2603,
+    2591,
+    2593,
+    2595,
+    2594,
+    1972,
+    2504,
+    2525
+   ]
+  },
+  {
+   "title": "Diversity and the place of women in tech",
+   "entries": [
+    1429,
+    1425
+   ]
+  },
+  {
+   "title": "Relationship between the employee and the company, compensation and guardrails",
+   "entries": [
+    2073,
+    1247,
+    170
+   ]
+  }
+ ]
+}

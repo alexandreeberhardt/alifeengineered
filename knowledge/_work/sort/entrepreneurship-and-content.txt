@@ -1,0 +1,202 @@
+#16 | Steve Huynh | anecdote | -btyrTuVi24 0:00 | His start on YouTube: more than 100 hours for the first video
+A developer at Amazon for 20 years, he nonetheless struggled with editing, sound, the teleprompter and lighting. The equipment cost thousands of dollars, each video took at least a week and his first 25 were fairly bad.
+#17 | Steve Huynh | method | -btyrTuVi24 2:13 | Affiliate marketing: teach a useful idea and briefly mention the product
+Choose an interesting idea related to a product, teach it in a piece of content, briefly mention the product and put the affiliate link in the description and pinned comment. You lead with something useful instead of hard selling, and the affiliate disclosure must be visible. A simple mention of his timer in a long video generated nearly 3,000 clicks.
+#18 | Steve Huynh | opinion | -btyrTuVi24 4:24 | When AI does the production, ideas are the differentiator
+If tools handle filming, editing and graphics, what sets you apart is an interesting angle, a contrarian position, a product you truly love, with taste and a point of view. Providing your own words and script makes the result noticeably better. Video sponsored by the tool presented.
+#20 | Steve Huynh | advice | -btyrTuVi24 11:01 | Lower the cost of experiments, try many and double down on what catches on
+Most videos don't go viral, his included: expecting passive income from a single Short leads to disappointment. When a test costs minutes instead of days, throw 10 ideas out in the month and push the ones that work, watching each clip in full before publishing.
+#57 | Steve Huynh | advice | 0kMWWm3BnBQ 12:15 | Ship an app used by real people, even ten users
+Most projects die on GitHub; most podcasts don't get past 3 episodes, reaching 20 makes you an exception, as does earning 1 dollar. Publish on the App Store or deploy and look for users, with the help of AI tools for the boilerplate code, debugging, documentation and marketing. The point is to manufacture the real experience you're missing, not to build a unicorn.
+#74 | Steve Huynh | anecdote | 1QF-3dchcL8 4:55 | YouTube seen as a long-term investment, without quitting his job
+In 2022 the channel went from about 289 to 8,542 dollars and views were multiplied by 20, but it is still at a loss. He reinvests the revenue in content and keeps his job as long as that isn't enough, with a long-term commitment.
+#179 | Steve Huynh | anecdote | 3gk93625r-o 18:20 | The YouTube channel was born out of pandemic free time
+He was working on live sports streaming and all the leagues had stopped: for the first time in his working life he had a lot of time. He decided in 2020 to start the channel and published his first video in January 2021. At the end of 2022 the channel was not yet profitable and he postponed leaving; he decided to leave Amazon at the end of 2023.
+#205 | Steve Huynh | method | 557a30Ss_44 6:05 | High-leverage side project: a presentable deliverable in one month
+Define the artifact (deployed site or app, code on GitHub, posts) and its quality, then time-box it to about a month: shorter and it's hardly notable, longer and you risk not finishing. It doesn't need to be complete, but you need a presentable milestone.
+#243 | Stefan Mai | anecdote | 58mpmDJkFI8 34:18 | He put off entrepreneurship for almost 15 years
+He wanted to start a business very early but built up skills in companies, useful but not decisive for being a good entrepreneur, before taking the leap. Not finding the same impact in big tech knocked down his excuses.
+#250 | Stefan Mai | method | 58mpmDJkFI8 45:23 | Watch users over their shoulder to understand a product failure
+The product was used without winning people over. They asked users to use it in front of them, which gave a lot of feedback and revealed the lack of trust.
+#251 | Stefan Mai | anecdote | 58mpmDJkFI8 45:23 | Hello Interview pivoted from an AI mock interview to human coaching
+Their first product, an AI interview simulator, saw little adoption: users didn't trust it and wanted contact with them. They did mock interviews themselves, then recruited coaches (senior staff level on average), then published free content, before returning to guided practice with rubrics written by hand over hundreds of hours.
+#277 | Arjay McCandless (name inferred) | opinion | 5aNjmxS0i1E 0:00 (clip from hOYzvUQKq8s) | Trust and data: the biggest moats right now
+Longstanding trust and data are among the best protections of established companies. The person is nevertheless surprised that Siri remains so weak compared with ChatGPT.
+#278 | Arjay McCandless (name inferred) | opinion | 5aNjmxS0i1E 1:07 (clip from hOYzvUQKq8s) | Incumbent software makers hesitate to break their users' habits
+Apple can't risk upsetting all its customers, and if Adobe replaced Photoshop's keyboard shortcuts with a chat, the experts would be furious. These companies will have to adopt the new technology or get crushed by AI-native startups.
+#457 | Philip Su | opinion | BgE6yfblex0 18:15 | Small size becomes an advantage because moats are shrinking
+With vibe coding, three people in a garage will be able to reproduce a large share of applications; only companies living off rents will remain protected. He cites Google+: Google, 30 times bigger than Facebook, with better infrastructure and bonuses tied to G+, collapsed under the weight of its own organization.
+#458 | Philip Su | example | BgE6yfblex0 20:30 | AI lets one person alone ship products that were once impossible
+In his view GDP will rise because capital and organizational barriers are falling. A friend who left Microsoft is developing a small game alone with Unity and has AI produce the art, where designers would have had to be hired. It's not Blizzard level, but enough to sell a 99-cent app.
+#485 | Philip Su | example | BgE6yfblex0 55:48 | Build for your own need, where the leaders are bad
+Apple Podcasts and Spotify have about 75% of the market and the third, Google, had only 3% before it shut down, a sign in his view that the rest is bad. He created Superic because he listens to podcasts all day and wanted missing features, like subscribing to a topic.
+#518 | Demetri Spanos | example | DF5M5CJi9sM 25:45 | "Solo unicorn" strategy: an expert surrounded by AI who builds a product
+A second third of his peers is trying to build a product alone, replacing about fifty good engineers with AIs. The engineer provides at the top the domain expertise, engineering management, project breakdown and sense of market value, to sell the product or get it acquired. These attempts only started in the second quarter and the results are not yet known.
+#520 | Demetri Spanos | example | DF5M5CJi9sM 27:23 | Alternative: an AI-powered solo dev shop
+The last third, with no product idea, plans to leave big tech to build apps or marketing presences for small businesses by driving AI agents. He knows agencies that only do restaurant websites and do very well. He sees no obviously better strategy than these three paths: hang on, solo unicorn or solo shop.
+#524 | Steve Huynh | example | DF5M5CJi9sM 32:17 | An elk calling practice app, built by a non-developer with AI
+A friend of Steve's, comfortable with technology but not a developer, vibe coded a mobile web app that analyzes your imitation of the call for elk hunting, and is preparing an iOS version. Steve draws a counterargument from it: from the outside, you wouldn't know it had been entirely generated.
+#548 | Steve Huynh | anecdote | DF5M5CJi9sM 1:12:52 | Startups that pivoted to a trendy tool saw their base evaporate
+Steve cites founders who went through YC who, six months earlier, had pivoted to installing OpenClaw for customers; that niche has largely died out. He draws from it the question of how to build a business on such shifting sands.
+#549 | Demetri Spanos | advice | DF5M5CJi9sM 1:14:34 | Aim for a niche the models won't absorb, where brand and distribution matter
+A generic AI tool risks being built in by the frontier labs within a few months. People he knows are targeting niches, such as booking exotic 50,000-dollar trips that are very complex to coordinate, until now too small to justify an app. The app is easy; the hard part is brand, access, marketing and distribution.
+#555 | Steve Huynh | opinion | DF5M5CJi9sM 1:21:47 | A question to ask about an AI product: what is its moat?
+Steve is very optimistic about Jev but thinks the frontier labs will quickly buy it or develop the equivalent. He also wonders whether such a low price is sustainable for the company.
+#594 | Sundas Khalid (name inferred) | opinion | EyJ3KQQ2XcY 0:00 (clip from XvtuW0UN4aA) | Looks matter in content creation
+Since she lost weight, people treat her differently. She never films without getting ready (makeup, outfit); the algorithm favors good-looking people because viewers, who bias it through their engagement, prefer them. You have to play the game.
+#693 | Philip Su | opinion | HLxA1Gh-x3g 29:26 | Some will keep creating even without being able to make a living from it
+Like musicians, some developers would write software even without being paid (open source), out of interest. Even if the market value fell to zero, a fraction of people (he says one tenth) would keep building, and those contributions would deserve to be rewarded.
+#694 | Steve Huynh | opinion | HLxA1Gh-x3g 31:06 | Taste is not enough without execution skill, but that gap is narrowing
+Six years ago, Steve didn't know how to make videos: he can judge a good video without being able to reproduce it, his taste exceeding his skill. AI will soon make it possible to imitate for free and to extend a product, and value will shift toward what AI can't do.
+#700 | Philip Su | opinion | HLxA1Gh-x3g 39:19 | Ideas versus execution: we'll soon know which one mattered
+In the 1980s ideas were everything; since 2000 people keep repeating that execution is everything. If AI makes execution easy, we'll see within two years (according to him) whether good ideas are enough or whether the world is short of them, in which case execution remains the limiting factor.
+#705 | Steve Huynh | anecdote | HLxA1Gh-x3g 46:36 | Steve works more on his own than at Amazon and has to choose his size
+He left software about two years earlier for videos and a podcast, and works more than in corporate. He hesitates between remaining a small team that leaves time for family and golf, or maximizing growth (becoming a MrBeast or a Mark Rober, or launching a startup again).
+#715 | Philip Su | example | HLxA1Gh-x3g 58:44 | Reclassify a software project as a hobby when it becomes too easy to copy
+Philip thinks that within a year someone will be able to reproduce his podcast player by changing two features. He concludes that he probably can't make a living from it and that it's better to see it as a hobby he loves, while still wanting to produce something others value.
+#717 | Steve Huynh | method | HLxA1Gh-x3g 1:02:02 | Steve's newsletter: AI for brainstorming, a human for writing and proofreading
+He dumps his notes, asks AI for examples he may have forgotten, then writes it himself. He hired a human proofreader who returns the copy in less than two hours, for lack of success at removing the AI smell from the text with AI. Example: a "layoff emergency kit" sent the very day Amazon's layoffs were announced.
+#773 | Steve Huynh | anecdote | JG9lGCybKWM 3:23 | Getting his first student promoted to staff level convinced him to scale through content.
+During his paternity leave, he was making videos and running the first cohort of his promotion program. He has helped dozens of people move up a level, and the internet lets him help far more of them than the closed doors of Amazon.
+#790 | Aneesh Chopra | anecdote | L4-sJcTr0YU 6:02 | A mentor's nudge to dare to found a company
+Aneesh was hesitating to start a company because he didn't know any investors. Rick promised three introductions, adding that if he didn't come back to resign, he would fire him on the spot (jokingly). Aneesh left to found his company in 2008.
+#817 | Aneesh Chopra | advice | L4-sJcTr0YU 30:52 | A niche at 200-500 dollars a month is more viable than ever
+Since software can do much more, you can target a niche two orders of magnitude narrower with the same business size, where current software spending (a dental practice) seems too low. With a dozen to a thousand people who have your problem, solve it 90% and not 20% and charge 200 to 500 dollars a month.
+#819 | Aneesh Chopra | opinion | L4-sJcTr0YU 33:04 | When switching costs drop, product quality decides
+There have always been cheap or open source alternatives to Salesforce; what protects the leaders is their sales force and their enterprise references. Falling migration costs force you to win through the product rather than by holding customers hostage.
+#820 | Aneesh Chopra | opinion | L4-sJcTr0YU 34:41 | New entrants are better off targeting new markets
+In existing categories, established players that integrate AI (like Clutch for credit unions) are the trusted channel. A new company is better positioned in a market that didn't exist, where incumbents have no distribution advantage.
+#845 | NeetCode | anecdote | LLUldqkvS6g 17:17 | His channel was born from a problem he was experiencing himself
+During the pandemic, his LeetCode videos got 50 views versus millions for "day in the life" videos, but people told him they got them unstuck. He kept going because the solutions online explained nothing. He didn't expect such success.
+#846 | NeetCode | method | LLUldqkvS6g 17:51 | Stand out by explaining in depth and intuitively, not by giving the solution
+He draws diagrams so the person understands why the algorithm works instead of memorizing it. Nobody did it that way, and he thinks he was the first.
+#853 | NeetCode | opinion | LLUldqkvS6g 26:44 | AI being able to clone a site doesn't worry him: a company's value lies elsewhere
+Front end, database and payments can already be generated; code execution would require someone competent to guide the AI. If cloning becomes trivial, coding interviews will probably have lost their importance and he will do something else.
+#903 | Steve Yegge | anecdote | MFsYKQdcdz0 44:05 | AI revived his game Wyvern, which was almost abandoned
+Developed for nearly 25 years, he had practically stopped it for lack of being able to keep up with players' requests. With AI, he and his volunteers move fast enough to consider reinventing it, and that is what brought him out of retirement.
+#915 | Steve Huynh | advice | MHdPt46R6ec 3:17 | Share your project idea rather than protecting it
+Ideas are worth almost nothing; what counts is execution and the tenacity to carry the project through to delivery. You have to sell the idea, get people excited and make sure everyone gets something out of it and can put their name on it. Hiding the idea or splitting it up between people prevents you from getting there and from recruiting.
+#963 | Uncertain | method | OE4lIN235EQ 28:05 | Test short formats by repurposing long-form, over 6 to 8 weeks
+Decision debated for Steve: don't create Shorts from scratch but cut 3 to 5 clips out of each long video, done by someone else. Cap his time at about 2 hours a week, set the cutting rules in advance so as not to block on his approvals, and only continue if it clearly brings new viewers to long-form.
+#965 | Uncertain | advice | OE4lIN235EQ 32:31 | A single call to action per clip, with a tracked link
+The Hormozi agent advises aiming for five clips per video rather than three. Since the criterion is subscriptions, each clip must carry a single clear call to action, with a tracked link from day one to have a starting point.
+#974 | Peter Yang | opinion | OE4lIN235EQ 42:50 | AI helps edit tweets but drafts poorly from scratch
+Peter has no agent that publishes or drafts for him. He uses it for research and has a skill fed with his best tweets to learn his voice and polish his drafts.
+#1009 | Guest (name unknown) | anecdote | PZWVcb69YtY 0:00 | Showing your face when you sell a product
+The guest started his YouTube tutorial channel without showing his face, then showed it because selling a product without saying who he is made him uncomfortable. He thinks he might have been more popular by showing it sooner.
+#1010 | Guest (name unknown) | anecdote | PZWVcb69YtY 0:00 | A YouTube channel can be a problem at a large employer
+Once at Google, he was afraid to show his face because of the possible complications tied to his channel. He knows other Google employees who were asked to take action on their videos.
+#1031 | Steve Huynh | anecdote | Q9yTbdsL1aI 16:11 | Chasing the algorithm instead of usefulness
+Videos about AI and a viral post pushed him to make more, which flopped. A message from a woman engineer who, after rewatching his storytelling video three times, passed a staff interview she had been aiming for for 2 years, brought him back to impact: he had confused attention with influence.
+#1200 | Steve Huynh | method | Rm3noBbrSSc 1:05 | The flywheel: content, clients, knowledge
+Content (YouTube, newsletter, podcast, LinkedIn) creates attention and trust; part of the audience becomes coaching clients; the sessions produce knowledge that feeds content and book. The strength is in the links between the three.
+#1201 | Steve Huynh | opinion | Rm3noBbrSSc 2:12 | Content is for building trust, not just for making money
+Sponsors, subscriptions and ads bring in money, but the main goal is to grow attention by giving value to people who care about their careers. Some of them will then want real help.
+#1202 | Steve Huynh | figure | Rm3noBbrSSc 2:47 | Revenue of Steve's business
+In 2025: 985,000 dollars in total, including about 312,000 from sponsorships and 673,000 from coaching (the Top Tier program, for engineers and scientists aiming for good performance reviews and promotions). He is targeting 2 million the following year. About 200,000 YouTube subscribers and 40,000 on the newsletter.
+#1203 | Steve Huynh | anecdote | Rm3noBbrSSc 4:26 | His book on the behavioral interview
+Technical Behavioral Interview, an Insider's Guide synthesizes nearly a thousand interviews as a bar raiser at Amazon and hundreds of coaching sessions; #1 in job interviewing on Amazon.
+#1205 | Steve Huynh | method | Rm3noBbrSSc 7:14 | Getting out of the coaching bottleneck
+From one-on-one (capped by his calendar, raising prices was not enough) to group coaching (clients learn from each other), then to a team of coaches recruited from former clients promoted to principal, and a Notion agent on the transcripts that the coaches query on Slack without replacing their judgment.
+#1223 | Michael Novati | advice | S9ioPP-n-iI 23:21 | To unlock a first job, create a small business with real paying customers
+This isn't about a funded startup: create an LLC, a Stripe account and get 10 people to pay for your project. Feedback from paying customers and the features built for them develop taste and judgment, sometimes enough to land the first job.
+#1250 | Michael Novati | opinion | S9ioPP-n-iI 1:00:51 | The million-dollar SaaS "vibe coded" in a weekend ignores the reality of a company
+Paperwork, insurance, legal and compliance make a company very hard. Large customers often require SOC 2 compliance, impossible in a weekend. He encourages people to try but with realism, because some lose weeks chasing this myth.
+#1254 | Michael Novati | opinion | S9ioPP-n-iI 1:07:34 | A founder must accept that their company may no longer have a reason to exist
+If Formation no longer helps people prepare for interviews, whatever they become with AI, it must change or disappear. A company that takes money without providing value should not exist. A startup that can't accept this idea is probably doing something wrong.
+#1268 | Steve Huynh | anecdote | TRgJT5gHXxo 0:32 | YouTube channel, community, newsletter, paid product and two children, all while working full time at Amazon.
+Over three years, while keeping his job, he launched these projects, renovated his house, took family vacations, photography workshops and golf trips. He uses this to say it's possible and sums up his method with the acronym SIDE.
+#1330 | Steve Huynh | anecdote | VODqG1zx_-o 0:00 | Full-time creator: he is busier than before
+He made videos for 3 years alongside a stressful job at Amazon with two children. After leaving his position of 18 years, his days are still full: he hired a team, agreed to write a book and built a studio. It's Parkinson's law: work expands to fill the space, but this time Amazon is no longer the one benefiting.
+#1404 | Sundas Khalid | anecdote | XvtuW0UN4aA 9:23 | Her first YouTube video broke through because it told a unique story
+She moved from Instagram Reels to YouTube because 30 seconds weren't enough to go deep on data and tech. Her first video, filmed on a webcam in her basement, went viral: in it she told her non-technical path as a self-taught data scientist. Today her content earns her more than her salary at Google.
+#1405 | Sundas Khalid | anecdote | XvtuW0UN4aA 10:30 | YouTube performance metrics are emotionally draining
+YouTube ranks each new video among the last ten: "1 out of 10" is the euphoria you're after, "10 out of 10" the nightmare. Still, she prefers YouTube to everything else.
+#1430 | Sundas Khalid | opinion | XvtuW0UN4aA 44:30 | Looks matter in the algorithms, so you get ready before filming
+She acknowledges using her looks: she doesn't film without doing her hair, putting on makeup and getting dressed, having seen the difference. According to her, the algorithm favors attractive people because humans prefer them and push them up.
+#1431 | Sundas Khalid | opinion | XvtuW0UN4aA 45:38 | The creator economy is still underestimated
+Working in both advertising and content, she believes a huge potential is not yet tapped. She cites a study forecasting about 450 billion for the creator economy, double that of 2024.
+#1446 | Sundas Khalid (name inferred) | anecdote | ZtcL0nTzU1Q 0:42 (clip from XvtuW0UN4aA) | Her first video, made in the basement on a webcam, went viral
+She thinks it's because she was telling her unique story: a self-taught data scientist from a non-tech background, which inspired a lot of people.
+#1566 | Ethan Evans | anecdote | aTshQwxKk4Q 45:48 | Ethan created a chatbot of himself to scale
+Retired from Amazon, he coaches leaders and receives several thank-yous a day, but reaches only a tiny share of professionals. His chatbot, available 24 hours a day, is used to prepare management conversations and delicate communications.
+#1567 | Ethan Evans | opinion | aTshQwxKk4Q 46:55 | Not everything needs to be a short video
+Short video is good for some things but there are signs that it damages attention; the trend of wanting to hook people in 8 seconds should stop.
+#1595 | Steve Huynh | method | blsDqix1xSI 0:00 (clip from 557a30Ss_44) | Four criteria for a side project that helps your resume
+The project must be presentable, time-boxed, teach one big thing without excessive ambition, and be documented by building in public. Quoting Feynman: what you can't explain simply, you don't understand. You don't need to be an expert: creating what would have helped you before you started is enough.
+#1674 | Christophe Bisciglia | example | efC1_kSIGhA 9:31 | A pain with no one to call became his company
+While testing Hadoop across a dozen disciplines, he saw uses outside the web and above all that operating the system at scale was painful, with no support to call. That is the problem he chose to commercialize.
+#1676 | Christophe Bisciglia | anecdote | efC1_kSIGhA 12:13 | Prepare your departure before quitting
+Eric advised him not to quit right away: make a plan, find co-founders and an investor, and leave once the term sheet is signed. He then confirmed the conversation by email and got a written "okay", without going through the legal department, which remains a very particular case.
+#1677 | Christophe Bisciglia | example | efC1_kSIGhA 12:45 | Without experience, first recruit an experienced co-founder
+At 28 and with no leadership experience, he first recruited Mike Olson, who had built Sleepycat and sold it to Oracle, then experts in the technology from Facebook and Yahoo. The team raised 5 million with a simple PowerPoint and an open source project: that was Cloudera.
+#1678 | Christophe Bisciglia | method | efC1_kSIGhA 14:58 | Build a community with free content
+He organized the first conferences, built a training team and gave away a ready-to-use virtual machine with a week of filmed courses. Anyone could become operational, which proved central to the product.
+#1679 | Christophe Bisciglia | anecdote | efC1_kSIGhA 16:05 | Cloudera's first product was born by accident from support
+To simplify their support, they required all customers to use the same packaged version, which became the first distribution. They were trying to build management tools, but the market wanted standardization.
+#1680 | Christophe Bisciglia | example | efC1_kSIGhA 16:36 | The first commercial opportunity: going into production
+Open source was enough in development, but once the business depended on it, predictability was needed, and each company had to have its own expert. Cloudera sold a standardized distribution, training, certification and services; the licensed product only came years later.
+#1682 | Christophe Bisciglia | anecdote | efC1_kSIGhA 20:30 | A founder can be outpaced by their company's growth
+Cloudera grew so fast that someone more capable was hired for everything he wanted to do, which is hard to accept even if it's best for the company. He wanted mentoring from the CEO and advice to learn how to lead, there wasn't time, and he got frustrated before being pushed out.
+#1684 | Christophe Bisciglia | anecdote | efC1_kSIGhA 22:10 | The market wanted something other than the initial pitch
+Cloudera had promised investors industry-specific applications, leaving the platform to open source. That was wrong: the market wanted a "Red Hat for Hadoop".
+#1686 | Christophe Bisciglia | advice | efC1_kSIGhA 24:54 | Start with what you know how to build
+Without ever getting to the planned vertical application, they built a personalization platform, because their first engineer came from that field. He doesn't think it's bad to start from what you know.
+#1687 | Christophe Bisciglia | advice | efC1_kSIGhA 25:28 | Raise less, at lower valuations
+His second company raised 5 and then 18 million without having a product, with only a vision and customer validation. He would raise less to give himself time to grow into what he was seeing.
+#1688 | Christophe Bisciglia | opinion | efC1_kSIGhA 26:33 | Every funding round takes a little control away from the founder
+Investors can later correct a valuation that is too high (preferred shares, conversion ratios), so their risk is lower than the founder's. For the same dilution, raising 3 instead of 5 and then 6 instead of 18 million would have forced a focus on the product instead of looking at the horizon.
+#1689 | Christophe Bisciglia | anecdote | efC1_kSIGhA 30:27 | Turn down debt when you don't believe the sales forecasts
+With 8 to 9 million in the bank and nearly a million burned per month, he had a term sheet for 10 million in venture debt, to be repaid. The model required a revenue ramp forecast by sales that he didn't believe in: taking the money amounted to accelerating toward a wall.
+#1692 | Christophe Bisciglia | anecdote | efC1_kSIGhA 33:13 | In retail, missing the fall means losing the year
+A contract not signed before October didn't start before February because of Black Friday, and about 1.5 million was missing to hold on. He offered to fund it himself if the investors waived their pro rata rights; they refused and the company was liquidated.
+#1703 | Christophe Bisciglia | opinion | efC1_kSIGhA 49:41 | Execution and people matter far more than the idea
+For any good idea, assume ten other people have already had it. NDAs mean almost nothing and he refuses to sign one to hear an idea.
+#1707 | Christophe Bisciglia | example | efC1_kSIGhA 53:36 | With a technical background, AI and APIs give you an edge over your peers
+He automates his hotel's back office with Zapier and the booking API, and prepares a year of newsletters in one day, which his hotel industry peers wouldn't know how to do. He says he doesn't see jobs being eliminated in his business.
+#1752 | Chris Brown | opinion | frqiUkjxAOE 46:37 | One person with AI has much more leverage than five years ago
+He thought the era of the company born in a garage was over, for lack of capital. AI tools, including for hardware, and small-batch circuit board manufacturers like JLCPCB or PCBWay changed his mind. Very small outfits can be powerful again, such as turning a $20 board into a $200 product.
+#1753 | Chris Brown | figure | frqiUkjxAOE 48:16 | Funding rounds have exploded, AI is bringing down the cost of trying
+Opscode's series A was 2.5 million dollars and he monitored the burn rate constantly; a few years later series A rounds reached 20 million or more. Direct access to models lets solo people test their ideas for far less.
+#1867 | Steve Huynh | anecdote | gd_q_evF6QI 2:43 | Steve lacks time, not ideas, for YouTube
+After 18 years of school and 18 years at Amazon (30 years of coding), he has more than 100 ideas in reserve. In three years of the channel he has only made about thirty videos, less than one a month, and wants more in-depth content now that he is leaving Amazon.
+#1911 | Steve Huynh | method | hKpY693YUo8 10:28 | Get a dollar from a stranger to change categories
+In the United States: create an LLC (less than an hour online, with an EIN number), open a business bank account, open a Stripe account, then use AI to build a product that solves a problem, up to the first customer. Along the way you learn marketing, pricing, payments, refunds and support, skills employers look for.
+#1953 | Steve Huynh | opinion | hOYzvUQKq8s 1:04:07 | Idea of a "Vibe Code Olympics"
+Bring together the best AI-savvy developers for timed events (build a site, create the most fun game in 3 hours). Arjay suggests a jury that doesn't know who made what.
+#1963 | Arjay McCandless | anecdote | hOYzvUQKq8s 1:17:27 | Arjay lives off content and two products after big tech
+He publishes on YouTube, Instagram and TikTok (system design, load testing) and, with his wife, runs full time a Duolingo-style app for system design and an AI-based wedding planning app with a few thousand users.
+#1969 | Arjay McCandless | opinion | hOYzvUQKq8s 1:22:53 | A project with real users teaches business context, useful for moving up
+The main benefit of side projects remains educational, especially since many engineers will never dare to announce them. But receiving customer requests and deciding whether to act on them makes you understand the business, which is important as you progress as an engineer.
+#1971 | Arjay McCandless | opinion | hOYzvUQKq8s 1:26:45 | Writing the software is only a small part of the battle
+The number of apps submitted has exploded while the number making money is slightly down: a lot of bad software. A solo builder also has to tell the story of the product and convince people it's worth their time; engineers who strike out on their own often don't know this.
+#1983 | Jason Goodison | advice | hQPrILnHlpQ 7:09 | Do things without waiting for the opinion of those around you
+Now a founder, he looks for people who take initiative, spot problems and optimizations and don't need to be coddled. For a product to sell, don't ask your parents or your business friend whether it's a good idea: just do it and see.
+#2021 | Steve Huynh | method | hmxrOkhUWZ4 3:54 | Preparing a video: thumbnail and titles first, then the target comment and the structure
+He starts with the thumbnail and title, writes at least 10 title ideas, works backwards from the type of comments he wants to receive, then sets the concept and structure (intro, parts, conclusion) before the content. The script then goes through a rewrite before filming.
+#2343 | Anjali Viramgama | anecdote | p5-ldzaAa5E 1:44 | Publishing her class notes brought her 17,000 followers overnight
+Early in her studies, she turned her notes into Medium posts reshared on LinkedIn. An article explaining eight data structures in very simple words took her account to 17,000 followers overnight.
+#2344 | Anjali Viramgama | opinion | p5-ldzaAa5E 3:25 | Teaching with lived analogies keeps its place in the face of AI
+According to her, knowing your audience and knowing what makes them understand a concept remains a human touch. AI's analogies are sometimes off the mark; hers start from everyday life. A creator who really knows how to simplify still has room.
+#2355 | Anjali Viramgama | method | p5-ldzaAa5E 17:44 | From comment to explainer video: question, research, analogy, visual object
+Ideas come from comments, work, conferences. She reads (Google, ChatGPT) until she understands fully, then looks for an analogy with everyday life, adds small visual objects (attention drops) and films.
+#2359 | Steve Huynh | opinion | p5-ldzaAa5E 23:10 | Content creators benefit from giving the illusion of learning
+Steve cites a study: people who watch a lot of dart videos are more confident but not better. He acknowledges the trap for creators: the satisfaction of passive learning serves retention more than competence.
+#2412 | Kun Chen | anecdote | q3ca41YIZjc 48:18 | Building a zero to one platform reveals the business complexity
+Back at Microsoft, he had to handle the contracts with the studios, their revenue so that they would stay, the advertisers, things that other functions handled at Facebook. He had completely underestimated business development and money.
+#2486 | Demetri Spanos | opinion | rMi8-c1T0Ao 29:19 | Publishing an 80% skeleton and letting everyone finish it with their AI: an unstable model
+If the added value is not in the details, the skeleton ends up in the training data and the project is "finished" once published; a new Postgres could have stopped 15 years ago.
+#2503 | Steve Huynh | opinion | rMi8-c1T0Ao 52:19 | The world is not saturated with creations: truly striking works are missing
+Against the idea that there are already enough games, Steve wants more of them and more varied ones. Demetri adds that we have plenty of decent things but not one extraordinary work for each person each month, when time is scarce.
+#2507 | Steve Huynh | anecdote | rMi8-c1T0Ao 58:54 | Steve stopped coding when he left Amazon to focus on his channel and his business
+When he left his job at Amazon in 2024, he decided to stop writing code because it was a distraction from building his YouTube channel and his business. With agents, he thinks he may never write a line again except because he wants to.
+#2521 | Steve Huynh | question | rMi8-c1T0Ao 1:08:48 | A test for an AI project: if AI gets twice as good, does that help or hurt your business?
+The question reveals whether the product rests on a current limitation of the models, which the labs will absorb. Many discover that progress hurts them; it would then have been better to wait. Especially useful in a startup.
+#2522 | Steve Huynh | example | rMi8-c1T0Ao 1:09:23 | Sometimes the right strategy is to wait: the case attributed to Apple
+Steve says the right decision would often have been to do nothing and wait for the labs. Demetri cites the unverified belief that Apple avoided the race and prepared hardware to run AI.
+#2523 | Demetri Spanos | advice | rMi8-c1T0Ao 1:09:56 | Be wary of long-term bets built around an AI company
+Skill files, context files, plumbing and RAG may soon be built into the model. Unless the product is distinctive enough to interest an acquirer like OpenAI, he would be very cautious.
+#2548 | Casey Muratori | anecdote | suZ2Gt6i8do 0:33 | Casey co-hosts a podcast about AI without using it himself
+His friend Dimitri Spanos, an AI researcher for decades with no audience, wanted to be able to talk about it; Casey agreed out of friendship. He plays the naive one there: he gets the expert talking, whom he considers frank and without a hidden agenda, and learns thanks to this regular slot every few weeks.
+#2792 | Arjay McCandless (name inferred) | example | yketT_syJdY 0:35 (clip from hOYzvUQKq8s) | Niche markets become profitable with cheaper software
+A fishing app for Gen Z (5 million people) would not have justified five developers and the maintenance; with a single person, it becomes profitable. We can expect a multiplication of software companies (age, opinions, female founder) instead of a few giants.

@@ -1,0 +1,122 @@
+#56 | Steve Huynh | method | 0kMWWm3BnBQ 11:07 | Get a referral, even without knowing anyone
+Look for your connections at the company and ask for a referral. Otherwise, contact engineers on the team that's hiring, take a sincere interest in their challenges and ask for advice about the process. At worst they ignore you, at best they refer you (often with a bonus for them) and follow your application.
+#225 | Stefan Mai | method | 58mpmDJkFI8 13:15 | Getting noticed comes through relationships that vouch for your skills
+Candidates whose skills other engineers can confirm don't struggle. If you have little experience and nothing that sets you apart, build those ties before you need them: work with other engineers, find them on LinkedIn, comment on their posts, so that they support and guide you when it's time to apply.
+#349 | Maddy Zhang | anecdote | 7FKNmNYAP-4 35:46 | Posting online brought her her best friend and a community
+She started posting out of boredom during the pandemic, and an account dedicated to women engineers shared her post. That is how she met another Google employee, from another country and another team: weekly virtual coffees for two years, then more than 12 countries visited together.
+#498 | Christophe Bisciglia (name inferred) | advice | DBU_GxjDnMA 0:00 (clip from efC1_kSIGhA) | Early career: don't go it alone
+Before starting a venture, spend a year or two in an organization you admire: that is where you meet a future cofounder or a first engineer. You also gain much more credibility than a founder with no experience of success. The guest attributes most of his success to having started out surrounded by remarkable people.
+#561 | Ethan Evans (name inferred) | opinion | DnAhFNv21oE 0:00 (clip from aTshQwxKk4Q) | "Who you know" counts more than "what you know"
+The person took a long time to admit it, and it goes against the grain for technical people. Good relationships open doors, for the one who is liked and trusted rather than for the smartest one who isn't known.
+#569 | Steve Huynh | advice | E0SfGdeVzQE 0:00 | Take advice from people who have already failed
+They must also have succeeded, but those who are young and have only known success are less reliable. The best advice comes from people who have scars and good stories about how they got them.
+#579 | Steve Huynh | advice | E0SfGdeVzQE 6:43 | Keep up your friendships and make efforts to create new ones
+Making friends gets harder with age. Keep the ties with at least one conversation a year, a birthday message or a meme.
+#587 | Steve Huynh | advice | E0SfGdeVzQE 11:43 | Find your tribe online
+Online communities let you meet people on the same quest and grow together, especially for ambitious tech professionals (he has his own Discord).
+#621 | Ethan Evans | method | Gf0pR4_bv-o 18:26 | Check references on a manager before joining them
+You're almost never the first to work with this person: find someone who has worked for that boss or at that company. Example: a candidate in the second stage found two former direct reports, from different periods and with no connection to each other, who both said they hesitated; it was a clear signal to back off. This is playing politics to your advantage, ethically.
+#775 | Steve Huynh | advice | JG9lGCybKWM 4:31 | Don't take advice from people who haven't lived and solved the problem the way they say they did.
+He advised others to look for roles that make them grow without doing it himself. So he applies this criterion to his own case: you should only listen to those who have lived the problem and solved it in the way they describe.
+#789 | Aneesh Chopra | anecdote | L4-sJcTr0YU 5:30 | Daring to criticize a vice president created a mentorship
+At 23-24, Aneesh went to see Rick Dalzell, an Amazon SVP, after an all-hands meeting to tell him what was broken and how to fix it. They met every month: Aneesh kept him informed about emerging technologies, Rick helped him navigate Amazon.
+#791 | Aneesh Chopra | opinion | L4-sJcTr0YU 6:35 | A junior brings leaders what they don't see
+New grads are the closest to emerging technologies and uses, which executives aged 40 or 50 don't know. The exchange between leaders and juniors is a matter of survival for the company: so a junior has something to offer.
+#866 | NeetCode | advice | LLUldqkvS6g 44:36 | To stand out, build an infrastructure project rather than yet another front-end clone
+For example an AWS Lambda clone: you run into interesting problems, the resume stands out and a post on Twitter can get noticed. Few people do it because it's hard, which is precisely the opportunity.
+#867 | NeetCode | advice | LLUldqkvS6g 46:46 | Follow Twitter to see new tech arrive first, filtering out the noise
+Past the spam, major events sometimes show up there before the Wall Street Journal. Steve adds that you have to accept being the filter and be wary of Grok's hallucinations.
+#868 | Uncertain | method | LNOkdRDyYGo 0:00 (clip from p5-ldzaAa5E) | Keep a minimal online presence: one post a week
+You can't just reappear on LinkedIn when you're looking for a job and reach back out to six-year-old contacts. At minimum, post once a week, five minutes on the weekend: summarize something you read, share an article, explain a project. People know what you're doing and opportunities arrive in private messages.
+#871 | Steve Huynh | example | MEbpm-Xo1Eg 0:00 | Message template for reconnecting with a contact
+"Hey, I was thinking about you the other day, remember when [a good shared moment], what are you up to?" Sent to people you already know, according to him it is sure to get a positive reply and a real conversation.
+#1036 | Steve Huynh | advice | Q9yTbdsL1aI 22:17 | Introduce yourself by who you are and are becoming, not by your old title
+During a transition (promotion, career change), past experience is part of the story without being the whole story. You don't need anyone's permission to evolve.
+#1038 | Steve Huynh | advice | QItzhtTQO9g 0:33 | Take advice from people one or two career steps above you
+To judge a piece of advice, you have to look at the context: who gives it and how. Ideally, the person is one to two career progressions further than where you want to get to. Steve applies the test to himself: a principal engineer at Amazon, his advice is valid for someone in tech aiming for senior, staff or principal, not for becoming an actor.
+#1039 | Steve Huynh | method | QItzhtTQO9g 1:04 | Filter advisors by their success, their behavior and their track record
+Avoid those who have never achieved the success you seek. The person should seem happy, not be toxic with those around them, impress you on some point, and have already succeeded when giving this kind of advice. In his case, he says he has helped dozens of people get promoted or move into software development.
+#1182 | David Markley | method | RhGbvprFzGw 1:24:34 | Networking for introverts: slower but deeper
+Lean on extroverted friends who widen the circle, learn something from other people's interests, start one-on-one, practice. Accept that it takes more time.
+#1246 | Michael Novati | anecdote | S9ioPP-n-iI 54:14 | The most sought-after engineers go through long-term relationships with recruiters, not through LinkedIn
+Novati states that the very best engineers at Facebook didn't display a LinkedIn, or they would seem to be looking. Very senior recruiters maintain over 10 years friendships born for example from a week of recruiting at Stanford. He specifies that deleting your LinkedIn doesn't make offers arrive.
+#1248 | Steve Huynh | advice | S9ioPP-n-iI 57:32 | Early in a career, building an online presence attracts recruiters
+Steve is in favor of creating an online brand, especially early on, so that recruiters understand who you are. He sees many benefits in it and disputes that all the best people don't care about it.
+#1278 | Anjali Viramgama (name inferred) | method | Tk3SveTCbHE 0:00 (clip from p5-ldzaAa5E) | Three messages a day to land internships
+Each day: 1) to someone admired, say why and offer a coffee, without expecting a reply; 2) to a senior engineer or manager, explain why you deserve an internship; 3) to a peer, propose an exchange of introductions to recruiters (Meta for Google). This third type had the most impact, because those were the people who replied.
+#1340 | Steve Huynh | advice | W8gD8FlR11A 0:00 | Look for a mentor one to two steps above
+The distribution of levels is a very flat pyramid: three steps up or more, people are scarce, busy and in high demand. Aim for the next level and don't skip steps: a junior works on becoming mid-level, not senior. A mentor can even be at the same level as you; writing to a distinguished engineer is premature and a bit disrespectful.
+#1341 | Steve Huynh | method | W8gD8FlR11A 1:06 | Distinguish sponsor, coach and mentor
+The sponsor uses their authority to create opportunities (getting you into a training program). The coach assesses your situation and proposes a plan. The mentor responds to specific points you bring, based on their experience. "I'm not getting promoted, do something" calls for a sponsor; "I don't know why" a coach; "I need to become a better team lead" a mentor.
+#1342 | Steve Huynh | method | W8gD8FlR11A 2:47 | Bring a mentor a goal, a behavior or a skill
+Goals: manager or IC, big company or startup, backend, frontend or generalist. Behaviors: a difficult coworker or manager, when to speak up in a meeting, a deadline without support. Skills: code, system design, writing, time management. A bounded, clear-eyed request asks for less than full coaching.
+#1343 | Steve Huynh | advice | W8gD8FlR11A 4:26 | Be ready to receive hard truths before looking for a mentor
+It takes honest work on your gaps and accepting being vulnerable to emotions like regret, inadequacy or shame. The mentor may be clumsy in their frankness; receiving criticism without getting defensive is a skill. Don't ask for an opinion you will ignore or deny.
+#1344 | Steve Huynh | method | W8gD8FlR11A 6:01 | A good pitch: a specific need and why this person
+Say exactly what you want help with and acknowledge that the person can help you grow on that point: it shows the reflection you've done and flatters them. Stay informal (a coffee, a one-on-one) without imposing the word "mentor"; many mentoring relationships are never named.
+#1345 | Steve Huynh | advice | W8gD8FlR11A 6:33 | Start small: a coffee once in a while, not an hour a week
+If you don't know the person well, asking for a weekly hour is huge. Offering a coffee from time to time, especially if they were going to get one anyway, makes the yes easy.
+#1346 | Steve Huynh | method | W8gD8FlR11A 6:33 | Thank your mentor concretely
+Take one of their on-call shifts if they're on a neighboring team, praise them on the internal recognition tool or write a glowing note to their manager. Mentorship should benefit everyone: people help less someone who only takes.
+#1348 | Steve Huynh | method | Wgb3xWca_UQ 1:36 | Distinguish coaching and mentorship
+The coach assesses where you are and proposes a tailored action plan (for example: learn to design large-scale systems). With a mentor, it's the mentee who arrives with a specific topic, and the mentor tells how they did it in a similar situation. A prolonged mentorship can turn into coaching, but it's the mentee who provides the starting point.
+#1352 | Steve Huynh | question | Wgb3xWca_UQ 4:54 | For goals, question the Socratic way
+The answer comes from the person, you don't decide for them. Questions: what is going well and less well in your life and your work? Are there people around you who have what you want? People you definitely don't want to be like? Why? They help interpret your situation and clarify the target.
+#1403 | Sundas Khalid | method | XvtuW0UN4aA 8:18 | Celebrating her small wins in public broke her isolation
+The only woman on her team of data engineers at Amazon, with no one who looked like her on the floor, she had strong impostor syndrome. Around 2015-2016, she started posting on Instagram photos of her work, her conference talks and her finished projects. That is how she met women with similar paths, which made her less isolated.
+#1433 | Steve Huynh | advice | YxWEaTTZTqY 0:00 | Go to in-person networking events, with someone
+All the participants are looking to expand their network. If you're uncomfortable, come with someone: each one introduces to the other the people they've met, which doubles the number of encounters.
+#1534 | Steve Huynh | example | _x8cv-rSKPg 0:00 | Say "tell me about yourself" rather than "so what do you do?"
+The classic "so what do you do" is not as good as "tell me about yourself", which lets the person say what's occupying them. Taking an interest in their answer gives a much deeper conversation.
+#1568 | Ethan Evans | opinion | aTshQwxKk4Q 47:27 | Networking is underrated by technical people
+"It's not what you know, it's who you know" is very true and frustrates technical people. The right people open doors for those they like and trust rather than for the most brilliant person they don't know (48:02). Steve adds that strengthening your network with as much effort as the rest would have far greater leverage.
+#1671 | Christophe Bisciglia | figure | efC1_kSIGhA 5:04 | Refer on a massive scale: about thirty people hired
+Enthusiastic, he referred friends and acquaintances from college and thinks about thirty were hired, with a bonus of about $1,000 each. This also got him into the interview process.
+#1685 | Christophe Bisciglia | anecdote | efC1_kSIGhA 23:17 | His former boss funded the next company
+Eric had not invested in Cloudera, to avoid appearing to fund departures from Google, which had hurt him, but had promised to invest in the next one. He did, with half a million to recruit engineers.
+#1701 | Christophe Bisciglia | advice | efC1_kSIGhA 47:29 | Surround yourself with people smarter than you
+All his leaps came from situations where he was the weakest in the room, absorbed a lot and looked elsewhere. You have to choose to surround yourself with excellence and then dare to think differently.
+#1714 | Steve Huynh | method | fOnUAAUXC1E 5:29 | Everyone has a network: say what you're looking for and maintain the ties
+Explain to family and friends the role you're aiming for (an uncle with no link to tech may know a lot of people), contact university or bootcamp classmates for advice, leads and referrals, and give too: help someone code, introduce two people. Networking is not begging for a job.
+#1813 | Casey Muratori | anecdote | gZ2V5VtwrCw 8:17 | Hanging around the office late earned him the contacts that launched his career
+Often staying in the evening during his internship, he followed the smell of the meals served to teams in a shipping period and that is how he got to know Chris Hecker and other programmers. He followed them to their young company instead of going to university (the company came to nothing). Their relationships and their vouching then opened real jobs for him, including RAD Game Tools.
+#1905 | Steve Huynh | method | hKpY693YUo8 4:56 | Go through second-degree contacts, advice first, referral later
+Look on LinkedIn for employees of the company, check mutual connections and ask the mutual person for an introduction. Don't ask for the referral right away: ask what the team is working on, what it's looking for, how to prepare, the stack; at the end, ask if they would be willing to refer you. Most accept, especially since there is often a bonus.
+#1909 | Steve Huynh | advice | hKpY693YUo8 8:14 | Post about what you learn: depth, proof of understanding and visibility
+Explaining forces you to fill your gaps, and recruiters spot creators of quality content; a hiring manager notices the author of the reference article on a feature they want to adopt. You then have a body of work, not just a resume.
+#1976 | Steve Huynh | method | hQPrILnHlpQ 0:34 | Three rules for getting advice that changes everything
+First, ask people who have succeeded: anyone can say what to avoid, they show what to move toward. Next, choose people who know how to explain their path, just as the best professors weren't necessarily the best researchers. Finally, ask a specific question about a real difficulty, to someone particularly qualified to answer it, rather than "do you have any advice?".
+#1977 | Jeff | advice | hQPrILnHlpQ 1:41 | The best mentors are just one step ahead
+Jeff, a product marketing manager, went to the office hours of a senior director at Google: the advice was rarely applicable, because she no longer remembered what his job is like. Senior account managers, close to his difficulties, gave practical advice and could pull him up to the next rung.
+#1978 | Jeff | method | hQPrILnHlpQ 2:48 | Ask leaders to introduce you to mentors close to your level
+Time with leadership remains useful, especially if you bring observations from the ground, which they appreciate. To make a strong impression, ask them to connect you with more junior mentors, advanced enough to help and close enough to remember the climb.
+#2093 | Steve Huynh | advice | jvxvPGz0RA4 7:44 | Invest in a career coach for timeless skills
+It may be the best investment, especially for communicating well and making hard decisions, skills that won't disappear with AI. He himself offers a coaching program with coaches one to three levels above.
+#2352 | Anjali Viramgama | advice | p5-ldzaAa5E 14:58 | Have an online presence before you need it
+Even without wanting to become an influencer: you can't reappear on LinkedIn only to look for a job and write to people you lost touch with six years ago hoping for a reply.
+#2353 | Anjali Viramgama | method | p5-ldzaAa5E 15:30 | Post at least once a week about your work
+LinkedIn is the simplest (text, programming). Topics: what you're working on, an interesting article summarized, a project (nothing confidential, if need be only the skills learned). Five minutes a week, and opportunities arrive in private messages.
+#2354 | Steve Huynh | method | p5-ldzaAa5E 16:37 | Get known on a topic by sharing a selection of the best content
+Recruiters reach out based on what you post, and with AI you need a differentiated brand. For example, make a "the 5 best things read or watched this month" post on the topic you want to be known for: curation is hard in the age of AI, which stays average.
+#2373 | Anjali Viramgama | opinion | p5-ldzaAa5E 39:20 | Jobs come mostly from acquaintances and friends of friends: networking is a long game
+She cites a study according to which it's not close friends but distant relationships, seen once or twice a year, that help you find your next job. You don't know in advance who will help.
+#2374 | Anjali Viramgama | method | p5-ldzaAa5E 39:20 | Three messages every morning: an out-of-reach role model, a professional target, a peer
+15 minutes a day. 1) Someone you admire, without expecting a reply (the CEO of HackerRank replied), saying what you admire and why a coffee. 2) A senior or manager at a target company, explaining why you deserve an internship. 3) A peer, with a reciprocal offer, for example introducing your Meta recruiter in exchange for the Google one. Peers reply the most and later scatter everywhere.
+#2375 | Steve Huynh | advice | p5-ldzaAa5E 42:05 | The second and third degree network grows much faster than direct contacts
+People fixate on first-degree contacts, but each tie maintained early opens very wide networks, to the point of knowing someone who knows someone almost everywhere. Important to get across to young people who say they don't know anyone: start making deposits now.
+#2421 | Kun Chen | opinion | q3ca41YIZjc 58:16 | As a senior, former coworkers bring you elsewhere
+Ex-managers and coworkers who have moved elsewhere, with whom there is trust, reach out to you much more often.
+#2474 | Steve Huynh | advice | rA_1Bqok6jQ 0:00 | Send a meme for your contacts' birthdays
+A birthday is a natural moment to maintain a relationship. Instead of a boring message, send a meme: humor creates a stronger bond.
+#2528 | Steve Huynh | advice | rbL7jDTK37g 0:39 (clip from fOnUAAUXC1E) | Ask people close to you and alumni for leads and referrals
+Without a tech network, you can rely on people close to you outside tech who know people and on college or bootcamp alumni. Ask them for advice, leads and a referral: those who can help will, because the roles may be reversed one day.
+#2714 | Colin Lernout | method | v87stFQMFNY 38:57 | Create options by asking peers for advice
+A candidate who had been searching for seven months and was expecting only one offer listed three or four people on competing teams and wrote to them: "I'm going to take this job, you know this field, I'd like your opinion". The next day, three replies, including an introduction to the manager who was hiring for the same role. If the person doesn't get the hint, make a direct request as a follow-up.
+#2716 | Colin Lernout | advice | v87stFQMFNY 40:35 | Ask for an opinion, not a job
+Steve cites the adage "ask for money, you'll get advice; ask for advice, you'll be given money". Colin starts by asking for their opinion; if the person doesn't catch on and the tie is good, he follows up with a direct request ("I would rather do the same thing at Google").
+#2725 | Colin Lernout | method | v87stFQMFNY 52:30 | Open a direct channel with the manager during the process
+Get LinkedIn, email or text and write after each stage, for example with a follow-up question. This tie helps against second-place syndrome: the manager feels they are already working with you and fears losing a coworker, which pushes them to fight for you.
+#2740 | Steve Huynh | advice | vNXY9DhdLIY 0:00 (clip from fOnUAAUXC1E) | Maintain the ties you already have, including outside tech
+Networking isn't begging everyone for a job but keeping strong ties with the people you know. An uncle who knows nothing about computing knows people at his church and can pass the word along. College or bootcamp alumni can give advice, leads and referrals; there's nothing strange about asking.
+#2768 | NeetCode (name inferred) | opinion | wmMcz7oZJy0 0:00 (clip from LLUldqkvS6g) | Twitter often spreads tech news before the press
+After years of not understanding Twitter, the person sees it as a raw space where, once the spam is filtered out, you follow tech debates. The industry's big news sometimes comes out there before the Wall Street Journal or the New York Times.

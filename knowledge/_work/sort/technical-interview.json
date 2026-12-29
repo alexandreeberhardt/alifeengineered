@@ -1,0 +1,232 @@
+{
+ "subtopics": [
+  {
+   "title": "What interviews are for, and their limits",
+   "entries": [
+    {
+     "ids": [
+      1263,
+      1394
+     ],
+     "title": "Interviews are there to avoid bad hires, not to test the job",
+     "detail": "Unable to give real work to do in one hour, companies use substitute questions (proxies) and optimize for the fewest false positives: they prefer to turn away people who would have succeeded rather than risk a bad hire. The skills to succeed at work differ from those to succeed in the interview. Don't take it personally: prepare for reality as it is and play the game as it is."
+    },
+    {
+     "ids": [
+      848,
+      1282,
+      1832
+     ],
+     "title": "Interview skills are not job skills",
+     "detail": "The front door doesn't look like the club: LeetCode questions are for getting in but no longer once you're in the job, where you have to prove your worth differently (NeetCode confirms they are not useful at work). Passing interview questions doesn't make you a better engineer: daily work takes far more than an hour, whereas interviews ask for complicated problems, with a key trick or insight, that can be solved quickly. Steve almost never used recursion and dynamic programming professionally, and reversing a linked list or a binary tree has nothing to do with everyday work. Neither does the system design interview: you don't design the Twitter feed in 30 minutes with a stranger, it takes much more effort, detail and coordination."
+    },
+    37,
+    264,
+    263,
+    1233,
+    1234,
+    1828,
+    1829,
+    1240,
+    260,
+    849
+   ]
+  },
+  {
+   "title": "What is evaluated, depending on the target level",
+   "entries": [
+    2203,
+    34,
+    38,
+    44,
+    45,
+    1371,
+    1375,
+    1376,
+    1235,
+    {
+     "ids": [
+      1237,
+      1238
+     ],
+     "title": "A calibrated interviewer adds twists to probe senior judgment",
+     "detail": "Novati starts from a problem (for example on trees) and adds variations to see your real ease and above all to evaluate what is between the lines: how you reason, top-down or block by block. In system design, he looks at whether you identify the boundaries between the components (the boxes) and know how to re-cut and reconnect them like Lego."
+    },
+    1239,
+    221,
+    {
+     "ids": [
+      2327,
+      2675
+     ],
+     "title": "Teaching the interviewer something makes an interview exceptional",
+     "detail": "What takes an interview from good to exceptional is teaching the interviewer something about a subject they nonetheless know well. Example: a candidate for the system engineer role (system development engineer) had answered all the coding questions, then taught Steve a lot about systems; he was hired and progressed very fast. Same thing for the YouTube lead role that Steve is hiring for; it is easy and not very telling if the recruiter doesn't know the field (sales for Steve)."
+    }
+   ]
+  },
+  {
+   "title": "Planning and pacing your preparation",
+   "entries": [
+    7,
+    9,
+    8,
+    13,
+    11,
+    209,
+    1458,
+    {
+     "ids": [
+      184,
+      340
+     ],
+     "title": "Form a study group with mock interviews",
+     "detail": "Preparing while employed is a giant task: splitting it into subtasks makes it realistic. Surround yourself with friends or coworkers who are also looking for a job, organize study sessions and give each other mock interviews. A commitment to someone forces you to keep your goals and makes preparation less lonely."
+    },
+    169,
+    341,
+    2323
+   ]
+  },
+  {
+   "title": "Practicing under real conditions and keeping your skills warm",
+   "entries": [
+    1980,
+    12,
+    2208,
+    {
+     "ids": [
+      987,
+      1717
+     ],
+     "title": "Review a little every day to exploit the forgetting curve",
+     "detail": "According to the Ebbinghaus curve, relearning what you have already learned costs far less than starting from zero, and is retained longer the more you review it. Set aside time every day to review what you should already know: a few random LeetCode exercises, and about one mock interview a month with friends who are job hunting. According to Steve, this maintenance of acquired knowledge costs 5 to 10% of the initial learning time."
+    },
+    2758,
+    2762,
+    1283,
+    {
+     "ids": [
+      986,
+      1716
+     ],
+     "title": "A highly qualified candidate failed his whole loop for lack of preparation",
+     "detail": "Steve expected an easy interview: a referred candidate, coming from a respected company, same level and same tech stack. The person had left a big, shaky codebase to take a 6-month breather and travel. He clearly knew how to code but had not prepared anything, which showed in all the interviews: he failed completely. At Amazon, every SDE has to demonstrate that they can code. You have to keep your interview skills warm even without callbacks, because there are two phases: getting the interview and passing it."
+    },
+    2763
+   ]
+  },
+  {
+   "title": "Preparing for coding: which problems and how",
+   "entries": [
+    765,
+    24,
+    33,
+    2205,
+    847,
+    337,
+    336,
+    23,
+    25,
+    28,
+    26,
+    31,
+    29,
+    30,
+    32
+   ]
+  },
+  {
+   "title": "How to behave during the interview",
+   "entries": [
+    27,
+    2204,
+    2217,
+    729,
+    1396,
+    726,
+    727,
+    2328,
+    {
+     "ids": [
+      1264,
+      1395
+     ],
+     "title": "He failed a system design on a system he had built himself",
+     "detail": "Asked about a system that he had built and in whose field he had filed patents, Steve talked about the reality of putting it into production while the interviewer wanted to go elsewhere, and failed. The interviewer is looking for a conversation on the topics they choose: listen and let yourself be guided."
+    },
+    329,
+    367
+   ]
+  },
+  {
+   "title": "System design: what is judged and how to prepare",
+   "entries": [
+    {
+     "ids": [
+      737,
+      1241,
+      2211
+     ],
+     "title": "A system design interview is a design discussion, not the actual design of the system",
+     "detail": "Designing an Instagram, Amazon, Prime Video or Twitter feed that you would put into production is impossible in 30 to 45 minutes (hundreds of people, years of evolution) and there is no right answer. The real question is \"could this person contribute to our design?\": what is evaluated is the ability to lead a solid and useful discussion about existing systems, the quality of the conversation (active listening, critical thinking, contribution). No credible textbook really covers big-company engineering, beyond books like DDIA. On a disagreement, what is mainly checked is that differences don't turn into a fight. Even in coding, you can pass without finding the optimal solution right away."
+    },
+    39,
+    254,
+    257,
+    222,
+    265,
+    258,
+    1918,
+    2212,
+    2213,
+    1672,
+    918,
+    256,
+    1964,
+    338,
+    2324
+   ]
+  },
+  {
+   "title": "Digging into the candidate's past work (Casey Muratori's drill down)",
+   "entries": [
+    {
+     "ids": [
+      1830,
+      1831
+     ],
+     "title": "The \"drill down\": have the candidate teach their own code, on a subject chosen by the interviewer",
+     "detail": "A method learned from Chris Hecker: chat, read the resume, pick a piece of the candidate's past work yourself (so that they can't bring their prepared topic, while staying on something they actually did), go down to a literal implementation detail and ask them to teach it to you. A good programmer always manages it, a weak one doesn't, and Muratori says he has never seen it fail. It works better when the interviewer is from the same field and can steer toward what they know."
+    },
+    1833,
+    1834,
+    1835,
+    1840,
+    1836,
+    1838,
+    1837
+   ]
+  },
+  {
+   "title": "AI in interviews and cheating",
+   "entries": [
+    1236,
+    {
+     "ids": [
+      855,
+      2742
+     ],
+     "title": "Faced with AI cheating: back to the whiteboard or AI allowed with a much higher bar",
+     "detail": "Cheating with GPT has become widespread, including in coding interviews. Two possible responses: bring candidates back on site in front of a whiteboard, or explicitly allow AI, raise the bar sharply and evaluate the 5 or 10% that it can't do."
+    },
+    218,
+    220,
+    223,
+    216,
+    1243,
+    1245,
+    1242
+   ]
+  }
+ ]
+}

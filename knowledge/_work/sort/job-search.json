@@ -1,0 +1,314 @@
+{
+ "subtopics": [
+  {
+   "title": "Understanding the market and how companies recruit",
+   "entries": [
+    {
+     "ids": [
+      214,
+      829
+     ],
+     "title": "The drop in tech hiring comes mostly from macroeconomics, not from AI",
+     "detail": "According to Stefan Mai, the drop in hiring comes mostly from the end of the zero-rate era and the Covid peaks; the market then stabilized at a new normal, a new level. AI reportedly hasn't really changed the overall volume of hiring, but it has strongly changed the way of recruiting: applications and interviews."
+    },
+    215,
+    {
+     "ids": [
+      1635,
+      2269
+     ],
+     "title": "Why junior hiring has been at its lowest for about five years",
+     "detail": "According to Gergely Orosz, the junior market has been very tough since 2020. First, Covid remote work: companies stopped hiring juniors because they didn't know how to train them remotely. Then the big layoffs linked to over-hiring (Facebook even canceled its internships for a year or two). Finally, decision makers are holding back hiring because they hear that AI is worth a junior and prefer to have seniors work with it. Result: about five years of sharp, continuous decline."
+    },
+    {
+     "ids": [
+      2510,
+      1389,
+      1390
+     ],
+     "title": "Junior roles are becoming hard to justify given the cost and AI",
+     "detail": "A junior fresh out of school doesn't deliver anything really useful or valuable for at least six months: hiring them amounts to funding a training program that costs tens of thousands of dollars, with the risk that they leave after a year. Employers wonder whether an AI couldn't do this work much more cheaply, and the companies the guest works with find it harder and harder to justify hiring. The question affects developers as well as lawyers, engineers and accountants: the whole first rung of knowledge professions."
+    },
+    1637,
+    2511,
+    2518,
+    2509,
+    2526,
+    760,
+    2590
+   ]
+  },
+  {
+   "title": "Standing out in the mass of candidates",
+   "entries": [
+    {
+     "ids": [
+      50,
+      377,
+      2234,
+      2235
+     ],
+     "title": "Stand out on at least one dimension that matters",
+     "detail": "In a recruiter's eyes, all candidates look alike: computer science degree, Python, JavaScript, React, LeetCode, same personal projects, displayed passion. Faced with hundreds of identical applications, recruiters and hiring managers suffer choice paralysis and don't notice a 5% difference. Like an M&M among Reese's Pieces candies, what gets noticed is what is different, not necessarily better. You have to be an \"outlier\", clearly different in a specific way, on a single significant dimension; no need to be the best at everything."
+    },
+    {
+     "ids": [
+      51,
+      376
+     ],
+     "title": "Tutorials, new technologies and certificates don't differentiate",
+     "detail": "Alice piles up to-do and weather apps, Bob keeps learning more languages and frameworks, Charlie collects the standard certificates (AWS, CompTIA): none of the three will find a job faster than the others. Thousands of candidates have the same projects, the same list and the same certificates; they work hard at being identical, and a recruiter doesn't see a 5% difference. The right question is not what to learn, but how to be fundamentally different."
+    },
+    1901,
+    52,
+    54,
+    1907,
+    2687,
+    2705
+   ]
+  },
+  {
+   "title": "Building projects and creating your own experience",
+   "entries": [
+    {
+     "ids": [
+      196,
+      1902,
+      1903
+     ],
+     "title": "Show impact, not skills: solve someone's pain",
+     "detail": "Chatbots, todo lists or Titanic predictors from tutorials are noise to a recruiter who has seen 500 of them, and \"I know how to build\" no longer sets you apart since AI builds. You have to show impact: the question is whose problem you're solving, \"what pain can I relieve?\". This week, contact three people in your network (a friend at a startup, a person employed at a small company, a former coworker), ask for the most painful and repetitive part of their work, listen, then make it your project. You will then be able to write \"reduces manual data entry by 6 hours a week for a real estate agency\" instead of \"chatbot in Python and Flask\"."
+    },
+    58,
+    {
+     "ids": [
+      762,
+      1910
+     ],
+     "title": "Junior without a job: create your own experience instead of waiting to be given it",
+     "detail": "Against the \"no job without experience\" loop, manufacturing your own experience is ideal: a computer, a few hundred dollars and willpower are enough, without permission, investors or a cofounder. With the cloud, you launch a site or an app and find customers very quickly, or even start a company. The gap between AI-generated code and a product that a stranger pays for is the opportunity. Another way to fill the time: an additional degree or a bootcamp, if it doesn't put you too much into debt."
+    },
+    862,
+    917,
+    207,
+    2273,
+    2274,
+    2275,
+    229,
+    1668
+   ]
+  },
+  {
+   "title": "Ways in: internships, school and adjacent roles",
+   "entries": [
+    36,
+    {
+     "ids": [
+      1636,
+      2270
+     ],
+     "title": "Ways in that still work: internships, network, a well-known university",
+     "detail": "According to Gergely Orosz, the hires reported to him come from very highly ranked universities or have contacts and connections. Big companies keep offering internships, even if reduced, and they remain a solid path and a good way in."
+    },
+    348,
+    {
+     "ids": [
+      211,
+      763,
+      2739
+     ],
+     "title": "With no answer for a developer role, aim for adjacent roles",
+     "detail": "Tester, QA, SDET, support engineer (Steve's own beginnings), project or program manager, TPM, SRE, system administration, cybersecurity or another role linked to development. This gets a foot in the door: better to learn the development cycle in a real company and add professional experience than to wait for the perfect job. It's another way to knock on more doors, and it worked for him."
+    },
+    {
+     "ids": [
+      168,
+      210
+     ],
+     "title": "Steve got into Amazon through a support contract, then got developer offers",
+     "detail": "Having graduated in 2005, Steve was aiming for a developer job in big tech and got no answer. In 2006, a friend guaranteed him an interview for support engineer: he preferred this detour to waiting and accepted a support contract at Amazon at $35 an hour, with the intention of becoming a full-time employee and absorbing the developer job by learning as much as possible from the inside. He got three internal developer offers in 18 months. He was afraid of holding back his career, but support later helped him design high-availability systems. Associated advice: if the target role doesn't respond, get in through a neighboring role (tester, project or program manager, TPM)."
+    },
+    1222
+   ]
+  },
+  {
+   "title": "Resume, online profile and visibility",
+   "entries": [
+    2112,
+    2113,
+    2114,
+    197,
+    55,
+    1995,
+    2346
+   ]
+  },
+  {
+   "title": "Network and referrals",
+   "entries": [
+    1904,
+    97,
+    2741,
+    1715,
+    335,
+    226,
+    1906,
+    2350,
+    1713
+   ]
+  },
+  {
+   "title": "Targeting companies and organizing your search",
+   "entries": [
+    {
+     "ids": [
+      224,
+      1804
+     ],
+     "title": "Recruiting is matching, not a world ranking",
+     "detail": "According to Stefan Mai, companies don't pick from a ranked world list of candidates: there is no point trying to be first on it. They look for a match and check whether you are a good fit and whether you will pass the process. The effort should therefore go into relevance for a specific company. The most effective ways to stand out remain the classic ones: building relationships and activating your network. Candidates whose skills other engineers can vouch for don't struggle."
+    },
+    227,
+    230,
+    228,
+    {
+     "ids": [
+      1712,
+      2100,
+      2101
+     ],
+     "title": "Treat job hunting as an organized part-time job",
+     "detail": "Looking for a job, especially the first one, is ambiguous and chaotic: you fight it with structure and discipline, without living like a monk. Bob fires off his resume to hundreds of openings, sometimes two or three times to the same one, and mixes in videos and games. Alice starts at 8 a.m. and finishes at noon: a spreadsheet tracking applications, notes on each company, several resume versions, a log of networking efforts and of referrals left unanswered, systematic work on coding exercises (tracking those done and learning the concepts behind those that block her), learning in-demand skills like AI. Steve would bet on Alice; this takes a few serious hours a day. You have to be ready for the market's recovery, whose date no one knows."
+    },
+    {
+     "ids": [
+      204,
+      785
+     ],
+     "title": "Vary your approaches instead of mass-sending applications",
+     "detail": "Perseverance means knocking on 100 different doors. Steve puts forward that 60% of people find their job through their network: so you have to spend more than 0% of your time on it, and not only through LinkedIn requests. Apply on company sites rather than only on job boards, list the companies within a certain radius, aim outside your area or at remote work, find the recruiter or hiring manager on LinkedIn and send them personalized emails, follow up. Change method when it wears out, because repeating failure is demoralizing."
+    },
+    {
+     "ids": [
+      1261,
+      1392
+     ],
+     "title": "Interviewing is a numbers game: run several processes in parallel",
+     "detail": "As in poker, you can have the best hand and lose; deciding well over and over pays off. Steve lined up four interviews and received three offers, which let him choose, and says he should have planned ten. Start with several companies in parallel and don't get attached to any: an inexperienced or bad-tempered interviewer, a question you didn't prepare for or a position already filled are out of your control."
+    },
+    334,
+    333,
+    2348,
+    2349,
+    {
+     "ids": [
+      860,
+      2789,
+      2790
+     ],
+     "title": "If mass applications don't work, try what you haven't tried yet",
+     "detail": "According to NeetCode, after 1000 unanswered applications, it is tempting to keep pressing the same button. Look for ways to show yourself, for example going to an event where there are recruiters, and ask yourself why you haven't done it: often out of discomfort and because you hoped for the easy path, succeeding by spamming. Show what you can do, look on social media for what people are working on and offer to solve their problems; failing that, build in a month something original and truly impressive. There are no more rules: if the application method doesn't work, change it completely. He himself searched for nearly a year limiting himself to applying and doing LeetCode, which he advises against."
+    },
+    861,
+    407
+   ]
+  },
+  {
+   "title": "Preparing and lining up interviews",
+   "entries": [
+    {
+     "ids": [
+      202,
+      2293
+     ],
+     "title": "Prepare for interviews in parallel with the search, not after",
+     "detail": "Getting interviews and passing them are two necessary phases, and opportunities often arrive in an avalanche after a long drought. Deliberately split your time between the two instead of doing one after the other. If you get interviews easily, focus on preparation; conversely, if you're already sharp, focus on applications."
+    },
+    {
+     "ids": [
+      203,
+      593
+     ],
+     "title": "Be able to do an interview with one week's notice",
+     "detail": "Test: if you got a call back tomorrow, could you do the interview within the week? If not, spend about 80% of your time on preparation and 20% on the search, without stopping the search, then flip it once ready. Postponing an interview is risky: companies want to fill roles fast, and people stop applying while cramming. Maintaining the level then costs little, like a plane at cruising altitude."
+    },
+    {
+     "ids": [
+      1262,
+      1393,
+      2209
+     ],
+     "title": "Practice first on lower-priority companies and save your dream ones for last",
+     "detail": "Rank companies into tiers. The best practice is the real interview: after five onsite loops with analysis and work on your weaknesses, you get very good. Start with the lower-priority companies, which serve to reduce nerves and may pleasantly surprise you; otherwise you get the job at the very bottom of your list. With good preparation, you should expect at least one offer in the top tier."
+    },
+    2325,
+    2210,
+    728,
+    730,
+    1158
+   ]
+  },
+  {
+   "title": "Taking rejections and bouncing back",
+   "entries": [
+    936,
+    {
+     "ids": [
+      89,
+      937,
+      2228
+     ],
+     "title": "After each failure, do your retrospective, fix the cause then reapply",
+     "detail": "Write down all the questions, your answers and the follow-ups, reconstruct what the interviewers were looking for, what you could have done better and why the bar was not reached. If you think you were perfect, ask for an outside opinion. Adapt your preparation: for gaps in coding or system design, you know what companies ask (for example, if two coding questions out of three failed, make a study plan); if the behavioral failed, rework your stories, diction, confidence and sales pitch. Do mocks to check that the gaps are filled without paying for a big rejection. Then try again, reapplying at the minimum waiting period (ask the recruiter for it)."
+    },
+    88,
+    479,
+    478,
+    {
+     "ids": [
+      276,
+      332
+     ],
+     "title": "Rejection is nothing personal: Steve took 47 rejections before his first internship",
+     "detail": "In his first year of college, Steve was rejected 47 times before getting his first internship; no one displays their rejections on their resume or LinkedIn. The answer in the excerpt speaks of hundreds of rejections. They can come from a bad day or from better candidates and say nothing about your worth. Accepting it lets you dare to apply to companies you thought were out of reach and get more opportunities."
+    },
+    330,
+    2326,
+    2230,
+    1885
+   ]
+  },
+  {
+   "title": "Evaluating a job before accepting it",
+   "entries": [
+    1875,
+    2138,
+    1764,
+    1763,
+    1155,
+    2706,
+    2001,
+    1565,
+    2730
+   ]
+  },
+  {
+   "title": "Anticipating a departure and taking action",
+   "entries": [
+    208,
+    1653,
+    718,
+    {
+     "ids": [
+      326,
+      2547
+     ],
+     "title": "An access outage triggers the search: prepare before you need it",
+     "detail": "For four years, the guest (Maddy Zhang) had done nothing: liking her team and her manager had made her complacent. A bug cut off her work access at Google for about four hours, on a Tuesday, while no coworker on her team was affected: she thought she had been laid off. Realizing that she could lose her job at any moment, she then actually sent out her resume, looked at the market and did interviews, to be ready if it happened."
+    },
+    327,
+    2801
+   ]
+  }
+ ]
+}

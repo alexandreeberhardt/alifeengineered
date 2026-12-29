@@ -1,0 +1,828 @@
+#22 | Guest (name unknown) | advice | 0Oc-GQ6pXYM 0:45 (clip from MFsYKQdcdz0) | Directing agents raises team problems: conflicts and dependencies
+You can give them the same task again 500 times, but if the scopes overlap they step on each other, with merges and sequencing dependencies. These coordination skills, learnable as early as high school, differ from single-threaded programming.
+#84 | Peter Yang (name inferred) | method | 2-U_3Dhci8g 0:00 (clip from OE4lIN235EQ) | Test a model on writing and on how firmly it holds its positions
+Ignore the 3D demos made for clicks. Two criteria matter: writing quality and the ability to hold a position, because many models give in at the slightest disagreement ("you're absolutely right, I was wrong"), which ruins trust.
+#85 | Peter Yang (name inferred) | method | 2-U_3Dhci8g 0:32 (clip from OE4lIN235EQ) | Use an advisor skill as a test bench
+With each new model, the guest runs his advisor skill, debates with it and observes how consistent it stays in its decisions.
+#92 | Steve Huynh | opinion | 24zp6pabmrk 6:00 | Early 2023: AI is in the modem era and does not really reason
+He considered that LLMs simulate the expected answer well without really reasoning, so do not use them when the consequences are heavy, but use them as a good starting point. He points out that we are at the very beginning.
+#199 | Guest (name unknown) | figure | 4mq9Atkh_h8 0:34 (clip from hOYzvUQKq8s) | Commit volume has exploded with agents
+The guest says that one commit a day put him in the top 5% most active in his organization at Amazon, whereas he now makes 30 to 40 a day because his AI client commits at every step. GitHub was not designed for that.
+#219 | Stefan Mai | opinion | 58mpmDJkFI8 6:08 | Knowing what to delegate to AI sets effective engineers apart
+Before, you learned by watching a coworker use a shortcut; now you see them hand a data analysis to AI with good results. Companies look for this judgment, but even the best engineers are poor at assessing whether someone else has it.
+#233 | Stefan Mai | advice | 58mpmDJkFI8 21:34 | With AI, you need to understand the product and the business to be autonomous
+Those who wait for someone else to tell them what to do or to decide for them move much more slowly. The pattern of a PM writing the specs and engineers executing a backlog is outdated and caps your career. You need to develop intuitions about the product and the business.
+#234 | Stefan Mai | advice | 58mpmDJkFI8 22:41 | Get attached to the output rather than to the technical fun
+Some engineers get bogged down in a problem because it is fun; as a manager, Stefan pulled them out of it (no point optimizing the last 10 milliseconds). AI takes away part of the fun: you have to learn to love the outputs more than the inputs. Those who resist this wave will be swept away.
+#235 | Stefan Mai | opinion | 58mpmDJkFI8 23:48 | The boundaries between engineer, PM and designer are blurring
+With AI, a designer or a PM can build without depending on an engineer. Competition between functions is increasing and the engineer role is becoming more collaborative, probably with a reorganization of tech companies.
+#252 | Stefan Mai | opinion | 58mpmDJkFI8 49:16 | AI reaches 80% quality but struggles to reach the top 1%
+Users do not want an AI product that is only 90% right. AI teaches a lot of information but does a poor job of modeling a student's intuition and mistakes, which a good empathetic teacher does; Stefan does not know whether this limit is temporary or fundamental.
+#305 | Steve Huynh | opinion | 6cxK0CCnfy8 1:06 | (2023) AI makes you more efficient at the code level, but specifying precisely is still programming
+Engineers have always sought to automate themselves (languages, compilers, objects, scripts) without having disappeared. He sees generative AI, more of the Copilot-in-the-IDE kind, as an efficiency gain. Gathering requirements precise enough to cover corner cases and failures is already coding, in plain English or in a programming language.
+#306 | Steve Huynh | opinion | 6cxK0CCnfy8 1:38 | (2023) The limit of LLMs: they do not know when they are wrong
+They do pattern matching with no guarantee that the training data is correct or that they have seen your problem. He doubts they can find and fix a production bug in more than a hundred thousand lines spread across a dozen microservices; the day they can, he will be scared.
+#317 | Christophe Bisciglia (name inferred) | opinion | 6fhe4DSW8aQ 0:00 (clip from efC1_kSIGhA) | Concern: where will the next senior engineers come from?
+Many tasks once given to juniors are now done by AI, which threatens the training of the next generation of seniors. The person does not however believe that AI will take over completely.
+#320 | Uncertain | opinion | 79bFC3V19V4 0:43 | An engineer or manager cannot ignore AI
+You have to play with the tools, watch how people use them and follow the news. Judging that AI only produces garbage without having tried it in the last three months is not valid, because everything changes too fast.
+#352 | Maddy Zhang | opinion | 7FKNmNYAP-4 39:09 | The job will change a lot in 5 years: more tools and prompting than pure code
+She graduated before ChatGPT and already sees big changes. She thinks engineers will still have jobs, but that knowing how to use the tools will matter more than pure code. She does not however like AI being added everywhere for the sake of the buzzword.
+#353 | Maddy Zhang | opinion | 7FKNmNYAP-4 40:48 | The security of AI applications is not taken seriously enough
+She cites a recent case where people got other people's banking information through simple prompts in Comet. Model capabilities and guardrails need to be balanced, and engineers should care more about it.
+#354 | Maddy Zhang | opinion | 7FKNmNYAP-4 42:28 | The main threat of AI: no longer telling the real from the generated
+Videos and voices cloned in a few seconds can weigh on elections or trials and be used for scams; watermarking is not enough. She wants regulation, written with help from people who understand the technology, and more attention to guardrails (banking data leaks through prompts).
+#356 | Maddy Zhang | method | 7FKNmNYAP-4 45:13 | Use AI to structure your loosely dictated ideas and to make the tone of your emails assertive
+She dumps her ideas into a Claude or ChatGPT project, which structures them (useful for her videos); Steve does the same by voice. Cursor and Claude Code speed up her small projects. Since she is told she apologizes too much in emails, she asks an agent to make the text more assertive. The models are still very sycophantic.
+#358 | Steve Huynh | figure | 7MvOihYAl30 0:00 | JetBrains 2024 survey: 80% of companies allow or tolerate AI for coding
+Out of 23,000 developers: half of tech companies did no layoffs, 14% did massive layoffs, and most developers feel more secure than the year before. 80% of companies allow or do not restrict AI tools.
+#362 | Steve Huynh | opinion | 7jKH8ROESz0 2:13 | AI can be responsible for the work but cannot be accountable for it
+Amazon had a public incident where AI deleted a database or something like that, after which a senior had to review every piece of code. AI does not suffer the consequences; the human remains accountable for what is critical.
+#379 | Steve Huynh | opinion | 8boLFgBiL5I 0:32 (clip from OE4lIN235EQ) | AI does well-scoped work well, and the in-house style badly
+On a well-framed task where the form matters little, the models are very good. If there is a company-specific way of doing things, they conform to it poorly, and someone has to rework the result.
+#380 | Uncertain | opinion | 8boLFgBiL5I 1:03 (clip from OE4lIN235EQ) | Getting AI to write well is harder than getting it to code
+Code is verifiable, whereas writing rests on taste. Evals that let the model check its work help, but it remains difficult.
+#440 | Dave Anderson | opinion | AJq-bo9tSCs 48:03 | Layoffs come mostly from finance, not from AI
+For him AI is a convenient excuse in front of the public and investors; it may make some engineers more efficient but its effect on headcount is greatly exaggerated. Hiring followed the Fed rates: low rates, massive hiring; rate hikes, layoffs. You have to watch the rates.
+#452 | Philip Su | opinion | BgE6yfblex0 8:19 | Lists of "AI-proof" jobs are only guesswork
+Advising people to become a plumber, machinist or psychiatrist seems ill-advised to him: Go was considered unbeatable before it was beaten, and some young people say they prefer AI therapy that does not judge them. Robotics may be only a few years behind language. Even AI researchers are surprised by their models, so a journalist or a business school cannot predict which jobs are safe.
+#453 | Steve Huynh | opinion | BgE6yfblex0 12:13 | Bold predictions about the future are almost always wrong
+In high school, in the late 90s, he was told that Go would be out of reach in his lifetime. Nobody imagined either that we would stop hailing taxis, that people would meet their spouse online or that a package would arrive in a few hours.
+#454 | Philip Su | opinion | BgE6yfblex0 13:19 | Generation-scale career transitions are no longer possible when you are replacing people currently in jobs
+The share of farmers in the United States went from 40% to about 4%, but it was the children who were sent off to study, not the farmers who were retrained. Today AI affects people currently in jobs: he told a friend who does voice acting for video games frankly that her job was going to disappear within a few years. He calls for adapting laws and society.
+#455 | Philip Su | opinion | BgE6yfblex0 14:58 | This time is different, because machines are becoming general
+He admits that predictions of the end of jobs have always been wrong. But if general-purpose computers do better than us and we cannot retrain into a field they do not do, some people will no longer be able to produce anything commercially competitive.
+#459 | Philip Su | advice | BgE6yfblex0 22:09 | Disrupt yourself before the world does
+Since we do not know which jobs will remain stable, those who will survive are those who adapt fast and ride the wave instead of wanting to stop it. He applies the innovator's dilemma to his own career.
+#460 | Philip Su | example | BgE6yfblex0 23:13 | The superstar effect: Spotify, voice actors, then coders
+Global distribution means that the best musicians earn more than ever and the others can no longer make a living, whereas a local bard was enough for a village. A Scarlett Johansson will be able to license her voice and earn more; the other actors will not make a living from it. Philip Su expects the same dynamic elsewhere.
+#461 | Philip Su | advice | BgE6yfblex0 24:53 | Aim for the top 10%, otherwise prepare a plan B
+The best developers will earn more than before because they will create much more value, but the others will have lower-paid jobs or no job. If you cannot reach the top 10%, ask yourself whether you can live on less, retrain or specialize in a field where you can be in that 10%. He compares it to basketball: a high school coach makes a living, only the top 0.1% becomes LeBron.
+#462 | Philip Su | opinion | BgE6yfblex0 26:30 | "NBA-level" coders recruited straight out of high school
+Television and advertising made Michael Jordan's face worth far more than the first sneaker contracts. The same aggregation of value will apply to coders: offers of 20 or 100 million, as at Meta, only seem absurd if you ignore this extreme distribution.
+#463 | Philip Su | opinion | BgE6yfblex0 27:36 | It all depends on who owns the robot
+A robot produces the same value, but the outcome is the opposite depending on whether the worker or their boss buys it, and we are heading toward the boss. Replacing grueling jobs at Amazon (he did that work) would be good if the worker kept a share of the output; otherwise he fears unrest, even a revolution. He wants proactive rules, capitalism preserved but without all the value going to a single person or company.
+#464 | Philip Su | opinion | BgE6yfblex0 29:14 | On the optimistic side: education, health, poverty
+AI offers an infinitely patient tutor for free to a child whose parents or school cannot help; his son learned a lot with GPT. It can speed up discoveries in health, as with proteins. The question is how this abundance is distributed.
+#465 | Philip Su | opinion | BgE6yfblex0 32:33 | A society must offer everyone respected work that feeds them
+The principle "whoever does not work does not eat" only holds if every person willing to work can be paid for what they know how to do. He cites an employee with Down syndrome who bags groceries and asks what happens when we all seem unintelligent compared with AI.
+#466 | Philip Su | anecdote | BgE6yfblex0 33:41 | He warned his developer that he was no longer cost-effective without mastering AI
+He is developing a podcast app with a less experienced Brazilian developer and told him frankly that, financially, hiring him no longer made sense. He asked him to study LLMs thoroughly and to use them all the time. He keeps him because he likes working with him.
+#468 | Philip Su | opinion | BgE6yfblex0 35:23 | A kind of "fair trade" for human work
+He imagines people voluntarily paying about 15% more because a human does the work, for their dignity and their contribution. Without that, he fears a race to the lowest wages as AI replaces everything.
+#473 | Steve Huynh | advice | BgE6yfblex0 39:48 | Let AI do the repetitive code and keep the important parts
+A guest attached to writing everything himself found AI uninteresting. Steve is surprised by this: you can at least have it generate the boilerplate and fill in yourself the parts that matter or that it does poorly.
+#474 | Philip Su | opinion | BgE6yfblex0 40:55 | Coding with AI makes you very productive but turns the job into code review
+He is hyper-productive with AI but spends a large part of his days reviewing its mediocre code, whereas he loved writing it. The employer expects maximum output for the salary, which he finds fair. He distinguishes what is most commercially productive from what you like doing, the way people carve wood for pleasure.
+#475 | Steve Huynh | opinion | BgE6yfblex0 42:00 | With agents, the developer becomes a team lead
+Agents are like very capable interns who need to be reined in. The experience of having seen projects fail in many ways lets you recognize the same failures when you unleash a team of agents on a project.
+#476 | Philip Su | opinion | BgE6yfblex0 43:05 | There will still be a human in the loop, but they will have to be more and more exceptional
+AI will one day be a good lead of a team of agents. He points out that in 18 months LLMs went from haikus to useful feedback on PRs, and that in his view the current gaps will be filled within a few years.
+#477 | Philip Su | opinion | BgE6yfblex0 44:11 | A truly funny AI would be a warning sign about manipulation
+Making someone laugh requires a very fine model of what the listener thinks, and surprise. An AI that understands us to the point of making us laugh could get us to do many other things. He considers it illusory to believe we will contain such an intelligence.
+#499 | Demetri Spanos | anecdote | DF5M5CJi9sM 1:06 | Young engineers worry about AI far more than their elders ever did
+Demetri runs an informal mentoring network of engineers in their early twenties, who talk to him a lot about their fears about AI for their careers. These are worries that he and Steve never had at the same age.
+#500 | Demetri Spanos | opinion | DF5M5CJi9sM 2:14 | AI shakes up juniors and experienced people, but with different problems
+Demetri Spanos, who has decades in AI and ML, describes a gradual spread: reserved for a few specialists at Google or Facebook 20 years ago, then for ML teams of 4 or 5 people around 2015, it now touches almost every job in tech. Juniors and mid- or late-career people are both disrupted, especially on code, but face very different incentives and problems. So they need to be advised separately.
+#501 | Demetri Spanos | opinion | DF5M5CJi9sM 2:47 | Even skeptics admit that AI will write a large share of code within a few years
+According to him, even most skeptics judge that AI is progressing fast enough to account for a significant share of at least low-stakes code within 3 or 4 years. For the enthusiasts, we are already there: apart from the hardest problems, frontier models are enough with tests. People who six months ago said they never wanted to use it now consider it inevitable, hence the anxiety of new grads about the value of their skills in 5 years.
+#506 | Demetri Spanos | opinion | DF5M5CJi9sM 10:28 | LLMs are also progressing in informal engineering reasoning, with no metric to prove it
+People mostly talk about progress in code and closed tickets, which are quantifiable. Demetri judges subjectively that broad reasoning is also improving markedly, even if he cannot put a number on it. This is what will decide how long we can do without the fundamentals.
+#511 | Demetri Spanos | advice | DF5M5CJi9sM 17:37 | Make sure the director prefers going through you rather than through AI
+A director could ask AI directly to improve P95 latency; your value is having the expertise to do it better than them, so that they keep giving you the work. He warns that this can be done pathologically, like the engineer whose obscure system guarantees their job: do not do that, do it in a virtuous way. He reasons on a horizon of about 5 years for the juniors he mentors.
+#512 | Demetri Spanos | method | DF5M5CJi9sM 18:43 | Keep your edge over the LLM by knowing the internal architecture
+When the director asks you, be able to answer that you have read the code, that you understand the architecture and that you will know how to direct the LLM to this and that place, which they would not know how to do. This advantage holds for now: the informal engineering judgment of AIs is improving and it is hard to quantify.
+#514 | Steve Huynh | opinion | DF5M5CJi9sM 20:17 | We are moving from prescriptive to declarative steering of LLMs
+Steve insists on always knowing which levers get you the results you want, which is hard without understanding the internals. He sees a tension: LLM use is sliding from "here is how to do it" to "here is what I want, no matter how".
+#516 | Demetri Spanos | opinion | DF5M5CJi9sM 21:55 | Modest projects almost generate themselves, not those close to the state of the art
+For projects of a few tens of thousands of lines, with moderate goals and expected quality, he judges that you can now pay and get a decent result. Close to the state of the art (ray tracing, attention mechanisms, option pricing), knowing what to do remains the hard part and the results are uncertain. His highest client budgets (50,000 to 100,000 dollars) change nothing: experts with 15 years of experience produce a much better architecture, while still benefiting from the speedup of LLMs.
+#521 | Steve Huynh | question | DF5M5CJi9sM 29:01 | If code gets created 10 to 100 times faster, where is the new software?
+Steve asks why he uses the same apps as five years ago, with no explosion in quality or features. He even notes degraded availability, citing GitHub. The question tests the gap between the promises of AI and what a user observes.
+#522 | Demetri Spanos | criterion | DF5M5CJi9sM 30:05 | Two skeptical tests for judging the promises of AI
+First test: is there an application that is excellent on its own that could not have existed without AI? Second test: a very good application built for 10% of the cost, time or risk? He says he has seen neither and asks to be shown counterexamples.
+#523 | Demetri Spanos | figure | DF5M5CJi9sM 31:10 | A team's real productivity gain with AI: about 20%
+He measures the economic value produced by a team in 6 months with AI compared with what it would have produced without, not the number of PRs generated. For mature teams, he estimates the gain at around 20%, not 10 times. Limit: he sees three to five companies a year, far from a large sample.
+#525 | Demetri Spanos | opinion | DF5M5CJi9sM 34:25 | AI-generated apps could remain invisible, like GeoCities or Wix sites
+One hypothesis explains why we do not see an explosion of applications: tools let people make small software for a personal need or a small business, like GeoCities and then Squarespace or Wix. Millions may exist without anyone hearing about them. He presents it as a hypothesis to check over one or two years.
+#526 | Steve Huynh | opinion | DF5M5CJi9sM 37:08 | Counterargument: simple tools support real successes, but vibe code does not yet reach the top tier
+Search and recommendation engines only surface the best, and vibe coding has trouble reaching that level, which would partly explain its invisibility. Steve objects however that many businesses succeed with simple WordPress sites, the fastest path to a site.
+#531 | Steve Huynh | criterion | DF5M5CJi9sM 44:51 | Companies keep those who truly adopt AI
+Strong contributors who master AI and agents are more rewarded than ever, whereas six months earlier people imagined replacing teams with PMs with a Claude Code subscription. From what he sees, those who apply AI to their work are retained, those who do not contribute clearly and do not take it up are more at risk of leaving.
+#535 | Demetri Spanos | question | DF5M5CJi9sM 50:51 | Would you rather have four engineers without AI, or three plus the fourth one's salary in AI credits?
+He asks his clients this question to frame AI adoption, with junior engineers of big tech level. It forces a comparison of cost and value, and plays out differently depending on size (9 versus 10 engineers). According to him, around three or four, people often prefer four engineers with AI to five without, for a comparable bill, which matches his gain of about 20%.
+#536 | Steve Huynh | question | DF5M5CJi9sM 52:33 | Will the "data center of geniuses" cost as much as the geniuses?
+AI can work at any hour, versus about 8 hours a day for a human, but the labs publish their revenue and not their margins. Steve suspects that between data centers, compute, pre-training and inference, the real cost of replacing a developer could approach their salary.
+#537 | Demetri Spanos | opinion | DF5M5CJi9sM 53:41 | The economics of replacement by AI vary by country
+Comparing AI with the salary of a 24-year-old at Google in San Francisco says nothing about Japan, Shanghai, Mumbai or Riyadh. Local labor markets can yield very different calculations.
+#538 | Demetri Spanos | opinion | DF5M5CJi9sM 54:47 | "Judgment interrupts" limit agents that run 24 hours a day
+Useful work regularly stops until an arbiter says whether the result is really good, not just good on paper. AI can do everything that was asked, for example change the styles to red, and you then discover that the request was bad. We still do not know how far an LLM judge can replace this human judgment.
+#547 | Demetri Spanos | advice | DF5M5CJi9sM 1:11:44 | Do not bet the team's future on an AI workflow presumed stable
+Orchestrators moved in six months to versions with loops and then swarms, and another break is likely in six months. Invest resources in the short term to explore these tools, but do not believe you have found the definitive method.
+#550 | Demetri Spanos | method | DF5M5CJi9sM 1:16:50 | Treat the LLM as a "text calculator" with narrow questions
+Rather than giving all the data to AI, ask it very precise questions about each record: what is the name, is a refund being requested, are we within warranty, is there a callback number. Require a JSON with a confidence score or "undetermined", then cross-check with a policy document and handle the rest in deterministic code. Useful in traditional sectors (mining, lumber, textiles), where this idea is still little known.
+#553 | Steve Huynh | example | DF5M5CJi9sM 1:19:33 | New models expand the scope: you ask for a sandwich, they redo the kitchen
+Steve reports a friend's phrase about models that do far too much. He also cites customer service bots that people hijack to write code and take advantage of free tokens; bounded primitives would prevent that.
+#592 | Uncertain | opinion | E0zdUfx6VZc 0:00 (clip from BgE6yfblex0) | Nobody knows which jobs will withstand AI
+Recommendations like "become a plumber or a machinist" are considered poorly founded. Analogy: after Deep Blue's victory over Kasparov, some believed Go was unbeatable and were wrong. Be wary of anyone recommending a specific field as a safe haven.
+#609 | Philip Su (name inferred) | opinion | G_anFo7E73Q 0:00 (clip from BgE6yfblex0) | Humor will be the signal that AI understands us too well
+Making someone laugh requires surprise and a complete theory of mind of the listener. The person has never yet seen a funny joke coming from an LLM. The day an AI is really funny, manipulation will be something to fear.
+#610 | Philip Su (name inferred) | opinion | G_anFo7E73Q 0:40 (clip from BgE6yfblex0) | Believing we will contain a very advanced AI is a mistake
+An AI capable of understanding you well enough to make you laugh can also get you to do many other things. The person considers poorly founded the idea that guardrails or our intelligence will be enough to contain it.
+#664 | Steve Huynh | opinion | Gp92Lqot-V8 7:04 (clip from DF5M5CJi9sM) | Those who really apply AI are kept and rewarded
+High performers who understand AI and know how to steer agents are more rewarded than ever. The idea of replacing engineering teams with product managers with a subscription has not proven true. Those who do not take it up and contribute little are more at risk of being laid off.
+#665 | Demetri Spanos | opinion | Gp92Lqot-V8 7:38 (clip from DF5M5CJi9sM) | Very high-performing experts are leaving because a way of working with AI is imposed on them
+High performer status now depends on perception through AI. The guest knows specialists who were objectively excellent before AI (hypothetical example: a security expert of several decades) who have resigned, feeling they could no longer work with the rigor the job requires.
+#668 | Steve Huynh | advice | Gp92Lqot-V8 10:54 (clip from DF5M5CJi9sM) | His insurance: use AI to ship more things, faster
+Productivity is judged on what is produced. Shipping more and faster thanks to AI is in his view a good insurance policy for keeping your job.
+#669 | Demetri Spanos | figure | Gp92Lqot-V8 11:29 (clip from DF5M5CJi9sM) | AI used well brings maybe 20% of economic value, not 10 times
+A metric that is hard to game: compare what a team of 5 to 10 engineers produced in 6 months with what it would have produced without AI. Based on informal studies with clients, the guest estimates the gain at about 20%; he has never seen a factor of 10.
+#670 | Uncertain | opinion | HLxA1Gh-x3g 0:33 | The only prediction that is surely wrong is that your job will stay the same
+Whether you believe in augmentation or in replacement by AI, software jobs are changing faster than ever. Taking no action for either of the two scenarios is the only position that is sure to lose (wording drawn from the introductory exchange with the guest Philip, January 2026).
+#671 | Philip Su | anecdote | HLxA1Gh-x3g 1:06 | From autocomplete to agents: the click of the last two months
+Philip has been using AI to code for a little over two years, since Copilot, which at the time only saved a bit of time and left his colleagues skeptical. Around January 2026, he observes an awakening: the skeptics admit that AI can do significant software work and not just complete lines.
+#673 | Philip Su | opinion | HLxA1Gh-x3g 2:47 | The traditional individual contributor role is probably over
+The traditional IC focused on one problem and discussed tradeoffs with two coworkers. With agents, you do a manager's work: prioritize between agents, arbitrate between two LLMs that disagree, plan the week and delegate almost everything. Philip says he has alternated about six times between management and IC in his career.
+#674 | Philip Su | example | HLxA1Gh-x3g 3:52 | Non-developers are already building their own tools
+Philip cites the Hard Fork podcast: a plumber wrote his appointment scheduling software with AI alone. He sees software spreading to non-technical trades, where these people do their software work themselves.
+#676 | Philip Su | opinion | HLxA1Gh-x3g 5:31 | The "fundamental" limits of LLMs do not protect the majority
+Some experts, like Yann LeCun, judge LLMs fundamentally incapable of certain things. Even if that is true, most people are not among those AI will not be able to surpass; as early as Deep Blue, the machine beat most humans at chess.
+#677 | Philip Su | opinion | HLxA1Gh-x3g 6:05 | AI does not have to beat the best human, only most
+Asking whether there will always be a human better than AI is the wrong question: there will be some in every field. If AI does better than 90% of people (for example 90% of managers), it can already replace them.
+#678 | Steve Huynh | anecdote | HLxA1Gh-x3g 6:41 | Steve admits he moved the goalposts on AI coding
+He says he was a "luddite": he claimed that AI would not be able to do LeetCode questions, then math olympiads, then specify requirements. He now distinguishes temporary limits from fundamental limits and admits that each time he latched on to the next temporary limit.
+#679 | Steve Huynh | advice | HLxA1Gh-x3g 7:13 | It is enough for a limit to last longer than your career
+For an individual, a temporary limit of AI that would only be lifted after their working life is equivalent to a fundamental limit: they only need to outrun it for the length of their career. His children's situation would be another story.
+#680 | Steve Huynh | opinion | HLxA1Gh-x3g 8:19 | Accountability protects the jobs where someone signs with their name
+Despite abundant training data, radiologists have not been replaced, partly because a doctor puts their name on the diagnosis and takes responsibility for the error. An AI cannot suffer consequences: you cannot "fire" it if it manages your money badly.
+#681 | Philip Su | opinion | HLxA1Gh-x3g 9:27 | Regulation, unions and legal status can slow or frame replacement
+Regulation and unions keep humans in place (e.g., London's remote-controlled subway with a useless driver plus an attendant). Philip imagines that a legal status as a person for AI, like the one granted to companies, could one day restore accountability. The courts will have to rule on damage caused by agents.
+#682 | Philip Su | opinion | HLxA1Gh-x3g 13:55 | Our distrust depends on how well we know the human alternative
+Steve prefers self-driving cars on the road but not a plane without a pilot. Philip answers that we know how bad drivers can be (alcohol, phone), whereas pilots are visibly not as bad; the question is what share of jobs resembles one or the other.
+#683 | Philip Su | opinion | HLxA1Gh-x3g 14:29 | We forgive a machine less than a human
+Even if Waymo is statistically safer per kilometer than an average driver, at the first injury people want someone to blame. We forgive a drunk driver more than a sober AI, perhaps because we can identify with them. It is a psychological barrier to adoption.
+#684 | Philip Su | anecdote | HLxA1Gh-x3g 16:40 | Some prefer the objectivity of a machine to human judgment
+In London, drivers moved from a minicab company to Uber because the human dispatcher gave the best rides to their favorites. Some young people would also prefer an AI therapist so as not to feel judged. In several fields, the absence of a human is an asset.
+#685 | Philip Su | opinion | HLxA1Gh-x3g 19:56 | AI will be adopted first where the alternative is nothing
+For people without access to a doctor or school, an answer that is right two times out of three is better than nothing, even if the well-off refuse it. Progress will come first through these margins, before competing with the premium offering.
+#686 | Philip Su | example | HLxA1Gh-x3g 21:05 | The way of working in early 2026: very little code written by hand
+Philip says he has written very few lines in the last six months and, for the last two months (Opus 4.5, recent Claude Code, Codex 5.2), has trusted AI much more for analysis and code. With two review bots on GitHub, he reviews less carefully, without going as far as approving everything with his eyes closed.
+#689 | Philip Su | opinion | HLxA1Gh-x3g 23:52 | Prediction: code touched by humans will one day be seen as lower quality
+As with automated driving, we could shift toward services guaranteeing that no incompetent human touched the code, to the point of hiding human interventions. It is an openly stated and debated prediction, not a current state: Steve objects that for critical infrastructure like S3 you would not want unreviewed code.
+#690 | Steve Huynh | opinion | HLxA1Gh-x3g 24:27 | "Taste" is the last line of retreat
+After the limits on math or requirements, the current argument is that humans will remain thanks to taste and to experience that cannot be compressed. Steve says he is no longer in that goalpost-moving camp and asks the question: temporary or fundamental limit? He cites Boris from Claude Code, who no longer writes code and has AI do the first review.
+#691 | Philip Su | opinion | HLxA1Gh-x3g 24:27 | "Taste" as a bulwark against AI is probably temporary
+Everyone believes their taste is unique, but artists also learn by looking at other works. Most professionals do not do unique work and are easily replaceable; there are exceptions. Even without taste, an AI can produce 10,000 variants and keep the two that work.
+#692 | Steve Huynh | opinion | HLxA1Gh-x3g 26:06 | Copying an author's style without protection creates an incentive problem
+Drawing inspiration from others is normal, but reproducing a single person's style from their data is not acceptable in his eyes. The US constitution protects inventions to encourage innovation; nothing equivalent exists for AI in 2026, and when imitation costs nothing you may hesitate to publish.
+#695 | Philip Su | opinion | HLxA1Gh-x3g 32:43 | When producing software costs almost nothing, the value goes to users
+The gain becomes consumer surplus: people use software almost for free, and it becomes hard to make a very broad living from it. Analogy: word processing eliminated the floors of typing secretaries; more software will be written by less competent people, and the world will gain from it, even if the experts complain.
+#696 | Uncertain | advice | HLxA1Gh-x3g 36:01 | Bet explicitly on a scenario and act accordingly
+Choose between the "augmentation" future and the "replacement" future, then take active steps. Thinking your job will be identical in a year is almost surely wrong, and doing nothing amounts to letting yourself be left behind.
+#697 | Philip Su | advice | HLxA1Gh-x3g 37:40 | "Augmentation" camp: push agent use to the limit; "replacement" camp: change skills
+If you believe in augmentation: run eight agents in parallel like the best people, build custom subagents, pay for the max versions of Cursor, Claude Code and two other tools (he mentions 900 dollars a month). If you believe in replacement: actively change skills, assuming your job disappears.
+#699 | Uncertain | advice | HLxA1Gh-x3g 38:46 | A developer who does not embrace AI tools is losing
+This applies to employed developers as well as to those trying to get into the profession. Manual trades are not threatened, but people do not retrain into them in practice, so you have to master AI.
+#701 | Uncertain | criterion | HLxA1Gh-x3g 41:00 | The economic tipping point: doing better than a lot of people
+AI does not need to be funnier than Dave Chappelle, only funnier than an average open mic. The economic and workforce transformation begins as soon as it surpasses a large number of people, not all humans.
+#702 | Philip Su | opinion | HLxA1Gh-x3g 42:42 | We sometimes pay more because a human made the thing
+Handmade rugs, coffee prepared by a barista versus a one-button machine: we accept a less consistent and more expensive product because a human took part in it. Steve objects that this may be a luxury of the rich and that artists have rent to pay.
+#703 | Steve Huynh | anecdote | HLxA1Gh-x3g 45:28 | ClaudeBot feels like texting an employee
+Steve bought a Mac Mini to install ClaudeBot (renamed MultBot) and says he has not been this excited since ChatGPT. It is no longer a tool in the IDE but something he delegates to as to an employee; he thinks that click-and-type office work is nothing special and that developers should be seriously concerned about what comes next.
+#704 | Philip Su | question | HLxA1Gh-x3g 46:03 | The real question: do more with more, or the same with less?
+To estimate replacement timelines, Philip cites accountability for errors and this choice. He asks Steve whether he will shrink his team within the year or expand what he does with the same team: a useful question for judging the effect of AI on your own business.
+#707 | Steve Huynh | example | HLxA1Gh-x3g 48:51 | The gain from a scribe is used to see more patients, not to see them better
+A dermatologist said he took in about 2 million a year by running his practice like a business, with elective cosmetic procedures, and had invested in a scribe that lets him put through as many patients as he wants. An example of a productivity gain reinvested in volume.
+#711 | Uncertain | opinion | HLxA1Gh-x3g 52:43 | Positional goods will keep their price even if software becomes free
+Some goods (the best seat at a game, a Super Bowl ticket) do not depend on the cost of production but on competition between buyers. With inequality, their price can rise, and demand will keep pushing the frontier of what has value.
+#719 | Steve Huynh | example | HLxA1Gh-x3g 1:04:15 | Original research, done by talking to people, remains out of AI's reach
+Gergely (Pragmatic Engineer) was hiring a researcher-writer and was advised to use an agent. But AI only serves him back his own writing: the value comes from the calls and video calls to find the story. Steve sees a possible fundamental limit there.
+#720 | Steve Huynh | opinion | HLxA1Gh-x3g 1:07:32 | At poker, AI would win through numbers, because of the element of luck
+The best player does not win every year (Chris Moneymaker, a bad player, won in 2003). If AIs were admitted to the tournament with the 10,000 dollar buy-in, they would win about one time in two when they made up half the field; he thinks they will never be admitted.
+#721 | Philip Su | opinion | HLxA1Gh-x3g 1:09:12 | An activity can survive a better AI if the pleasure is in beating humans
+A Go champion quit after his defeat against a machine, but chess has never been played as much. In poker, the pleasure could come from competition between humans, where only one wins, rather than from beating the computer.
+#722 | Philip Su | question | HLxA1Gh-x3g 1:10:19 | The underlying question: what do we value humans for?
+Replacement or augmentation, employment is going to move. Capitalism has long valued people for their economic output; AI forces us to ask whether we value them for much more.
+#725 | Guest (name unknown) | advice | HVZ-vEyQt5k 0:00 (clip from XvtuW0UN4aA) | Adopt AI while staying skeptical and selective
+Do not depend on it 100%; vibe coding is not the way according to her. Choose your tools carefully among the many launches.
+#751 | Steve Huynh | figure | HrTn6EzrNzY 0:00 (clip from oAdDPtj0svc) | Coding is only 15% of the day, and AI adds bugs
+The rest of the day consists of ambiguous tasks where AI struggles. The observed productivity gain mostly translates into more pull requests (quantity, not quality), and according to an Uplevel study, code written with Copilot increases bugs by 41%. Having it write entire systems that you do not understand is riskier than copy-pasting.
+#752 | Steve Huynh | opinion | HrTn6EzrNzY 0:38 (clip from oAdDPtj0svc) | Developer jobs are safe because the backlog never empties
+When it breaks, it is a competent engineer who fixes it. LLMs are excellent for repetitive code and help beginners; they will speed up development and raise expectations of a good developer. The work to be done recedes like the horizon.
+#757 | Steve Huynh | opinion | IMiYawxC6EU 3:14 | In 2024, AI did not worry him: learning limits and no profits
+LLMs did not learn new skills on their own, you cannot predict the next breakthrough, and nobody was making money apart from shovel sellers like Nvidia. He rather saw assistants that amplify our abilities and whose work we check (opinion dated September 2024).
+#781 | Tuomas Artman (name inferred) | opinion | JoCcqy8hMLQ 0:00 (clip from g8iO2Z-oJDY) | AI agents will cost more than an engineer, then come down
+The person thinks some agents will cost more than an engineer before prices come down thanks to better efficiency. If we learn to get agents to cooperate, we will be able to launch thousands or a million of them on the same problem, at an initially immense cost.
+#793 | Aneesh Chopra | opinion | L4-sJcTr0YU 9:55 | The world lacks software and AI is going to spread it
+There are said to be only about a million programmers, and even at Google or Meta a large part of the work remains "industrial" (meetings, tradeoffs) without software tooling. Making creation easier would therefore have an enormous effect.
+#794 | Aneesh Chopra | opinion | L4-sJcTr0YU 11:35 | Cheaper software opens the way to personal and disposable software
+Like music generated for a joke with Suno or Udio, lowering the cost of creation brings out new needs, for example a mini app for your neighbors in the stands at the Super Bowl, useless the next day.
+#795 | Aneesh Chopra | opinion | L4-sJcTr0YU 13:46 | Like YouTube, AI will create formats we cannot imagine
+In 2005, people thought they had enough television; native formats (toy unboxing, get ready with me) now surpass traditional TV, and Twitch was a surprise in the same way. Aneesh expects the same for software and does not claim to know which formats.
+#796 | Aneesh Chopra | advice | L4-sJcTr0YU 15:24 | Use all the new products to build your intuition
+Aneesh's cofounder, a technology enthusiast, was always 3 to 9 months ahead in intuition because he tried everything. Try most of the major products and models when they come out, even without using them very well: they are primary sources.
+#798 | Steve Huynh | opinion | L4-sJcTr0YU 15:57 | Coding agents reveal who really builds
+With leadership teams mandating AI, you can better see who is a builder and who is hiding behind the slowness of organizations. For enthusiasts it is a renaissance, with a slot machine effect: you rerun the prompt when the result is not the right one.
+#799 | Aneesh Chopra | opinion | L4-sJcTr0YU 17:05 | Coding agents work like random rewards
+Sometimes the result is great, often the improvement is marginal, sometimes it is a disaster: this variable reward schedule explains the casino effect. Aneesh also thinks that most people are builders who did not aspire to be middle managers.
+#801 | Aneesh Chopra | opinion | L4-sJcTr0YU 19:51 | Generalists are rising and roles are specializing differently
+Aneesh thinks the future belongs partly to generalists and sees product management unbundling: very technical PMs close to research in the big labs, others who steer multiple coding agents. He expects a new specialization rather than a war between engineering, product and design.
+#802 | Aneesh Chopra | opinion | L4-sJcTr0YU 20:25 | Frictions between product, design and engineering are transitory
+An engineer reviewing the 57th PR from a PM or a designer seeing a sloppy interface gets annoyed, but it is the passage from the old definitions of the professions to the new ones.
+#803 | Aneesh Chopra | opinion | L4-sJcTr0YU 22:41 | With agents, managers will go back to being hands-on
+A large part of management consists of allocating the scarce resource, engineers, with many priority conflicts. If you can build everything, this work loses importance.
+#805 | Steve Huynh | opinion | L4-sJcTr0YU 24:17 | The to-do list will never be empty
+For Steve, even if everything on the list is done, the frontier of problems expands and you will still have to prioritize, like a balloon squeezed on one side. Aneesh answers that prioritization will move up to the level of the whole company's ambition.
+#806 | Steve Huynh | opinion | L4-sJcTr0YU 24:50 | The bottleneck is moving from code to review and observability
+Steve observes that code is becoming a solved problem and that the constraints are now code review, observability and the guarantee that the product actually serves customers well. Aneesh thinks much better systems will be needed and that there will still be bottlenecks and tradeoffs.
+#807 | Aneesh Chopra | opinion | L4-sJcTr0YU 25:56 | Automating optimization frees the PM to invent
+If A/B tests and data-driven improvements are automated, the PM can design the future and move the product from a local maximum to a global maximum, a far more satisfying role than the one they had.
+#809 | Steve Huynh | advice | L4-sJcTr0YU 27:35 | Become a product engineer at the frontier
+Steve sums up the lasting advice to junior and mid-level developers: adopt the new technology, dig into the tools, become a product engineer rather than a closeted back-end specialist who keeps the machine running. Aneesh approves.
+#812 | Aneesh Chopra | opinion | L4-sJcTr0YU 28:07 | Coding agents do not steal more jobs than spreadsheets did
+It is a new tool and you have to adopt it. Aneesh adds that you should not stay hung up on machine code when assembly is in fashion, and that according to Karpathy English is the new programming language: learn to express yourself clearly in it.
+#813 | Aneesh Chopra | opinion | L4-sJcTr0YU 29:10 | Companies are not going to vibe code their ERP all over again
+SaaS is only about 10% of company spending, so the gain is small and the risk enormous.
+#816 | Aneesh Chopra | opinion | L4-sJcTr0YU 30:18 | Vendor switching costs are collapsing
+Some companies (SAP or Oracle ERP, systems of record) have "hostages, not customers". Coding agents make migration far less costly and complex; that is the important story, more than the death of SaaS.
+#821 | Aneesh Chopra | opinion | L4-sJcTr0YU 35:46 | The massive investments in AI are justified for now
+According to Aneesh, all the capacity brought online is absorbed by demand; a bubble would come from supply built far ahead of demand, which he does not see. The latent demand for intelligence is said to be barely tapped.
+#822 | Aneesh Chopra | opinion | L4-sJcTr0YU 36:18 | Coding agents will extend to all knowledge work
+Aneesh infers that Anthropic's strategy is for the best coding model to become the best for financial projections, essays and the rest. Like a Fourier transform, representing a domain as code makes it possible to benefit from the exponential progress of models.
+#823 | Aneesh Chopra | opinion | L4-sJcTr0YU 37:55 | People overestimate the moment and underestimate the slope
+About Open Claw, Aneesh takes up an idea from Karpathy: the tool of the moment gets too much commentary, but what it heralds does not get enough, and talking about AGI is exaggerated.
+#824 | Aneesh Chopra | opinion | L4-sJcTr0YU 39:04 | An agent with all the context: powerful and frightening
+The strong idea of Open Claw, with access to the computer, is that context is no longer given drop by drop but removed only if you choose to.
+#827 | Aneesh Chopra | opinion | L4-sJcTr0YU 41:49 | Token prices: zero for the everyday, higher for the frontier
+Each given model tends toward zero and models are substitutable for about 80% of requests; for the 20% where they specialize, the price of the frontier should go up or at least not go down.
+#828 | Aneesh Chopra | opinion | L4-sJcTr0YU 41:49 | Rejecting advertising in AI limits access
+Advertising makes it possible to offer good things to those who cannot pay; without it, those who pay would have more intelligence than others. Done well, as on Instagram, it is a product experience.
+#863 | NeetCode | opinion | LLUldqkvS6g 38:59 | Learning AI tools is fast: their importance is overestimated
+They are the most intuitive tools he has used; asking the tool for a plan first is not a learning curve for a developer. He says he can catch up on a year of new developments in a day and does not believe in the line "someone who uses AI will replace you".
+#864 | Steve Huynh | opinion | LLUldqkvS6g 41:44 | For code, he bets on targeted static analysis more than on current LLMs
+He expected AI to discover unexpected links between domains. Billions of internal lines at Amazon, absent from training, do not fit in a context of a million tokens.
+#865 | Steve Huynh | opinion | LLUldqkvS6g 43:29 | He is not convinced that agents will replace senior developers
+Limited contexts, compute cost that grows very fast and billions of internal lines absent from training make him doubt it. You manage agents like interns who code and test, but he does not yet see an agent exercising judgment in place of the developer.
+#869 | Philip Su (name inferred) | opinion | LOxhdA7Urh4 0:00 (clip from BgE6yfblex0) | AI can bring enormous benefits in education and health
+Example: the person's son learned a lot with ChatGPT during his last two years of high school, as with a talking Wikipedia. The person also expects progress on proteins, health, poverty and infrastructure, provided the technology is steered well.
+#880 | Steve Yegge | opinion | MFsYKQdcdz0 12:37 | When producing becomes easy, the advantage goes to those who have taste
+According to him, Google lacked taste (most of its good products were acquisitions) whereas Amazon had Bezos's vision. In the coming years, those who know what to build will pull ahead, as production becomes cheap.
+#882 | Steve Huynh | opinion | MFsYKQdcdz0 17:40 | In 2025, LLM progress seems to him to be slowing and targeted at code
+The novelty no longer impresses as much as with the first GPTs, and many advances come from the effort put specifically into what speeds up software development.
+#883 | Steve Yegge | method | MFsYKQdcdz0 19:20 | Break agent tasks into conceptual steps as small as possible
+The agent fills its context window trying to do the first task well; if you give it too many, it then panics and piles up hacks. This is a central theme of his book Vibe Coding.
+#884 | Steve Yegge | figure | MFsYKQdcdz0 19:54 | Two more fourfold jumps expected, that is 16 times smarter
+Yegge estimates that the available data allows two more cycles; after that we do not know: a slowdown, and we will have to learn to harness AI like electricity, or an acceleration if AI helps with its own development.
+#885 | Steve Yegge | opinion | MFsYKQdcdz0 23:15 | Doubting AI resembles the denial in the face of compilers
+People said compilers would never write assembly as well as a human; they quickly surpassed humans. Today AI remains unreliable, but those who conclude that it will never get there are, according to him, in denial out of fear.
+#886 | Steve Yegge | opinion | MFsYKQdcdz0 24:20 | Working with an AI is now the norm; the human brings taste and the big picture
+AI will be very good at your job, and you will be the safety net that gives direction. New projects will create jobs for those who accept it right away.
+#888 | Steve Yegge | method | MFsYKQdcdz0 26:33 | Vibe coding versus prompt engineering: a conversation corrected continuously
+Prompt engineering builds durable static prompts integrated into an application, with eval suites. Vibe coding creates dynamic prompts in the moment: you can spend 15 to 45 minutes on the first one of a project, then you converse and correct the course.
+#889 | Steve Yegge | opinion | MFsYKQdcdz0 28:46 | Command-line agents, without an IDE
+He judges that using Cursor as an IDE is using the previous year's technology, and recommends agents in the terminal (Claude Code, AMP from Sourcegraph, Codex). A mid-2025 opinion, with a vested interest: AMP is his company's product.
+#890 | Steve Yegge | opinion | MFsYKQdcdz0 29:54 | The programmer becomes the team lead of agents
+Agents do brilliant or stupid things in equal parts; your job is to let the good ones through. This requires other skills, including a different use of git.
+#895 | Steve Yegge | method | MFsYKQdcdz0 33:42 | Managing agents raises team problems without the human problems
+Agents stepping on each other, merges, dependencies and sequencing (making one agent wait until another has finished): these skills can be learned as early as high school and differ from the usual single-threaded programming.
+#897 | Steve Yegge | anecdote | MFsYKQdcdz0 37:02 | AMP makes conversations with the agent visible to the team
+Public threads and leaderboards (tokens consumed, longest conversations) let you see what coworkers are doing, like a Strava of code; an unexpected and fun effect according to Yegge, who works on this product.
+#898 | Steve Yegge | method | MFsYKQdcdz0 37:35 | Subagents to protect the context window
+When, for example, 45 test files need to be examined, AMP launches a subagent with its own context, which reports the result; the main agent consumes only about 1% of it. A first step toward agents managing agents.
+#900 | Steve Yegge | advice | MFsYKQdcdz0 40:48 | Put your agents in the cloud to code from anywhere
+He wants his environments, repos and agents on dedicated or throwaway VMs so he can work from his phone on the bus.
+#901 | Steve Yegge | advice | MFsYKQdcdz0 41:53 | Read every word of the agent's summaries: it exaggerates its impact and glosses over its damage
+The agent generally does not lie about what it did, but it inflates the effect and may announce in passing that it deleted your database. You have to read fast and completely to spot the problem.
+#902 | Steve Yegge | anecdote | MFsYKQdcdz0 43:00 | Four days lost for lack of monitoring an agent's approach
+His agent was detecting the end of tasks with text hacks instead of asking Claude. After a discussion about the approach, the agent proposed a better plan; Yegge is mad at himself for not looking sooner.
+#906 | Uncertain | opinion | MFsYKQdcdz0 46:49 | AI should reduce the number of specialists and increase the number of generalists
+The fragmentation of libraries, frameworks and practices has become impossible to keep up with; according to one of the two speakers, AI is going to smooth it out and improve software, even if the ergonomics of the tools are still being figured out.
+#939 | Peter Yang | advice | OE4lIN235EQ 1:03 | Delegate the busy work to AI to keep your time for thinking
+For a small business, Peter Yang proposes handing as much of the repetitive work as possible to AI. The human focuses on thinking and treats AI as a partner to produce more.
+#940 | Peter Yang | method | OE4lIN235EQ 1:36 | Start with two agents: a chief of staff and a long-term advisor
+Peter considers two uses universal. A "chief of staff" that reads emails and calendar about twice a day and says what to act on. A long-term advisor you consult for life or business decisions. He recommends putting these two in place before going further.
+#943 | Peter Yang | method | OE4lIN235EQ 3:44 | Audit 30 days of email with a precise prompt
+The proposed prompt asks to review 30 days of activity, pull out the most important emails and follow-ups with, for each, why it matters, when to respond and the link to the thread. It also asks for the list of subscriptions and recurring emails to cancel.
+#944 | Peter Yang | example | OE4lIN235EQ 4:50 | One agent per function, like a team
+A former product manager without a team, Peter treats his agents as his own: one for emails, another for his Slack community, and he talks to them as to coworkers.
+#945 | Peter Yang | advice | OE4lIN235EQ 4:50 | Connecting your email to an agent means trusting it
+The agent runs on a remote machine that gets access to the emails, which Peter finds a bit worrying. He assumes that the vendor, which targets businesses, takes the necessary precautions, without verifying it.
+#946 | Peter Yang | advice | OE4lIN235EQ 10:16 | Build trust with the agent before letting it act on its own
+The agent starts by looking at the inbox, calendar and community and only delivers a prioritized list of actions. Over time, once trust is established, you let it execute certain things on its own. You also have to make it proactive by scheduling its runs.
+#947 | Peter Yang | advice | OE4lIN235EQ 10:48 | Fixing an AI draft costs less than starting from scratch
+The agent asks for approval before sending anything. The value is still real because editing an already written email is easier than writing it.
+#948 | Peter Yang | method | OE4lIN235EQ 11:20 | Have the agent memorize what it has already analyzed
+For a daily routine, you avoid rescanning 30 days every time: you ask the agent to keep a record of the emails already processed. You can also ask it directly how to make the routine more efficient.
+#950 | Peter Yang | method | OE4lIN235EQ 14:34 | Ask AI for a trait about yourself that you have not seen
+Once the advisor agent is connected to your notes and sources, you ask it to review all the conversations, the sources and its memory, then to say something particular about you that you have probably not noticed. The answer does not have to be positive or kind, only sincere.
+#958 | Peter Yang | method | OE4lIN235EQ 21:34 | Separate important documents from the disposable files produced by AI
+The documents he wants to read and maintain go into Google Docs, shareable with the people close to him. The rest of what AI generates goes into simple markdown files.
+#962 | Peter Yang | method | OE4lIN235EQ 24:49 | A council of dissenting agents for big decisions
+To quit your job or open a business, the advisor convenes three agents: the target customer (are they interested?), a skeptic who stress tests the assumptions and contradictions, and an operator who handles tactical execution. Giving distinct personas to each agent makes the debate more useful.
+#964 | Peter Yang | method | OE4lIN235EQ 30:15 | Create advisors from the public writings of well-known figures
+You can ask a generator agent to build "Bezos" or "Hormozi" advisors that study their writings, videos, principles and way of talking, then invite them into the same thread as your agents to put a decision to the test. Peter thinks you can get fairly close.
+#967 | Peter Yang | method | OE4lIN235EQ 34:08 | Give an agent responsibilities as you would an employee
+His community agent monitors a paid Slack and lists the requests every day, such as refunds; it has reached the point of handling 80% of cases on its own. The method: first approval every time, with correction, then growing delegation as trust is earned.
+#968 | Peter Yang | example | OE4lIN235EQ 37:56 | Cross a topic's popularity with the existing supply to choose your content
+His dashboard combines X and YouTube data on two axes: how many videos exist on a topic and how much it gets people talking on X. He targets the gaps, for example a new model that is much discussed but little covered, and has suggested titles, thumbnails and scripts sent to him every Monday.
+#969 | Uncertain | example | OE4lIN235EQ 39:02 | An agent that drafts but never publishes on its own
+The agent created for X has a single mission: say what to post based on the user's best posts, similar accounts and trends. It only makes drafts and does not post, reply or send any direct message.
+#971 | Peter Yang | method | OE4lIN235EQ 40:40 | One task per agent, and lead agents beyond that
+Peter has fewer than ten agents, each with a single job. To manage many more, you talk to a chief of staff or head of engineering agent that directs the agents below, as some people who have more than a hundred do.
+#972 | Steve Huynh | opinion | OE4lIN235EQ 41:13 | The limit with agents will be the ability to steer them
+About an engineer with 2,000 PRs in a month, Steve wonders what prevents doing 20,000. He thinks the constraint will be neither compute nor tokens but the ability to direct the agents, with perhaps several layers of abstraction between them.
+#975 | Peter Yang | opinion | OE4lIN235EQ 44:26 | Highly customizable tools remain for a minority
+Tools like Open Claw or Hermes are the most flexible and potentially the most powerful. Peter nevertheless estimates that 99% of people will use what works out of the box.
+#976 | Peter Yang | advice | OE4lIN235EQ 46:04 | Build your own system of prompts and context rather than chase models
+The best model changes from week to week and constantly switching from one to another costs time. If you build your skills, prompts and context documents (even in Google Docs), you take them to any tool without starting from scratch.
+#979 | Peter Yang | opinion | OE4lIN235EQ 47:07 | For good content, the human must stay in the loop
+AI speeds up certain tasks like video production, but Peter has not been able to outsource any creation to it entirely. He stays involved for quality and to eliminate generic content.
+#980 | Steve Huynh | opinion | OE4lIN235EQ 47:40 | AI executes well-scoped work but follows the in-house style poorly
+According to Steve, if the task is circumscribed and the manner matters little, the models are very good. They conform poorly to a company's own ways of doing things, and someone has to take the result back and adapt it.
+#981 | Peter Yang | opinion | OE4lIN235EQ 47:40 | Getting AI to write well is harder than getting it to code well
+Code is partly verifiable, whereas writing rests on taste. You can build evals so that AI checks its work, but it remains difficult.
+#982 | Peter Yang | opinion | OE4lIN235EQ 48:12 | Evals and skills serve to impose your own taste
+Peter does not believe they will disappear, even if models progress, because the definition of good writing varies from one person to another. Some checks are simple (the length of a tweet), most of it is a matter of taste.
+#983 | Peter Yang | method | OE4lIN235EQ 49:48 | Judge a new model on its writing and on its firmness when you contradict it
+Spectacular demos get clicks but matter little. Peter tests two things: writing quality and sycophancy, by launching his advisor and then challenging the plan. A model that immediately says "you're absolutely right" makes him lose trust.
+#1180 | David Markley | opinion | RhGbvprFzGw 1:20:39 | Human skills will remain, do not delegate your thinking to AI
+According to David, getting people to work together and steering AI (rather than consuming it) will make you more employable. AI can atrophy memory and executive functions; he uses it all the time but you have to keep up your thinking.
+#1194 | Steve Huynh | figure | RhGbvprFzGw 1:43:21 | Junior hiring at Anthropic cut in half (order of magnitude)
+Steve, from memory: the share of juniors and new grads in Anthropic's hiring is said to have gone from about 16-18% to 8%. Hence the importance of compressing experience to reach mid or senior level quickly.
+#1195 | David Markley | opinion | RhGbvprFzGw 1:44:25 | Without juniors, who will become principal?
+Companies want experienced people able to steer, guide and verify AI; if the entry door closes (he mentions 4%), nobody knows how to train the future principals and staff.
+#1196 | Steve Huynh | opinion | RhGbvprFzGw 1:46:05 | Measured optimism: more job openings and junior-senior pairs
+According to The Pragmatic Engineer, developer job openings have increased for about six months (perhaps a Jevons paradox). Steve imagines small junior plus senior teams, in apprenticeship, because results with AI vary a lot with experience.
+#1197 | Steve Huynh | opinion | RhGbvprFzGw 1:46:37 | Small junior plus senior units as apprenticeship
+Even with 20 to 50 reports per manager, Steve imagines pods where the junior watches the senior steer AI, like medieval apprenticeship: what does not get written down is passed on there. Large teams on the same codebase communicate poorly today.
+#1204 | Steve Huynh | example | Rm3noBbrSSc 5:33 | AI agents to find topics and repurpose content
+Every Monday, a Notion agent reads the database of his newsletter, spots what works and proposes 10 topics with an angle. Another turns each newsletter into drafts adapted to LinkedIn, X and his community. He thus starts from abundance rather than from an empty page.
+#1217 | Steve Huynh | opinion | S9ioPP-n-iI 14:25 | When code volume no longer sets you apart, the role becomes directing agents
+Steve describes the progression of the tools: well-defined exercises, then reading a whole codebase and planning before writing. The engineer becomes the lead of a team of agents that have to be kept from going off the rails, and he asks whether the era of the coding machine is coming to an end.
+#1218 | Michael Novati | opinion | S9ioPP-n-iI 15:32 | With AI, some code quality rules like DRY are up for discussion again
+Before, copying a class and changing three lines never passed review. If AI pipelines maintain a library that nobody reads, duplicating a bit of code to gain performance may become acceptable. He also notes that even juniors are now expected to produce a lot, because AI allows it.
+#1219 | Michael Novati | anecdote | S9ioPP-n-iI 17:47 | AI doubled his number of commits because typing was his bottleneck
+He had the whole codebase in his head and knew what to do before looking; writing was the slowest part. Since GPT-4 type models, he describes in words and AI generates the code, and his commit graph made a step-function jump. His prompts have become very short strings of words, barely readable.
+#1220 | Steve Huynh | question | S9ioPP-n-iI 18:52 | "How will beginners develop their taste and judgment if AI does their apprenticeship?"
+This is what worries Steve the most: judgment was formed by doing yourself what models now do. The question concerns juniors and career changers.
+#1224 | Steve Huynh | opinion | S9ioPP-n-iI 23:56 | AI is opening a K-shaped gap between experienced engineers and beginners
+A very good solution to the wrong problem is worse than nothing. Seniors, with taste, judgment and scars, know how to wrangle agents and multiply their output. The others fumble because they do not know what to build or what to ask the model.
+#1227 | Michael Novati | opinion | S9ioPP-n-iI 31:39 | AI companies pay seniors to capture their judgment, a long-term threat
+According to Novati, platforms like Mercor employ senior engineers at about 1,200 dollars an hour to train models. LLMs have not yet captured this judgment, but this could threaten seniors.
+#1229 | Steve Huynh | opinion | S9ioPP-n-iI 34:22 | Part of a senior's judgment is not in the text of the internet, so LLMs do not have it yet
+Hallway conversations, internal logs and metrics, the reasons behind big decisions are not public. The higher you go, the fewer decisions you make, but they are more important and made with less information. Steve thinks that once this judgment is distilled, nothing would prevent an LLM from being senior or principal.
+#1244 | Michael Novati | criterion | S9ioPP-n-iI 51:30 | Recruiters want a signal on your ability to produce with AI
+AI has become a daily tool like VS Code or Stack Overflow. With equal skills, someone who does not know how to use it might produce 0 to 1x and someone very good 5x. Novati thinks AI in interviews is here to stay, even if the format will keep evolving.
+#1253 | Michael Novati | opinion | S9ioPP-n-iI 1:05:52 | The fear of being replaced will push people to produce more with AI rather than to take free time
+Historically, productivity gains have increased leisure. AI directly threatens many jobs, so the pressure to stand out to keep your job could lead to more production. He presents this as uncertain.
+#1256 | Gergely Orosz (name inferred) | opinion | SImq9dLFva4 0:00 (clip from o7Asyo9s2_M) | He cannot stand faked demos and three-year projections
+He hates seeing companies knowingly fake capabilities, with AI and now also software. 1-3 year projections often fail: since 2013, Musk has been announcing autonomous driving in one or two years, without lying according to him.
+#1257 | Gergely Orosz (name inferred) | advice | SImq9dLFva4 0:43 (clip from o7Asyo9s2_M) | Judge on what already works, not on predictions
+As an engineer, he believes what he sees working. Progress sometimes takes off and sometimes falls back; do not ignore the future, but nobody predicts it, as with COVID.
+#1258 | Chris Brown (name inferred) | opinion | STfQ8DEpfZ8 0:00 (clip from frqiUkjxAOE) | Bubble risk: current AI depends on enormous investments
+The fear is that the sums spent to support current AI assume an industry much bigger than today's, when we are already running up against electricity, water and data center construction. It is an uncertainty for anyone building their career on the assumption that these tools will keep growing.
+#1267 | Philip Su (name inferred) | opinion | T-mTVcY-HDc 0:00 (clip from HLxA1Gh-x3g) | The legal liability of AI agents remains to be decided
+Someone will end up causing a disaster with an agent, and the courts will have to judge. Example: a Tesla rented out autonomously as a robotaxi injures someone; is the fault the owner's or the manufacturer's? The person does not know how it will be shared.
+#1290 | Peter Yang (name inferred) | advice | UEsdgVOT76k 0:34 (clip from OE4lIN235EQ) | For work, all the major models are enough
+You can stay on a single tool (Grok, Claude, ChatGPT or Gemini): they are all good enough, and there is no need to always use the latest version when you simply want to move your work forward.
+#1293 | Demetri Spanos | opinion | UqXg5l-8VZY 0:32 (clip from DF5M5CJi9sM) | Ignoring the fundamentals can work for 2 or 3 years, not necessarily after
+In the short term, models are progressing so much and "AI native" profiles are so sought after that you can do without low-level understanding. Beyond that, it is speculative: a risk of no longer knowing how to evaluate AI answers on tasks above junior level.
+#1296 | Demetri Spanos | opinion | UqXg5l-8VZY 4:58 (clip from DF5M5CJi9sM) | Whether to read the generated code or not depends on personality and on the work
+The guest reads the code: in mathematical computing or AI internals, a minus sign or an integer instead of a float does not show in the outputs. Other brilliant people generate and test with a test suite. Among his clients, it is more a personal choice than a management one.
+#1297 | Steve Huynh | criterion | UqXg5l-8VZY 5:32 (clip from DF5M5CJi9sM) | Whiteboard test: being able to draw your system
+A question put to the guest, attributed to Mitchell Hashimoto: understand your system well enough to draw it on the whiteboard, with the role and interactions of each component. The guest considers this very reasonable.
+#1299 | Demetri Spanos | advice | UqXg5l-8VZY 9:53 (clip from DF5M5CJi9sM) | Make the director prefer going through you rather than through AI
+The value is the understanding that lets you act better than someone who types "improve P95 latency" into an LLM. Without falling into hoarding information to protect yourself. The guest sees this holding for at least 5 years.
+#1300 | Demetri Spanos | advice | UqXg5l-8VZY 11:00 (clip from DF5M5CJi9sM) | Read the code and know the architecture to keep your edge
+Be able to tell the director that you have read the code, that you understand the architecture and where to direct the LLM. But AI's informal judgment is improving, and we do not know by how much.
+#1358 | Philip Su (name inferred) | opinion | WiM-KQ7GZpY 0:00 (clip from HLxA1Gh-x3g) | AI in education: a step back here, a step forward where nothing exists
+The person would find it dystopian for their children to be educated only by AI, but not for those who have almost no access to school. A tool that is right two times out of three is better than nothing, even if you do not want such a chatbot in place of your doctor. The gains will come mostly at the margin.
+#1372 | Steve Huynh | example | XLTM3HCzg0o 3:53 | An agent that stops security mistakes
+When Steve pasted private keys into the chat, Devin stopped him, had him set up secrets management and invalidate the keys. It also proposed protecting the site with a password as long as it was not ready.
+#1377 | Steve Huynh | opinion | XLTM3HCzg0o 8:16 | Do not let an agent merge without review
+Pull requests that are too big are incomprehensible; for work with real consequences, we are not at the point of letting an agent push code without review. On Steve's side, everyone, himself included, had their changes reviewed.
+#1378 | Steve Huynh | opinion | XLTM3HCzg0o 8:16 | An autonomous agent is a teammate, not a tool
+A tool requires you to know when to use it and does not pick itself up. A teammate receives a ticket and comes back with a pull request, without supervision. In a video sponsored by Cognition, Steve judges Devin better than the average senior on these tasks, but not able to be the most senior on the team.
+#1412 | Sundas Khalid | opinion | XvtuW0UN4aA 22:47 | You have to be good at a task yourself to get anything out of an LLM
+She judges LLMs overrated: capable of good work but not excellent work, and useful only if you master the task. She considers that AI serves partly as a scapegoat for layoffs, and that those who build it have an interest in keeping up the hype.
+#1413 | Steve Huynh | opinion | XvtuW0UN4aA 24:26 | AI does 80 to 95% of the grunt work, and the rest becomes the new 100%
+Steve thinks AI does the great bulk of the work very well and that scaling laws do not necessarily follow the same trajectory. As always in technology, the last 5 to 20% become the new whole job.
+#1414 | Sundas Khalid | opinion | XvtuW0UN4aA 25:01 | AI helps you start a startup, less so to scale it
+Vibe coding may be enough at small scale, for example to spare a PM from hiring an engineer for a first site. To grow the product, her big tech experience makes her think that AI will be far less effective than at the first stage.
+#1415 | Steve Huynh | criterion | XvtuW0UN4aA 25:34 | The real tipping point would be the zero-person company
+For Steve, AI will only be "truly real" if you can tell it to make money and put it into your account with no human in the loop. As long as someone is needed for the important things, we are talking about a marginal productivity gain.
+#1416 | Sundas Khalid | advice | XvtuW0UN4aA 28:52 | You have to know how to do it by hand to validate what AI produces
+AutoML has existed for years and writes the code on its own, but only someone who knows how to build a model can judge whether the output is correct. With agentic AI it is the same: if the result makes no sense, you have to go back and fix it. She herself had Claude build a sales forecasting model with a dashboard.
+#1417 | Sundas Khalid | anecdote | XvtuW0UN4aA 30:00 | The prediction about the end of data analysts was frightening, the tools did not follow
+A Forbes article from a year or two ago announced the replacement of data analysts when a ChatGPT analysis tool launched. After trials, by her and many others, these tools do not do the job well; maybe one day.
+#1418 | Sundas Khalid | opinion | XvtuW0UN4aA 31:43 | AI analysis tools get stuck on data sources and cleaning
+An analysis project starts with choosing the sources, writing the SQL queries and getting permissions, which AI does not do yet. Even with a file ready, data cleaning remains unreliable or skips steps, while the summary is correct. This could improve for repeated tasks, not for entirely new problems.
+#1419 | Sundas Khalid | opinion | XvtuW0UN4aA 32:50 | The business context you get by talking to other teams can't be automated
+A large share of the time in a data job is spent talking to other scattered teams to gather business context, which cannot be fully fed into the LLM. The repetitive tasks of juniors, on the other hand, are easy to automate.
+#1420 | Sundas Khalid | advice | XvtuW0UN4aA 33:57 | Bring AI into your work right away, without depending on it 100%
+AI will not take your job but it will be part of it: better to integrate it into your daily work early. Stay skeptical and do not bet on vibe coding; AI is there to make you better at your job.
+#1422 | Steve Huynh | advice | XvtuW0UN4aA 35:36 | If you are technical, automate yourself out of the task
+There is nothing sacred about a mouse click, and people should be rewarded for automating. To the objection that the reward is more work, he answers: great if that work has more leverage and a broader scope; if it is the same type of work, automate at the meta level. He does not believe the current work should be protected.
+#1424 | Steve Huynh | opinion | XvtuW0UN4aA 36:45 | If AI replaces a developer or a data person entirely, nobody is safe
+Steve thinks that the day a technical job of this kind can be replaced wholesale, no job is safe. So the worry is not specific to developers.
+#1477 | Carlos Arguelles | opinion | _ToZs0OVAUs 23:42 | Generative AI has revived Amazon's "Day One" culture
+He considered some pockets of the company close to "Day Two"; generative AI brought back energy and made possible things that were impossible before.
+#1491 | Carlos Arguelles | opinion | _ToZs0OVAUs 41:19 | Testing is the bottleneck in the LLM era
+The speed of code generation has gone up, not the speed of testing, especially in a graph of thousands of services. LLMs need to be able to iterate in the inner loop, not after deployment to test environments.
+#1582 | Guest (name unknown) | opinion | ayZsjwzjars 0:00 (clip from suZ2Gt6i8do) | The most valuable profile: supervising and fixing AI code
+Even very good programmers might have to review AI code and bring it up to the expected level. The most valuable would be those who master programming without being attached to the act of writing the code: they will not burn out and they know how to fix things. Those who love coding above all are likely to leave.
+#1583 | Aneesh Chopra (name inferred) | opinion | b1fFtmVCQyE 0:00 (clip from L4-sJcTr0YU) | Much cheaper software will give rise to brand new formats
+Analogy with YouTube: native formats such as unboxing or "get ready with me" were inconceivable 20 years ago. Likewise, one can ask what the equivalents will be in software, beyond the question of whether the world needs more software.
+#1596 | Guest (name unknown) | opinion | bnKMWqTfsMs 0:00 (clip from MFsYKQdcdz0) | IDEs are becoming tools for orchestration and review
+Terminal applications are gaining interface and configuration and will eventually move out of the terminal: an IDE centered on dialogue with the agent and review of its work, not on code creation, with code features as a fallback.
+#1597 | Guest (name unknown) | advice | bnKMWqTfsMs 0:41 (clip from MFsYKQdcdz0) | Don't tie yourself to an IDE or a model
+Tying yourself to a particular IDE or model can become a burden: choices that look good can be overturned six months later.
+#1608 | Philip Su (name inferred) | opinion | cZK3hZ7qm-4 0:00 (clip from HLxA1Gh-x3g) | The value of human work could come from its humanness alone
+The person wonders whether people will pay more, on principle, for a work produced by a human. They envision a world where our commercial value would no longer come from our ability to beat machines, but from wanting to contribute to the world.
+#1627 | Steve Huynh | method | cvhgWgHVJ58 2:13 | Sanitize with an internal AI before taking your notes out
+Do not break company rules on external LLMs. If an internal LLM is approved, have it summarize your work while stripping out project names, code names, customer names and proprietary details, then use that version as input to your personal brag book.
+#1628 | Steve Huynh | method | cvhgWgHVJ58 3:21 | Have an agent extract your achievements from meeting notes
+With Notion (sponsored video), he asks the agent to analyze a year of notes, exclude coaching, identify what he shipped or achieved, and create a database: date, achievement, impact, evidence, skills. A few minutes instead of hours.
+#1629 | Steve Huynh | advice | cvhgWgHVJ58 4:57 | Always review what the AI extracted
+Transcripts do not indicate who is speaking: the agent had credited him with his clients' successes. AI does about 95% of the work in a few minutes; the remaining 5% is verification.
+#1633 | Uncertain | advice | dEVTAlYqTo4 1:08 (clip from o7Asyo9s2_M) | A manager who stays in the technical details is more employable
+Some companies do not expect their managers to be technical, but manager positions have become unstable and those who struggle to find a new one have stayed disconnected for a long time: pure managers get hired in times of growth, not in times of contraction. Someone who does not want anything technical can move toward product or other functions.
+#1634 | Steve Huynh | opinion | dEVTAlYqTo4 2:48 (clip from o7Asyo9s2_M) | Risk of a shortage of senior engineers in five years
+Seniors were juniors first: by no longer hiring beginners, you cut off the pipeline. Steve doubts AI will replace a senior anytime soon and asks how a junior or a new graduate should approach the market.
+#1666 | Uncertain | opinion | ebBul5ilkBI 0:00 (clip from LLUldqkvS6g) | Getting up to speed on AI tools is overrated
+For a programmer, tools like Cursor or Claude Code are very intuitive: you can get up to speed in about a day, even after falling far behind. A few subtleties remain, for example asking the tool to make a plan before executing it. People focus far too much on this learning.
+#1667 | Uncertain | opinion | ebBul5ilkBI 0:39 (clip from LLUldqkvS6g) | The risk: being replaced by someone who uses AI
+It is not AI itself that will replace an engineer, but a person who knows how to use it. Since the tools are easy to access, even for someone who has never used a terminal, there is no reason not to adopt them.
+#1700 | Christophe Bisciglia | example | efC1_kSIGhA 45:49 | Repurposing an AI voice coach to train his son in debate
+He configured a tool meant for sales teams to debate with his son and teach him improvisation. The debate organization adopted it for hundreds of children, a facilitator role that suited him better than that of operator.
+#1706 | Christophe Bisciglia | example | efC1_kSIGhA 53:04 | AI lets a former engineer program again and automate his business
+It does 90% of the heavy lifting, as long as you can judge what comes out; he does not yet believe a novice can build a product. Example: license plate recognition that opens the gate for customers (Python, Home Assistant, APIs), which would have taken him weeks. He also automates his back office and his marketing.
+#1708 | Christophe Bisciglia | opinion | efC1_kSIGhA 54:43 | Who will train the next seniors if AI does the juniors' work?
+So much code and so many junior tasks are now done by AI that he worries about replenishing senior engineers. He does not know what will happen if AI also does the seniors' work, but thinks all jobs are going to change.
+#1709 | Michael Novati (name inferred) | criterion | fBZNwIy2DcQ 0:00 (clip from S9ioPP-n-iI) | Companies want to test AI use in interviews
+AI strongly influences productivity, so hiring has to pick up a signal on it, even if companies are still figuring out how. According to the order of magnitude put forward, a candidate who does not know how to use it could produce zero or 1x, versus 5x for a candidate with equal skills who has mastered it.
+#1730 | Chris Brown | opinion | frqiUkjxAOE 18:39 | Seniors who adopt AI are relatively protected, not those who refuse it
+Based on what he has seen recently at Amazon, most seniors are pretty safe if they adopt the tools. He sees a split: some refuse to use them, others, like him, see them as an accelerator that lets you do much more.
+#1731 | Chris Brown | opinion | frqiUkjxAOE 19:11 | The most exposed to AI are mid-career engineers
+He worries less about beginners, who are native to this new ecosystem, and about the very senior, whose experience is still needed and who only have 5 to 10 years left to work. The group that is stuck is in the middle: it has to learn the tools, does not yet have great experience, and is told that the tool will replace it.
+#1732 | Steve Huynh | opinion | frqiUkjxAOE 20:20 | Added value on top of LLMs is quickly absorbed by the model
+Steve cites a demo of visualizations built on an LLM: two years ago people would have praised the value added by the developer, today it is a function of the base model. Things are evolving too fast to build a discipline, and there no longer seems to be anywhere to take refuge to build skills. Chris agrees that you cannot predict but you still have to plan.
+#1735 | Chris Brown | advice | frqiUkjxAOE 24:11 | Use AI as an accelerator of your expertise and be wary outside your field
+Chris uses the tools to speed up the experience he already has. He becomes cautious when the tool does for him something he has not mastered, because he can no longer judge the quality. With a bit of experience you can still judge, but a simple request can produce 25,000 lines that nobody will review.
+#1736 | Steve Huynh | opinion | frqiUkjxAOE 25:47 | A machine cannot be responsible: AI will not replace accountability
+Steve argues that responsibility for code is what LLMs will not be able to replace, by definition. We extend human responsibility to what the machine created, and that is where the great tension lies. He also notes that space software is tested an order of magnitude more per line of code than in the mainstream industry, because there is only one try.
+#1746 | Chris Brown | opinion | frqiUkjxAOE 36:14 | The 90% software margin and near-instant code cannot coexist
+If anyone can write a lot of code almost instantly and put an application online the next day, software's 90% gross margins will not hold. He expects some attenuation of the value.
+#1747 | Chris Brown | opinion | frqiUkjxAOE 37:20 | AI runs into electricity, water and data centers
+Billions in contracts have to be honored for everyone to keep typing into their terminal, and the industry would still have to grow a lot when we already see the limits of energy and water. Chris wonders what this means for someone who builds their career on the assumption that the tools will always be there and better.
+#1748 | Chris Brown | example | frqiUkjxAOE 39:31 | The dot-com bubble as a precedent: overbuilding and heavy write-downs
+Chris was at Internap, which sold networking to startups (the picks and shovels) and rose and then fell with them. Cisco lent to customers in the form of hardware and took a write-down that he puts at around 1.6 billion dollars. He sees a very similar bubble with AI infrastructure.
+#1749 | Chris Brown | opinion | frqiUkjxAOE 40:36 | AI models have no moat and the bubble will give way at the deployment limit
+Chris would switch models tomorrow for 10% better, then switch back a few weeks later. Since the race is very resource-hungry (energy, water, data centers), he thinks it will break when there is no more room to deploy. A competitor getting the same performance with 1/10 to 1/100 of the resources would change the game.
+#1751 | Chris Brown | opinion | frqiUkjxAOE 45:30 | The AI giants are too coupled: the fall of one can bring down others
+The companies invest in and buy from each other in growing amounts. Quoting Scott Galloway from memory, Chris says that about seven companies weigh around 40% (of value or of growth, he no longer remembers) and that if one falls, at least one other will follow, with a risk for the American economy.
+#1765 | Uncertain | opinion | g06JWNE5V_A 0:00 (clip from g8iO2Z-oJDY) | AI's exponential progress is beyond our understanding
+The human mind has a poor grasp of the exponential. Three years ago, AI did almost nothing; it now implements features and compilers. If the pace holds, the next three years are impossible to imagine.
+#1792 | Tuomas Artman | figure | g8iO2Z-oJDY 34:50 | An agent in triage resolves about 30% of tickets
+Every incoming ticket can be analyzed by an agent that labels it, assigns it and attempts a fix. He estimates the success rate at 30%, maybe 50 to 60% with recent models, without having verified it. Even when it fails, the agent points to the files and describes the probable cause.
+#1793 | Tuomas Artman | opinion | g8iO2Z-oJDY 37:01 | The work will shift toward deciding what to build and orchestrating agents
+If agents deliver large features over several days, project tools will mostly be used to determine what to build. Engineers will delegate more, orchestrate agents and review their work.
+#1794 | Tuomas Artman | opinion | g8iO2Z-oJDY 38:10 | Very optimistic for the product engineer who has taste
+AI lets you try out your ideas much faster. Someone who has taste and knows what they want to build is well placed, even if AI stopped advancing.
+#1795 | Tuomas Artman | advice | g8iO2Z-oJDY 38:43 | The engineer who only plumbs data may have a harder time
+If you just move data from one pipe to another without knowing the product, AI will become so good at that that you may have to find another niche.
+#1796 | Tuomas Artman | opinion | g8iO2Z-oJDY 39:48 | AI does not replace a designer: its creations are recognizable
+It makes passable designs and copies what exists, but you can spot an AI-produced design from far away. He thinks it will be a long time before it creates something people find new or beautiful.
+#1798 | Tuomas Artman | opinion | g8iO2Z-oJDY 41:27 | AI does not feel what the user feels
+It can read everything written about the duration of a hover animation (150 or 200 ms) but cannot try the application and draw an emotion from it, such as frustration at slowness. He sees this as the hardest part to solve.
+#1799 | Steve Huynh | opinion | g8iO2Z-oJDY 41:59 | Distinguish AI's temporary limits from its fundamental limits
+According to Steve, code turned out to be a temporary limit. Accountability is a fundamental limit: you cannot punish an AI, so it cannot vouch for anything. The question remains open for humor or for a product that "feels right".
+#1800 | Tuomas Artman | opinion | g8iO2Z-oJDY 43:08 | Humans have a poor grasp of AI's exponential growth
+Three years earlier no agent wrote a line of code; today they deliver features. If this continues for three years, we cannot imagine what they will do.
+#1801 | Steve Huynh | anecdote | g8iO2Z-oJDY 43:43 | Steve realized he kept moving the goalpost for AI
+He told himself it would never do a LeetCode question, then that it would never handle a ticket by writing the code; each time it managed to. He understood that these limits were temporary.
+#1802 | Tuomas Artman | opinion | g8iO2Z-oJDY 44:50 | Optimistic about autonomous agents, but disasters will happen
+He is very much in favor of tools like OpenClaw, while predicting that someone will give them access to their bank accounts and that people will lose all their savings.
+#1803 | Tuomas Artman | opinion | g8iO2Z-oJDY 45:25 | The cost of agents will exceed that of an engineer for a while, then tend toward almost zero
+People will launch thousands of agents on the same problem, which will be very expensive at first. GPU and electricity shortages are possible in the short term, but in the long term the cost has to come down to near zero.
+#1843 | Casey Muratori | opinion | gZ2V5VtwrCw 43:07 | Choosing not to follow the hype around AI
+He does not necessarily consider it overrated: it simply does not interest him. With so much money and attention on the subject, what has to happen will happen without him, and he does not hold it against those who talk about it.
+#1844 | Casey Muratori | opinion | gZ2V5VtwrCw 45:24 | A beginner should consider a plan B in the face of AI
+Muratori, who says he is indifferent to AI and prefers to program himself, thinks that if he were starting out today he would ask himself whether he needs a backup plan, for example law or medicine, protected professions. Nobody knows how far these tools will progress. If programming stopped being paid, it would become a hobby for him.
+#1847 | Casey Muratori | opinion | gZ2V5VtwrCw 47:38 | The question of intellectual property for AI-generated code is not settled
+Muratori calls current training theft and thinks the problem will have consequences: if the code an LLM produced in your codebase turned out to be used without a license, what would happen to the company and the code? Companies are charging ahead and putting off lawsuits until later, and the subject should be discussed more.
+#1848 | Casey Muratori | opinion | gZ2V5VtwrCw 50:25 | Without fair sharing, AI risks a strong backlash
+Society has to reach a solution considered fair; a few companies taking everything is not one. He fears very negative reactions that would harm computing and AI, and a long road made of conflicts before any utopia.
+#1849 | Casey Muratori | opinion | gZ2V5VtwrCw 52:05 | Publishing online is not consenting to the training of a model
+Sharing rested on an implicit contract between humans: you know what another human will do with an article or a course. Laws and creators did not envision LLMs, so nobody consented to it. He thinks this has to be addressed.
+#1850 | Steve Huynh | opinion | gZ2V5VtwrCw 53:44 | Creators should be paid or be able to remove their content from models
+Steve observes that the latest models know who he is and likely contain all his writing, without permission. He acknowledges that these tools are very useful because they were trained on all of this, but asks for either a fair share of the profits, or the right to refuse indexing and have his work removed.
+#1915 | Arjay McCandless | method | hOYzvUQKq8s 2:17 | Chaining architecture, deployment, tests and CI/CD entirely through the agent
+The plan for the session: create and iterate on the architecture diagrams, then have the CloudFormation written via the AWS CLI in Claude Code, deploy a complete serverless application, test it, set up the dashboards and CI/CD in GitHub.
+#1916 | Arjay McCandless | method | hOYzvUQKq8s 3:22 | Before deploying, have an architecture diagram produced and validated
+First step with an agent like Claude Code: tell it what you are building (here a Medium clone, Conduit, on AWS) and ask it for a draft diagram in a tool like Lucidchart. You review it, then give long feedback (by voice if needed) to correct the choices, for example API Gateway, Lambda and DynamoDB rather than ALB, Fargate and Postgres. The code comes after.
+#1917 | Arjay McCandless | opinion | hOYzvUQKq8s 4:28 | The first design proposed by AI serves as a solid base for discovering the components
+Even if imperfect, it gives a starting point for going over AWS components that you previously had to know in advance. As an intern, Arjay did not know how to design a simple CRUD API.
+#1919 | Arjay McCandless | figure | hOYzvUQKq8s 10:39 | Handing the reading of a large document to a sub-agent saves context
+Arjay praises the recent optimizations: a sub-agent reads a document to report back a single answer, instead of loading the whole document into the main context.
+#1920 | Arjay McCandless | advice | hOYzvUQKq8s 11:13 | Give the agent the team size, maintenance capacity and expected traffic, otherwise it over-engineers
+Without a guiding hand, the model proposes an oversized architecture (CloudFront, Elasticache, WAF, read replica, etc.). Stating in the initial prompt the size of the team, its ability to maintain and the number of weekly users expected calibrates it, especially when you do not know the stack well.
+#1921 | Steve Huynh | figure | hOYzvUQKq8s 12:19 | One to two weeks of work brought down to a few minutes
+According to Steve, setting up this serverless API took one to two weeks before AI; Arjay agrees for a basic API with endpoints and tables, and offers to do it in five minutes.
+#1922 | Arjay McCandless | opinion | hOYzvUQKq8s 14:31 | Lots of "skills" added to agents now hold back recent models
+For older models, skills helped maintain code quality and reusability. Arjay thinks that today they bloat the context without bringing anything: the model knows how to write good code and asks on its own about the important decisions (for example infrastructure as code). He trusts the model and its default environment more and more.
+#1923 | Arjay McCandless | method | hOYzvUQKq8s 15:35 | Focus your review on the critical decisions made upstream rather than on every line of code
+What counts is the final product. Arjay reviews the architecture, the way of testing and deploying, otherwise you end up with three VPCs and 100 useless services. Once in the code, he reads very little of it, but stays attentive when something visibly does not work.
+#1925 | Arjay McCandless | opinion | hOYzvUQKq8s 19:26 | Many seniors and principals no longer read the code before the PR, but still test features by hand
+From his conversations, especially at startups, the step of reading in the IDE is disappearing: review happens in the pull request on GitHub. On the other hand they ask for everything to be launched on localhost to test manually before production.
+#1926 | Arjay McCandless | advice | hOYzvUQKq8s 23:54 | Keep the mode with permission requests on a serious project
+Claude Code's "auto" mode classifies slightly risky actions and asks for permission, while the no-permissions mode does everything (including an rm -rf); many turn it on to let it run for 30 hours. Arjay considers them almost equally efficient, and further on recommends watching where the tool stops when the project is serious, for example for a database migration.
+#1927 | Steve Huynh | question | hOYzvUQKq8s 26:36 | Does opening several terminals on the same project make sense?
+Arjay answers that some do it with git worktrees, but that he rather agrees it does not: the mental load of many terminals is huge. Parallelization is worth it across different projects.
+#1930 | Arjay McCandless | method | hOYzvUQKq8s 31:01 | After a deployment by an agent, do a sanity check in the console and in the application
+Arjay checks in AWS (CloudFormation, API Gateway) that the resources created match what he expected, then tries the published application. You can skip it if you trust it a lot, but it is a cheap safeguard.
+#1932 | Arjay McCandless | opinion | hOYzvUQKq8s 37:34 | Tech debt will weigh less, because future models will be able to clean it up
+Arjay thinks the debt taken on today becomes almost an investment, since better models will absorb it. It is his bet, based on the assumption that models keep progressing.
+#1935 | Arjay McCandless | example | hOYzvUQKq8s 38:41 | Agents make API migrations across 150 clients feasible
+At Amazon, Arjay owned a microservice with a poorly designed API and about 150 active clients: an incompatible V2 would only be worthwhile if all of them migrated. The solution identified was to open the migration PR for each one, but nobody wanted to write 150 of them. An agent can now do it, provided you have very good CI/CD.
+#1938 | Arjay McCandless | example | hOYzvUQKq8s 41:59 | Endlessly generated tests and alerts are only worth something if you can manage them
+The founder of Nano Claw had an agent that tested every PR in a browser and on the command line, commented on the problems, which another agent fixed, then it started over. He turned it off because of the noise. Arjay's takeaway is that being able to generate tests and alarms without limit does not mean you should.
+#1939 | Arjay McCandless | anecdote | hOYzvUQKq8s 43:02 | A database resize announcing 5 minutes of downtime after the click
+On Supabase, at 80% CPU, Arjay clicked resize and only learned afterward that there would be 5 minutes of unavailability (in the end there was none). The warning should have come before; he appreciates that AIs now keep you from shooting yourself in the foot.
+#1947 | Steve Huynh | question | hOYzvUQKq8s 54:07 | What is his engineering knowledge worth on this project? Almost nothing so far
+For a personal blog, Steve considers he contributed nothing other than having the architecture diagram simplified; the agent did the rest correctly. A "vibe coder" would have gotten some twenty over-engineered AWS services.
+#1950 | Arjay McCandless | method | hOYzvUQKq8s 59:07 | Rebuild your trust with every new model, tool or agent
+Trust does not carry over: a model can change behavior (tool calls, web search). You start again from zero, gradually raise the difficulty of the tasks, then automate more. Same approach for any new tool: ask yourself whether it can destroy a newsletter or send spam to 20,000 people, just as you do not arm a beginner at the shooting range.
+#1951 | Arjay McCandless | figure | hOYzvUQKq8s 1:01:53 | Cost of a load test quantified in advance by the agent
+T4g Nano instance at about 0.004 dollars per hour, to be destroyed after use; the traffic costs more than the machine, but 10 minutes at 20 requests per second only amounts to a few cents. The agent also gives the estimate of serverless costs.
+#1952 | Arjay McCandless | method | hOYzvUQKq8s 1:02:58 | Practice predicting the model's next action
+The better you anticipate what the model will do with an instruction, the better you use it. This lets you know when to be specific ("look up the best practices in the AWS documentation") and when to simply say "do it" because you know it has the knowledge or will go find it.
+#1954 | Steve Huynh | opinion | hOYzvUQKq8s 1:05:13 | When the agent fails, you have two problems instead of one
+The task is left undone, and you also have to understand why the model did not do what it was supposed to, which makes trust drop. Arjay answers that you then have to work on the context: what was it missing?
+#1955 | Arjay McCandless | method | hOYzvUQKq8s 1:06:20 | Give the agent everything it needs to finish its task
+Arjay deliberately gives read-only access to the database, to production logs, to sandboxes, to GitHub, to a simulator and to a physical device for apps. If a task fails, ask yourself what context was missing and fix it for next time.
+#1956 | Arjay McCandless | opinion | hOYzvUQKq8s 1:06:53 | Agents have a poor feel for a product's polish and clunkiness
+What remains weak: perceiving that an interaction is clunky or lacks polish. Example: his app had no haptic feedback on the buttons until he asked for it.
+#1957 | Arjay McCandless | example | hOYzvUQKq8s 1:08:34 | First failure of the session: an instance not eligible for the free tier
+The agent chose T4g Nano, not eligible for the free tier, then switched to Micro after the deployment failed. Steve judges that it was the right choice given the context provided ("the cheapest"), with no mention of the free tier, just as he would accept it from an SDE 1.
+#1958 | Arjay McCandless | method | hOYzvUQKq8s 1:09:39 | Write reasoning principles in CLAUDE.md, while keeping it lean
+Arjay keeps it as short as possible. He puts in it high-level guidance on how to tackle problems, a kind of constitution, rather than "always do" rules. Watch out for the effects: "always favor high availability over cost" produces oversized designs.
+#1959 | Arjay McCandless | method | hOYzvUQKq8s 1:10:48 | On a team, stack a personal CLAUDE.md and a repository CLAUDE.md
+The files are inherited. The project one contains instructions specific to the repository: which unit tests to update when you change a given place, where the utility functions and constants live. The agent can infer it from the code, but writing it down costs nothing.
+#1960 | Arjay McCandless | opinion | hOYzvUQKq8s 1:13:04 | Choosing your language out of habit is no longer necessarily the right choice
+Arjay picks Java, Python or TypeScript because they are his languages, whereas, since he reads the code less, Rust might be better. Models lean toward TypeScript because of human preferences and might one day aim only for performance.
+#1961 | Steve Huynh | question | hOYzvUQKq8s 1:13:39 | Why does AI never choose Java?
+Steve wonders whether it is because little enterprise Java is public on GitHub, and therefore whether the model chooses the right tool or only what it knows. Of his 18 years at Amazon, 17 were in Java. Arjay thinks that if it were trained on enterprise code it would choose Java every time, and that people will increasingly follow the model's default stack.
+#1965 | Arjay McCandless | example | hOYzvUQKq8s 1:18:32 | Building an AI product for newcomers teaches what you don't learn elsewhere
+His wedding app had him work on the harness, evals and prompt caching. His customers have never used ChatGPT: one, invited by the agent to attach her guest list, sent it by email to Arjay.
+#1970 | Arjay McCandless | opinion | hOYzvUQKq8s 1:23:27 | Developer jobs are not over but are changing (Jevons paradox)
+Cheaper software creates more demand. Example: a fishing app for 50 million American anglers can be doubled with a version for Gen Z (5 million) or for older people, profitable because a single person can make them instead of five. He expects many small companies with different audiences rather than one mega-company of 100,000 developers.
+#1973 | Arjay McCandless | opinion | hOYzvUQKq8s 1:30:04 | Feats of massive generation remain experimental
+Thousands of PRs a month or a TypeScript to Rust rewrite show the possible limits and have value, but the average developer will not work that way. Production code, stable and highly available, remains another territory.
+#1975 | Steve Huynh | opinion | hOYzvUQKq8s 1:32:16 | Code seems solved; the labs should tackle availability and observability
+Steve wishes they would put as much effort into observability, availability and resilience as into code generation. Attention has shifted to QA, even though people hate it.
+#2022 | Steve Huynh | advice | hmxrOkhUWZ4 5:41 | Aggressively hand the computer and AI the heavy lifting that has no differentiating value
+Writing your scripts by hand would be absurd, like depriving yourself of copy-paste. A script used to take him many hours; it still does, but he delegates to AI everything that is not differentiating.
+#2023 | Steve Huynh | advice | hmxrOkhUWZ4 6:15 | Use AI for what you do badly, to amplify your voice
+He is bad at Twitter: he asks AI for a thread from a video script, gets a good starting point, touches up a few tweets and publishes.
+#2032 | Guest (name unknown) | opinion | hpbayFYlRxw 0:00 (clip from XvtuW0UN4aA) | You have to be good yourself to get something good out of an LLM
+In his view LLMs are overrated: they do good work but not great work, and getting something good out of them requires being competent at the task. AI serves as a scapegoat for drastic decisions such as layoffs.
+#2033 | Guest (name unknown) | advice | hpbayFYlRxw 0:46 (clip from XvtuW0UN4aA) | Take announcements about AI with a step back
+Part of the opinions comes from AI creators whose job is to make headlines. As a practitioner who uses LLMs every day, he judges that the models will progress but will not replace a human of equivalent competence.
+#2054 | Gergely Orosz (name inferred) | opinion | iLBe0LVp-9I 0:00 (clip from o7Asyo9s2_M) | Manual work and deep understanding are underrated
+AI is, according to the person, overrated; Chip Huyen said she had made her diagram by hand, tracking 900 repos. Understanding every step of what an AI or a framework produces takes more time but makes you an expert, up to the senior or staff level that people call on to solve problems.
+#2072 | Steve Huynh | opinion | jSleBySk9sI 0:31 | Being reliable at low-impact work becomes dangerous with AI
+The more reliable you are at this type of work, the more of it you get, until you are replaced by an AI trained on what you produced. Comfortable, mastered work is the first to be automated. Not wanting to climb is a respectable choice, but staying put is not being safe.
+#2076 | Steve Huynh | advice | jSleBySk9sI 3:50 | Only the work that is a little scary keeps gaining value
+Five years ago, staying stuck meant slow progression; today it speeds up getting fired. If your value rests on what you already know how to do, it drops every quarter. Uncomfortable work builds the taste, judgment and experience that models do not have yet.
+#2088 | Casey Muratori | opinion | juGgKrh-mcc 0:00 (clip from suZ2Gt6i8do) | Passing the Turing test: AI's most impressive feat
+The guest finds that passing the Turing test, a major barrier, went almost unnoticed, immediately replaced by the question of which jobs to eliminate. He doubts that any future AI feat will impress him as much.
+#2110 | Dave Anderson (name inferred) | opinion | kTEAJ7tCVS0 0:00 (clip from AJq-bo9tSCs) | AI serves as a convenient excuse for layoffs
+The person is not convinced that the layoffs come from AI: it is a handy explanation to give the public and investors. AI may speed up writing code, but the time saved is often spent downstream. The idea of a massive destruction of headcount is greatly exaggerated.
+#2201 | Steve Huynh | anecdote | kt7HzEMHYbU 54:25 | The UI bug that AI could only fix with a test harness
+Steve reports an interview with Peter Steinberger (OpenClaw): stuck on a UI bug that was hard to solve while vibe coding, he reportedly created a command-line version of the UI so that the AI could see the interleaving causing the bug. He advises the candidate who is passionate about testing to slip this into their resume ("I fix your AI-generated UI").
+#2202 | Steve Huynh | opinion | kt7HzEMHYbU 57:11 | UI testing is a specialty that holds up well against AI
+Lots of people are going to do front-end work with agents and produce very nasty UI bugs. Creating a pretty UI and AI code review may be solved within a few months, but UI testing seems durable in his view (opinion given at the end of May 2026, with a reservation about future models).
+#2268 | Steve Huynh | opinion | o7Asyo9s2_M 22:58 | No longer hiring juniors threatens the pool of seniors.
+Seniors were juniors first: if the hiring of beginners stops, there could be a lack of seniors in five years, all the more so as he doubts AI will replace a senior.
+#2271 | Gergely Orosz | example | o7Asyo9s2_M 26:18 | GitHub is increasing its junior hiring because they are AI natives.
+According to the CEO of GitHub as reported by Gergely, new graduates use ChatGPT without fear and GitHub wants that mindset, to the point of wanting to change its interview loop to encourage the use of Copilot. Gergely sees in this increase a sign that they have understood something.
+#2272 | Gergely Orosz | example | o7Asyo9s2_M 27:25 | Consulting firms, big hirers of juniors, are threatened by AI-related price pressure.
+Clients of the tech giants responded to announcements of 30% productivity gains by asking to pay 30% less. According to the CEO of a company of about 50,000 employees, it will take either 30% more business, or being 30% leaner. Yet consulting, agencies and IT services firms were the main outlet for beginners.
+#2276 | Gergely Orosz | opinion | o7Asyo9s2_M 31:49 | More people will create code, even if programming changes form.
+As with the arrival of high-level languages, the number of developers at the higher level will increase. People with ideas who produce with prompts will have to hire an engineer if they fail to finish or if they succeed and grow. Steve also thinks juniors could benefit if the developer population increases.
+#2281 | Gergely Orosz | opinion | o7Asyo9s2_M 38:22 | AI is overrated and manual work underrated.
+He cites Chip Huyen, who had tracked 900 repos by hand for a diagram, without any AI tool. We tend too much to want to delegate everything to Copilot.
+#2282 | Gergely Orosz | opinion | o7Asyo9s2_M 39:28 | Rely on what already works rather than on predictions one, two or three years out.
+He hates rigged demos. Self-driving has been announced as one or two years away since 2013, Moore's law was only a law after the fact, and Gartner predicted about 70% no-code or low-code software in 2024. You should not ignore the future, but the engineer believes what he sees working.
+#2286 | Steve Huynh | figure | oAdDPtj0svc 1:05 | AI productivity gains are mostly about quantity
+Code represents only about 15% of a developer's day, the rest having fuzzy inputs and outputs where AI struggles. Recent research shows gains mostly in the form of more pull requests (state of things at the end of 2024).
+#2288 | Steve Huynh | opinion | oAdDPtj0svc 2:11 | The development backlog is endless, dev jobs are protected
+It is like the horizon that moves back as you advance. In nearly 20 years at Amazon, including 5 as a principal, he never saw a backlog that did not stretch as far as the eye can see; no software product is ever finished. AI will also raise the expectations for a good developer.
+#2289 | Steve Huynh | method | oAdDPtj0svc 3:17 | Distinguish infinite work from finite work to assess the risk to a job
+Infinite work (creating: software, books, movies, companies): more efficiency gives more output, not fewer jobs, like a better typewriter for a writer. Finite work (managing a finite resource, e.g. vehicles): AI increases the number managed per person until the human can be taken out of the loop.
+#2291 | Steve Huynh | opinion | oAdDPtj0svc 9:19 | AI is an assistant; AGI is not for his generation
+Position from October 2024, in line with Yann LeCun: LLMs exploit language, which is not reality, and only capture our imperfect descriptions of the world. No profession has been decimated yet (customer support perhaps being threatened) and AGI will not arrive, in his view, in his lifetime.
+#2341 | Guest (name unknown) | advice | oqAE3aRtE1o 0:00 (clip from q3ca41YIZjc) | Juniors: take advantage of AI to leapfrog skeptical seniors
+For a junior or mid-level person, it is a chance to pass the seniors who have a lot of experience but do not believe in AI yet. You can do much more than those who rely only on their experience of very precise mechanics.
+#2363 | Anjali Viramgama | advice | p5-ldzaAa5E 27:04 | Don't accept AI code you don't understand
+Without understanding, you cannot fix the bugs. She accepted a clever regex-based line that then trapped her; AI sometimes goes in circles, reintroducing the previous bug.
+#2402 | Kun Chen | advice | q3ca41YIZjc 33:51 | Apply to agents what management teaches: accept losing control
+As with a team, you no longer control the code, which may look ugly. Micromanaging AI to get the code exactly as you want it is a mistake: you should instead write principles that guide all the agents (34:59).
+#2424 | Kun Chen | opinion | q3ca41YIZjc 1:01:00 | AI is going to take jobs and create some
+In his view it is certain; the question is whose. Overall there could be more developers and creators, but some will lose their jobs while others will get one.
+#2425 | Kun Chen | figure | q3ca41YIZjc 1:02:06 | Company productivity only rises 10 to 15%, but 2% of people take off
+According to the CTOs he has been around, most developers use AI (Copilot, Cursor) superficially and lack curiosity, while maybe 2% have figured out how to exploit it and are much more productive. The average hides this massive gap.
+#2426 | Kun Chen | advice | q3ca41YIZjc 1:03:49 | Urgency to learn AI: the important projects go to the 2%
+Companies give high-impact projects to the best users with unlimited tokens. Teams that still give 3-month estimates to rename a button (1:04:23) risk being judged useless by CTOs.
+#2427 | Steve Huynh | anecdote | q3ca41YIZjc 1:05:31 | Steve went through a crisis over AI before getting into it
+He noticed that he kept moving the limits of what AI would not do, and that the work of his career would be taken over. After that phase, in January-February, he decided to invest himself in it and uses Claude Code and Codex a lot; a 3-month estimate to change a button (1:06:05) becomes immediate.
+#2428 | Kun Chen | advice | q3ca41YIZjc 1:07:45 | Treat AI tools as temporary scaffolding
+Copilot, Cursor, Claude Code then the orchestrators: everything changes within 3 years and will keep changing as long as models progress. Do not invest too much in a specific tool; assume that everything will be rebuilt every 6 months and cultivate continuous learning (1:08:51).
+#2429 | Steve Huynh | figure | q3ca41YIZjc 1:10:00 | AI-native juniors are sought after: Cloudflare and 1,111 interns
+Steve says that Cloudflare is hiring something like 1,111 interns, these "AI first" young people bringing energy, perhaps to raise the share of the 2%. Juniors who adopt AI seem well placed to him.
+#2430 | Kun Chen | advice | q3ca41YIZjc 1:11:06 | Juniors and mid-levels: AI lets you leapfrog seniors
+Skills tied to a specific language or framework (Java, C#) are worth less; the gap with a senior who is skeptical of AI has narrowed a lot. Knowing how to exploit the compute power of agents lets you do more than those who rely on mechanics (1:12:13).
+#2431 | Kun Chen | opinion | q3ca41YIZjc 1:13:55 | What remains valuable in seniors: architecture and operating systems
+Maintaining a scalable system, handling a flaky production, scaling up: models are still weak there. Seniors can also orchestrate many agents without it turning into a mess.
+#2432 | Kun Chen | opinion | q3ca41YIZjc 1:15:34 | True "vibe coders" hit a wall after the prototype
+That is what he calls those who do not understand what is being built: they can make a prototype or an MVP, but with thousands of users come production, security and commerce problems that they do not know how to handle.
+#2433 | Steve Huynh | opinion | q3ca41YIZjc 1:16:07 | Seniors are caught between reviewing AI code and pressure from leadership
+They review all the AI-generated PRs for security and at the same time are under pressure from executives to put AI everywhere. Hence an identity crisis over the role and the definition of success (1:16:40).
+#2434 | Kun Chen | opinion | q3ca41YIZjc 1:17:13 | The work is moving from code to defining what needs to be built
+AI has gone from intern to junior developer capable of a whole task. Since code is fast, time goes to requirements and to choosing the right thing to build; otherwise teams are buried under 20 prototypes to review, sometimes coming from VPs and managers (1:17:47).
+#2435 | Kun Chen | opinion | q3ca41YIZjc 1:19:27 | Talk less about tool tricks, more about the new way of working
+Social media focuses on skills and planning markdown files. These optimizations are worth studying but should not be the main topic; the way of working has to be rethought.
+#2436 | Kun Chen | opinion | q3ca41YIZjc 1:20:00 | Ask yourself whether PR review should still exist
+Review served as a check between two humans; with code written by an agent, the author is already a check. Instead of speeding up review, rethink compliance and the rules to help the author merge with confidence (1:20:33).
+#2437 | Kun Chen | method | q3ca41YIZjc 1:21:41 | Seniors drowning in AI code: automate what they check
+Reviewing everything by hand is a battle lost in advance. Note what really matters in review and the problems AI detects poorly, then turn that into a skill or an agent that does it in your place. There is no method proven at large scale yet (1:22:15).
+#2439 | Kun Chen | opinion | q3ca41YIZjc 1:23:25 | The developer role will move up the hierarchy: senior, manager, director
+When AI is a junior, the human plays the senior; when it is a senior, the human becomes a manager; then director, concerned with removing blockers and speeding up the agents (1:23:57), up to VP and CEO. For him, there will not always be a human in the loop between code and production.
+#2440 | Kun Chen | method | q3ca41YIZjc 1:24:33 | Validate like a manager: ask questions instead of reading the code
+A manager almost never reviews the code: they ask what testing was done, end-to-end, dogfooding, with real feedback and load tests. That is how you can validate the agents' work and learn to let go (1:25:06).
+#2441 | Steve Huynh | opinion | q3ca41YIZjc 1:25:40 | Steve doubts the transition for existing systems
+With millions of lines, undocumented edge cases, metrics, alarms and logs, he does not see how you go from senior to manager and then director of agents; he imagines it rather for new projects. Kun answers that it will be gradual, first at startups.
+#2443 | Kun Chen | opinion | q3ca41YIZjc 1:28:26 | Optimistic about OpenClaw, compared to ChatGPT
+It brought the general public an agent setup that shows what agents can do, as ChatGPT had done for LLMs. He does not know whether it is defensible against competitors like Claude Code (1:28:59).
+#2444 | Kun Chen | opinion | q3ca41YIZjc 1:30:05 | Skeptical about local LLMs as the foundation of an industry
+Local hardware will never match a data center; it will become good enough for many free uses, but intelligence requires infrastructure, like grid electricity versus solar self-sufficiency (1:30:38).
+#2445 | Kun Chen | opinion | q3ca41YIZjc 1:32:15 | The "AI PM" is not the only winner
+A PM with real taste capable of producing a success is rare. Engineers and designers too are more powerful than before; what counts is choosing the right problems and bringing judgment and taste (1:32:49).
+#2446 | Kun Chen | opinion | q3ca41YIZjc 1:34:32 | Skills will converge toward generalist profiles
+AI raises the floor in neighboring jobs (go-to-market, design, product); you learn from other jobs and operate more on your own. Versatile generalists will have the advantage, which will push others to imitate them.
+#2447 | Kun Chen | opinion | q3ca41YIZjc 1:35:06 | Human collaboration will remain, with a higher bar
+Several smart people going in the same direction will always beat a single one, but a person alone with a subscription of about 200 dollars can go much further without raising funds (1:35:38).
+#2475 | Demetri Spanos | opinion | rMi8-c1T0Ao 2:45 | A seemingly distant problem: breakthroughs that first upend a specialized field
+The results in math and physics shake up research first, and a non-specialist may believe they are spared. He invites us to see in it a signal of progress that will end up touching other demanding professions, after code.
+#2476 | Demetri Spanos | opinion | rMi8-c1T0Ao 3:51 | AI's breakthroughs in math foreshadow growing competence in other hard domains
+After code in early 2026, AI is tackling high-level math and part of physics. Even if mathematical research does not concern you, these are steps toward a high level of competence in other demanding domains, perhaps biology or cryptography.
+#2479 | Demetri Spanos | opinion | rMi8-c1T0Ao 12:44 | AI has not yet shown that it asks the foundational questions
+He has seen nothing equivalent to the invention of calculus or probability. In his view, most of the benefit to humanity comes from the formulation of the foundational ideas, not from the subtle questions at the edge of theory, even though they are the hardest.
+#2480 | Steve Huynh | anecdote | rMi8-c1T0Ao 16:41 | Steve has had to keep moving his limits on what AI can do
+Around 2023-2024, he judged AI incapable of solving LeetCode, math olympiads or of coding. He would have given less than a 1% chance to an answer on Navier-Stokes in 2026, which happened.
+#2481 | Demetri Spanos | opinion | rMi8-c1T0Ao 17:47 | AI will for a long time mine the problems solvable with current knowledge but too tedious for a human
+He does not know whether AI will invent new theoretical fields. He thinks there is a vast category of problems that are doable with what we already know but that nobody does because it is so laborious, for example connecting the results of a thousand papers at once, and that AI will keep drawing from it.
+#2482 | Steve Huynh | opinion | rMi8-c1T0Ao 20:33 | He envisions that some AI results may be beyond human understanding
+He wonders whether we will end up no longer able to explain results too vast for a human head, and only look at their usefulness.
+#2483 | Demetri Spanos | example | rMi8-c1T0Ao 21:05 | Judge AI's impact by concrete gains rather than by famous theorems
+Hypothetical example: better solutions to the traveling salesman for Amazon's logistics that would cut fuel by 5% would be a major result at that scale, and would matter more to people than a solved conjecture.
+#2484 | Demetri Spanos | opinion | rMi8-c1T0Ao 23:19 | Every shipped binary becomes almost as readable as client-side JavaScript
+AI decompiles better and better, because the task can be verified automatically (compile, decompile, compare with the source code). Commercial software publishers outside the big companies are already asking whether they need to move to SaaS or to live service games. He thinks we are not 100% there yet.
+#2485 | Demetri Spanos | example | rMi8-c1T0Ao 27:06 | Judge an AI-produced clone by actually using it for a few minutes
+He tried the decompiled clones of Adobe products: after 5 minutes, menus, interactions and mouse show that it is not a substitute for Photoshop. It is an impressive experiment, but not comparable to 40 years of development.
+#2491 | Demetri Spanos | opinion | rMi8-c1T0Ao 36:26 | On AI and computer security, the key decisions are probably made behind closed doors
+Any capability to compromise networks interests states, for defense as for attack. He thinks private actors will receive the result of the trade-offs between government agencies and frontier labs.
+#2493 | Demetri Spanos | method | rMi8-c1T0Ao 41:21 | Test AI models on following house rules, not only on correctness
+He helps non-tech companies (engineering, finance, insurance) integrate AI. The old generic evals now pass reliably; he now checks whether the model applies the internal rules (for example never use such a formula) instead of papering over them, hoping nobody will check. Even the best models remain mediocre on this "house style".
+#2494 | Demetri Spanos | example | rMi8-c1T0Ao 42:59 | Law firm: correct analysis but never in the house format
+AI reads case files and case law and says whether the case has a chance, with very few hallucinations. But despite the instructions, it does not follow the firm's way of presenting, and the firm has to reorganize everything.
+#2495 | Demetri Spanos | criterion | rMi8-c1T0Ao 44:08 | The real question in business: does AI actually save time, review included?
+At the law firm he is evaluating, the first draft arrives in 30 minutes instead of two days, but runs 20 to 40 pages that a human has to review and put back into the firm's format. You have to measure the net gain. Clients in his segment are not looking to replace the human.
+#2496 | Demetri Spanos | opinion | rMi8-c1T0Ao 45:13 | For taxes or law, the question is not whether AI manages but whether you accept the 5% risk
+For his own company, he does not doubt that it would often do the job; he refuses to run the risk of the failed case, which is costly as soon as the law is involved.
+#2497 | Demetri Spanos | opinion | rMi8-c1T0Ao 45:45 | When heavy responsibility is at stake, the gap between 80% and 100% remains huge
+Even between 95% and 100% the gap matters, for example for taxes or law where the failed 5% are expensive. Humans are not 100% reliable either, but we know better how to control the quality of a human than that of an AI.
+#2498 | Steve Huynh | example | rMi8-c1T0Ao 46:17 | Use AI as a checker of your accounts and contracts
+Steve gives AI his income statement or his already prepared taxes to check, and it sometimes finds a few thousand dollars in savings. He also has it add a clause to a contract instead of paying a lawyer 650 dollars an hour. The profession keeps a responsibility signed by a human.
+#2505 | Demetri Spanos | opinion | rMi8-c1T0Ao 57:18 | AI might one day clean up tech debt by rewriting
+Rewriting software while removing the inherited band-aids, with the Git history, is conceivable and not necessarily harder than a port to Rust. He specifies that we are very far from it.
+#2506 | Demetri Spanos | opinion | rMi8-c1T0Ao 58:54 | Software with renewed content and small changes are the first candidates for AI
+Like Fortnite with its new characters, maps and events: adding a little to what exists or adjusting the mechanics based on feedback accumulated over a year will happen soon.
+#2508 | Steve Huynh | opinion | rMi8-c1T0Ao 59:27 | Steve thinks he may never need to write code again
+Agents have progressed so much that in his view there is no longer a utilitarian reason for him to type a line; he would only do it because he wants to.
+#2513 | Demetri Spanos | opinion | rMi8-c1T0Ao 1:03:52 | Teams are shrinking and seniors get the most out of AI agents
+In the companies he sees, team size is going down and the best results come from very experienced people who know the limits of AI and know how to work around them. One avenue raised in the exchange: pairing juniors and seniors to direct the agents together and pass on experience.
+#2524 | Steve Huynh | opinion | rMi8-c1T0Ao 1:11:38 | A real AI that understands the context of the phone would meet a strong demand
+Steve regrets that Siri is not at the cutting edge when it is on hundreds of millions of devices, but acknowledges that it is easy to get burned with a false start.
+#2527 | Demetri Spanos | opinion | rMi8-c1T0Ao 1:14:52 | There will be much more software written, with no guarantee of more experienced value
+Tasks that cost 20 hours and were only worth 20 minutes of it become doable, hence an explosion of small software. As a user he does not see more happiness yet, rather the opposite for now.
+#2549 | Steve Huynh | anecdote | suZ2Gt6i8do 2:11 | Steve switched to AI at the end of 2025, after having kept moving the goalpost
+He told himself it could not solve LeetCode questions, then fix a bug and ship it, then break down a business requirements document and handle its points; each time it managed to. He ended up concluding that the problem was him, repeating that it could not.
+#2551 | Casey Muratori | advice | suZ2Gt6i8do 3:52 | Don't base your choice to use AI on a bet about its future capabilities
+Nobody knows: it could do everything one day, hit a wall, or stay somewhere in between; even an expert like Dimitri often refuses to take a side. The right question, according to Casey, is whether this activity interests you.
+#2556 | Casey Muratori | opinion | suZ2Gt6i8do 11:34 | Quality, ethics and fulfillment are three distinct questions
+The way AI was built is a legitimate concern, as is the quality of what it produces. But these criticisms are different from the question: am I getting from this work the satisfaction I was looking for in it?
+#2557 | Casey Muratori | opinion | suZ2Gt6i8do 12:06 | Where the divide between people over AI comes from
+Someone who wants the end product can legitimately have rejected AI a year ago and adopt it today. Someone who wants to program also cares about quality, but the product is only a byproduct: their opinion will not change, because it never depended on who does better.
+#2559 | Casey Muratori | opinion | suZ2Gt6i8do 14:49 | His reservation that may change: too early an adoption of AI
+Independently of his tastes, he fears that AI is being adopted too early. He could drop this concern if, seen from afar, AIs did as well as humans, but he does not have that impression yet and specifies that his opinion is not well informed.
+#2560 | Casey Muratori | opinion | suZ2Gt6i8do 15:54 | AI code closely supervised by a good programmer, yes; one-shot with no skill, caution
+Good programmers tell him they have to babysit AI very closely to get quality. That it writes a lot under the watch of a very good engineer seems acceptable to him; as for shipping what people with no skill obtained by typing prompts, he would ask to wait for better results.
+#2561 | Steve Huynh | advice | suZ2Gt6i8do 17:33 | On AI, be a little behind the curve rather than ahead
+Arriving on X after his switch, he saw people going way too far, rewarded because it captures attention. He rephrases Casey's position: stay open to new things, but a bit behind, because the danger is at the front.
+#2563 | Casey Muratori | method | suZ2Gt6i8do 18:39 | Give AI prompts with no room for interpretation
+Advice from Dimitri, who works with AI every day: you have to give it instructions that leave no latitude.
+#2564 | Casey Muratori | opinion | suZ2Gt6i8do 19:46 | Passionate pioneers are harmless, those who order switching everything over are not
+Many predict what AI will do in two years without knowing basics such as backpropagation. Those who experiment with it produce useful information; saying to lay everyone off to move to AI is dangerous, because in six months we could find ourselves with software that nobody can fix.
+#2565 | Casey Muratori | opinion | suZ2Gt6i8do 21:28 | The AI bubble: the technology works and there will be a crash anyway
+Dimitri's idea, to set against the "collapse within a year" or "end of human work within six months" narratives. As after the dot-com crash, there would remain a Google of AI while AltaVista, Yahoo and the others disappeared: the money of most companies drops to zero without the technology disappearing.
+#2566 | Steve Huynh | opinion | suZ2Gt6i8do 24:11 | AI lets you clone competitors quickly: few barriers on the software side
+Objection to the idea of a few big winners: this time could be different, because AI helps copy the competition. He cites a decent Chinese model built for 6 million dollars (a figure he considers uncertain) and companies overtaking one another.
+#2567 | Casey Muratori | opinion | suZ2Gt6i8do 25:52 | AI's winners could be hardware and data centers
+It may be that no software vendor wins, the lasting advantages being on the side of chips (only one leading-edge foundry in practice, TSMC) or of those who build the data centers at the lowest cost per token. He repeats that this is not his field.
+#2568 | Casey Muratori | example | suZ2Gt6i8do 26:58 | Anthropic's C compiler: the article was measured, the video was misleading
+The technical article gave reasonable expectations about what Claude can do. The video suggested that you can ask for a complete C compiler and get the equivalent of GCC, which was not the case (no type checking, for example).
+#2570 | Casey Muratori | opinion | suZ2Gt6i8do 30:14 | He is more impressed by the understanding of language than by the compiler produced
+With 20,000 dollars of compute, a very detailed test suite and existing compilers, stochastically combining code until it passes the tests does not seem that hard to him. That the machine understands what "C compiler" means amazes him much more.
+#2571 | Casey Muratori | opinion | suZ2Gt6i8do 31:21 | Mediocre code is easier to fix than a bad understanding
+If the compiler produced is badly written, he sees avenues: re-architect parts, hand-code certain knowledge about syntax trees, or guide the model better. Understanding the request seems to him the hardest point to improve.
+#2572 | Casey Muratori | example | suZ2Gt6i8do 32:59 | Compare on equal terms: with the sources, humans would have finished in an hour
+People found that many parts of the code reproduce existing compilers, present in the training data. Humans allowed to copy them would not need 20,000 dollars: you just have to get GCC from GitHub.
+#2573 | Steve Huynh | opinion | suZ2Gt6i8do 34:06 | Drawing inspiration from what exists is not disqualifying
+Steve's objection: reusing syntax or snippets already in use does not bother him, because artists draw inspiration from one another and create their own version. He says he himself has no original idea.
+#2574 | Casey Muratori | criterion | suZ2Gt6i8do 36:17 | The real question: does AI produce something we don't already have?
+Reproducing a compiler is a worthwhile experiment, and he himself likes to remake existing things. But for productivity, a tool that only produces what already exists is of little use; one would need to know what a compiler very different from GCC would cost.
+#2575 | Casey Muratori | method | suZ2Gt6i8do 37:22 | With detailed guidance, AI could produce a good compiler
+People he trusts think you would get a good result by stating what you want: what kind of token search, which algorithm, every step. The observed failure concerns what AI does on its own, not its directed use.
+#2576 | Casey Muratori | criterion | suZ2Gt6i8do 38:28 | What we expect from an AI: understanding the implicit requirements
+Asking for a C compiler should include type checking, the optimizer and register allocation, that it would generate its tests and review its code, without you spending weeks writing the tests. In his view, this kind of experiment should be run to get closer to that.
+#2577 | Casey Muratori | opinion | suZ2Gt6i8do 41:13 | Is AI's performance in code the most efficient way?
+Code is mechanical and lends itself to tools; with that much compute and trillions invested, we might have gotten something else equivalent, for example a program that recombines the code on GitHub. Hence his limited enthusiasm, without saying that others are wrong.
+#2578 | Steve Huynh | opinion | suZ2Gt6i8do 41:45 | The Turing test was passed without anyone celebrating it
+A child of the 80s, he remembers that in the 90s hacks in Perl based on if-thens could not manage it and that it seemed almost impossible. We have far surpassed it and nobody talks about it anymore.
+#2579 | Casey Muratori | opinion | suZ2Gt6i8do 43:26 | The most impressive thing for him: a conversation about an invented situation
+Since GPT-4, you can pose absurd riddles (a purple dinosaur in front of a mirror that turns purple into black) with good chances of a correct answer, whereas there had been no lead for decades. He regrets that we immediately moved on to the question of which jobs to replace.
+#2581 | Casey Muratori | opinion | suZ2Gt6i8do 46:13 | Aiming for a 25% gain when 5% was safe causes outages
+Hypothesis, with no inside information, about Amazon's incidents: they could have gained 5% in productivity without an outage, but wanted more. It is both a criticism and a positive point: AI was not doomed to cause the outage.
+#2583 | Steve Huynh | opinion | suZ2Gt6i8do 49:32 | Tuning a system configuration is a very bad use of AI
+The configuration of a control plane is a space with a very large number of dimensions, like FFmpeg's countless parameters. An AI's reasoning is a search in a space, and it cannot gather all the context needed to choose good values.
+#2585 | Casey Muratori | example | suZ2Gt6i8do 52:51 | An AI in charge of rebalancing could bring down the system like a human
+Scenario: you entrust it with the load balancer's alias table, with an alert to an operator in case of doubt. It has probably read about Route 53's behavior but, reducing everything to statistics, may fail to deduce the order of operations from it.
+#2588 | Casey Muratori | opinion | suZ2Gt6i8do 55:38 | The most valuable tomorrow: good programmers who weren't attached to the act of coding
+The job could become babysitting AIs. Those who like to read and verify, who master programming and mostly wanted the result will not burn out and will know how to repair the damage. Those who, like him, love writing code are likely to leave; he feels lucky to have lived in an era when this pleasure was well paid.
+#2589 | Steve Huynh | opinion | suZ2Gt6i8do 57:18 | If AI does the junior's work, where will seniors come from?
+Demographic problem reported from the podcast: with very structured inputs and precise success criteria, an AI can deliver junior-level work of 1,000 to 5,000 lines. Yet seniors come from juniors. Casey specifies that Dimitri, with tests to back it up, judges it close to a junior.
+#2592 | Steve Huynh | advice | suZ2Gt6i8do 1:00:06 | Mid-level engineers who don't go all in on AI risk being left behind
+In his view, this is the level that could get squeezed: you have to build fast, or at least look like it, against a new cohort that exploits AI. The move from mid-level to senior does not seem to him to be a big step.
+#2597 | Casey Muratori | criterion | suZ2Gt6i8do 1:05:35 | Judge the announced productivity by the quality of software
+He is waiting to see better products, and observes that Amazon's site is not improving, and has even gotten worse in his opinion over five years. He is ready to believe in progress within a year.
+#2598 | Casey Muratori | opinion | suZ2Gt6i8do 1:06:42 | Serious people date the real usefulness of agents to the end of 2025
+From what he hears, agentic tooling has only really worked since November-December 2025: you cannot demand great results in March 2026, and those who announced 10x were necessarily wrong. A gain of 10 or 20% would already be very good.
+#2599 | Steve Huynh | opinion | suZ2Gt6i8do 1:07:46 | Going from loss to profit multiplies low-value work
+Dimitri's idea, taken up by Steve: a dollar that returns 99 cents, you never bet it; a dollar that returns a bit more than a dollar, you bet it endlessly. AI makes a long tail of small tasks profitable, which could explain diffuse gains. It is the Jevons paradox: what becomes cheaper gets used much more.
+#2600 | Casey Muratori | opinion | suZ2Gt6i8do 1:10:31 | A real 10% gain can remain invisible from the outside
+If Amazon delivered 10% more per year for five years, an outside observer would not see it, although the cumulative total would be significant. If in December the software does not look better, that would mean the gain is neither 10x nor even 2x.
+#2601 | Casey Muratori | opinion | suZ2Gt6i8do 1:12:13 | 10% productivity is huge; the disappointment comes from the hype
+Few things you can buy make an organization 10% more efficient. The irritation comes from those who oversell to make their investments pay off; he says he is very angry at the AI companies for their behavior, but does not blame the technology for a 10% gain.
+#2602 | Steve Huynh | opinion | suZ2Gt6i8do 1:12:13 | Disappointed after 10x was promised, but 10% compounded every year is huge
+He is torn: all that hype for 10% is disappointing, but a guaranteed 10% return that compounds would make you rich. Now the result has to be seen concretely.
+#2604 | Casey Muratori | opinion | suZ2Gt6i8do 1:14:24 | AI was barely out of the "dancing bear" stage: give serious researchers a year
+Dimitri's expression: when a bear dances, you marvel without judging the dance. Honest researchers have only been talking about real results for a short while; Casey gives them a year before judging, and does not want to criticize a tool he does not use.
+#2605 | Steve Huynh | opinion | suZ2Gt6i8do 1:15:59 | Developer productivity is very hard to measure, but an effect should appear
+Even if a 10% increase is hard to demonstrate, he expects visible side effects. A date is set for March 2027.
+#2606 | Steve Huynh | criterion | suZ2Gt6i8do 1:17:04 | The test he is waiting for: the disappearance of small bugs
+Almost every company has a huge stock of triaged bugs (to fix, to postpone, to abandon). If agents are good, at least the small bugs should be fixed en masse. Casey considers it reasonable to expect this by March 2027 for localized bugs.
+#2612 | Casey Muratori | opinion | suZ2Gt6i8do 1:23:43 | A programming language is more precise than natural language
+Explaining computing in English is already his job as an educator; when he codes, he wants direct control, even if it means going down into assembly. The probability that he wants to program in English is zero.
+#2613 | Casey Muratori | opinion | suZ2Gt6i8do 1:24:16 | The threshold at which AI is worth it varies from person to person
+If you only want the product, the question is whether AI does it well enough and faster than you. The answer depends on your skills, in particular your ease and speed at reading code.
+#2615 | Guest (name unknown) | opinion | t58yCZzzfOc 0:39 | The human with AI is going to win
+A long list of LLM tics to avoid added to the prompt did not stop them from coming back; in programming too, they approach quality without reaching it. He predicts that humans will not stay better than AI for long, but that the human plus AI duo will prevail.
+#2622 | Demetri Spanos (name inferred) | opinion | uInDv1u-XZI 0:00 (clip from rMi8-c1T0Ao) | Binaries are becoming almost as open as JavaScript
+Adobe and Microsoft binaries have reportedly been decompiled and then recompiled. The guest sees commercial software getting closer to the situation of front-end: open in practice, with a mere layer of obfuscation, even if we are not 100% there.
+#2623 | Demetri Spanos (name inferred) | opinion | uInDv1u-XZI 0:33 (clip from rMi8-c1T0Ao) | AI decompilation pushes toward SaaS and online services
+Acquaintances of the guest are wondering whether they should sell as SaaS rather than a binary, or, for a game, move to the "live service" model. He thinks the situation will get worse before it gets better.
+#2743 | Guest (name unknown) | opinion | vlU9wsS6TBo 0:00 (clip from DF5M5CJi9sM) | No application yet that would be impossible without AI
+The guest knows of no remarkable application that could not have existed without AI, nor of any very good application built for 10% of the cost, time or risk.
+#2744 | Guest (name unknown) | figure | vlU9wsS6TBo 0:31 (clip from DF5M5CJi9sM) | Gain in economic value estimated at about 20%
+For sophisticated teams observed over six months, the guest's best estimate is that AI adds about 20% of economic value compared with what they would have produced without it.
+#2748 | Guest (name unknown) | opinion | wVfyy3mjU-M 0:00 | Refusing vibe coding is clinging to the combustion engine
+He does it every day. Combustion engine enthusiasts are frustrated that EVs outperform them while being boring to drive; an engineer who is only there to write code will find the job different, but the performance is worth it.
+#2749 | Guest (name unknown) | opinion | wVfyy3mjU-M 0:42 | Those who stayed on Cursor and Windsurf are "dinosaurs"
+He sees a chasm between those who have crossed it and are "flying" and those who are still walking on all fours with their Cursor or their Windsurf. A deliberately provocative phrase.
+#2770 | Uncertain | opinion | ws2FLGKNqCc 0:00 (clip from S9ioPP-n-iI) | Volume of code is no longer impressive
+Since AI lets you produce enormously and fast, even juniors are expected to be coding machines, and assumptions about how to write code are being questioned. The person prefers to observe what is actually happening rather than stick to analogies, such as that of a team of interns to manage.
+#2784 | Steve Huynh | method | xbvE_aoZ508 7:13 | Calibrate trust to the task when several agents are working
+He launches several agents in parallel: automatic approval for low-risk tasks (test data), review of the diffs before validation for changes to the interface (new chart style), then documentation in parallel.
+#2785 | Steve Huynh | opinion | xbvE_aoZ508 13:57 | Several simultaneous agents resemble a small team to orchestrate
+Three agents at once (interface, data analysis, edge cases): they crowd a small project a bit, but at large scale you could parallelize features, refactorings and tests and orchestrate it all. The video is sponsored by the Warp tool.
+#2787 | Demetri Spanos (name inferred) | opinion | y9asq1ttOTk 0:00 (clip from rMi8-c1T0Ao) | In math, posing the problem often counts more than the solution
+Fields medalist Hugo Duminil-Copin says that the results published by OpenAI have wiped out his research area: these problems served as lighthouses for mapping the mathematical landscape, and the big advances often lie in their formulation.
+#2788 | Demetri Spanos (name inferred) | opinion | y9asq1ttOTk 0:32 (clip from rMi8-c1T0Ao) | AI separates the answer from the understanding
+Until now, getting an answer required cultivating intuition and understanding. Being able to have the result without building that path is an entirely new problem for the mathematical community, and many are rightly shaken by it.
+#2791 | Arjay McCandless (name inferred) | opinion | yketT_syJdY 0:00 (clip from hOYzvUQKq8s) | Developers are not finished: the Jevons paradox
+Jobs are going to change, but when software becomes easier to create, demand increases. The guest takes the example of a general-purpose fishing app, profitable, alongside which new variants become possible.
+#2793 | Guest (name unknown) | advice | z0Zeb3ZBNZs 0:00 (clip from LLUldqkvS6g) | Do an infrastructure project rather than yet another front-end
+AI makes projects much faster, and people underestimate what they can create. Students: instead of front-end, clone a service like AWS Lambda, for example starting from a topic seen in class; you run into interesting problems there.
+#2794 | Guest (name unknown) | criterion | z0Zeb3ZBNZs 0:40 (clip from LLUldqkvS6g) | A hard project on your resume makes you stand out easily
+Opportunities abound because people avoid what is hard, like algorithm videos in 2020. If you enjoy it, it makes you stand out from the crowd.

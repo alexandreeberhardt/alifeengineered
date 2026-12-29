@@ -1,0 +1,234 @@
+#7 | Steve Huynh | opinion | -LBUjaNEHcs 0:32 | Preparing for interviews while employed is an extra full-time job
+You have to cover coding (Blind 75, Grind 75, NeetCode 150, thousands of problems), system design from senior on and behavioral questions, without knowing when you're ready. Hence the need to choose.
+#8 | Steve Huynh | advice | -LBUjaNEHcs 2:12 | Prepare by targeting your weaknesses and deciding what you won't prepare
+Like touching up marker stains instead of repainting the whole house: don't read Designing Data-Intensive Applications cover to cover or do LeetCode in numerical order. Time is the scarce resource.
+#9 | Steve Huynh | opinion | -LBUjaNEHcs 2:44 | Wanting to be exhaustive leads to bottomless pits in breadth and depth
+In breadth (ML, AI, Rust, frameworks, embedded) as in depth (you go from Dijkstra back up to philosophy), there is no natural limit.
+#11 | Steve Huynh | method | -LBUjaNEHcs 8:47 | Plan backwards from the interview date to peak on the right day
+Like a fighter before the weigh-in: circle the target date on a calendar and work back to today, a common practice at Amazon. Planning left to right (biggest weakness first) doesn't guarantee that everything will be ready at the same time and ends in cramming.
+#12 | Steve Huynh | method | -LBUjaNEHcs 8:47 | Do interviews at second-tier companies and mocks before your targets
+The best way to know whether you're ready is to do real interviews: schedule "tier 2" companies before the main event, and mocks a few weeks before, when you're already in shape so as not to waste them.
+#13 | Steve Huynh | method | -LBUjaNEHcs 9:52 | Spend 5 to 10% of preparation time on planning
+For 3 months (about 90 days), about 5 days to pin down priorities, break things into small pieces, set milestones and anticipate calendar conflicts. He would bet more on a candidate organized backwards than on one who only works on their weaknesses.
+#23 | Steve Huynh | figure | 0XUzt0D3xMw 0:32 | Engineers at FAANG have worked more on hard problems
+Steve cites a study by interviewing.io: those who focused on hard problems were much more often at FAANG than those who had solved hundreds of medium ones. This is true even though companies mostly ask easy and medium ones. The study crosses more than 100,000 technical interviews with the LeetCode and LinkedIn profiles of more than 700 people.
+#24 | Steve Huynh | advice | 0XUzt0D3xMw 1:39 | Start: volume matters, but it plateaus
+The total number of problems solved matters, with a clear ceiling: no point going over 500. The important thing is to get started if you're at zero; the median is already reached around 300 problems.
+#25 | Steve Huynh | figure | 0XUzt0D3xMw 2:46 | 135 hard problems out of 210 are worth 690 mostly medium problems
+A hypothetical example drawn from the data: Alex solved 690 problems including 630 medium, Cara 210 including 135 hard, and they would have about the same interview performance. Hard problems force you to combine several techniques (dynamic programming with sliding window, tree traversal with prefix sums), whereas the others often test a single idea. Difficulty matters much more than number.
+#26 | Steve Huynh | advice | 0XUzt0D3xMw 3:20 | Programming contests are only useful if you enjoy them
+No correlation was found between contest performance and hiring at top companies. Contests optimize for speed and the perfect solution under pressure; your time is better used elsewhere to prepare for an interview.
+#27 | Steve Huynh | criterion | 0XUzt0D3xMw 3:54 | In interviews, communication and approach matter more than speed
+A very good interview can start with 15 minutes of thinking and discussing the approach before writing a single line, which would be a disaster in a contest. Communication and the way you solve the problem weigh far more than raw coding speed.
+#28 | Steve Huynh | method | 0XUzt0D3xMw 3:54 | Choose your hard problems by three criteria
+Take problems with a decent acceptance rate (so they're doable), that come up often in real interviews, and that allow several approaches so you can tackle them from different angles. Those that rest on a specific trick pay off little.
+#29 | Steve Huynh | example | 0XUzt0D3xMw 7:16 | The most accessible hard: Reverse Nodes in k-Group
+It's about reversing a linked list in groups of k. Whoever can reverse a simple list (a classic easy) has done 80% of the way; what remains is to reverse only k nodes at a time and keep the links between groups. Amazon, Meta and Google like it because it tests adapting a basic skill to a slightly more complex case, as in daily work.
+#30 | Steve Huynh | example | 0XUzt0D3xMw 11:44 | The highest-payoff problem to prepare: Longest Increasing Path in a Matrix
+You look for the longest strictly increasing path in a grid. You first think DFS, then you see that you need dynamic programming, and that it's a graph in disguise (topological sort possible). It combines eight concepts, has a 54% acceptance rate and was asked by Amazon, Meta and Google in the last 6 months.
+#31 | Steve Huynh | method | 0XUzt0D3xMw 12:18 | A short list of "Swiss army knife" problems to prepare
+After Longest Increasing Path: Trapping Rain Water (two pointers, dynamic programming, stack), The Skyline Problem (divide and conquer, BIT, heap), Word Break II (from dynamic programming to tries) and Smallest Range Covering Elements from K Lists (sliding window and heap). Each one works several tools useful in interviews.
+#32 | Steve Huynh | example | 0XUzt0D3xMw 14:01 | The most formidable hard actually asked: partition an array to minimize the difference
+You have to split an even-sized array into two equal halves whose sums differ as little as possible; brute force is impractical and you have to combine binary search, dynamic programming and bit manipulation. Acceptance rate of 21%, asked by Google, Meta and Amazon. Next come Regular Expression Matching, Reverse Pairs, Median of Two Sorted Arrays and Max Points on a Line.
+#33 | Steve Huynh | advice | 0XUzt0D3xMw 17:17 | Understand deeply rather than racking up hundreds of problems
+You don't need to solve all of LeetCode; aim for a deep understanding of problems rather than a race for numbers. And none of this is any use if you don't get callbacks or interviews.
+#34 | Steve Huynh | opinion | 0Z9RW_hhUT4 0:36 | Most interview advice is aimed at beginners
+The obsession with algorithms is justified for a graduate or someone coming out of a bootcamp, not for aiming at senior, principal or staff. Steve mentions more than 800 technical interviews conducted.
+#37 | Steve Huynh | criterion | 0Z9RW_hhUT4 3:17 | Interviews rely on proxies that are hard to imitate
+For lack of time to assess real design and leadership, proxies are used: algorithms prove you can code; stories of large systems built and teams led prove design and leadership.
+#38 | Steve Huynh | criterion | 0Z9RW_hhUT4 3:49 | For senior and above, coding is necessary but not sufficient
+The interview has three levels to clear: coding, system design, leadership. They look for leaders able to contribute to large multi-year projects. Endlessly repeating level 1 is a waste of time.
+#39 | Steve Huynh | criterion | 0Z9RW_hhUT4 4:57 | System design questions are behavioral questions in disguise
+"How would you design the Facebook feed?" probes whether you have already built such systems. The follow-ups come: scaling to millions or billions of users, availability and resilience, latency with worldwide data. Without experience, it shows; you don't learn it like a coding problem.
+#44 | Steve Huynh | method | 0Z9RW_hhUT4 10:30 | Split your preparation according to the target level
+Coming out of school or a bootcamp: 90% coding, 10% behavioral. Little experience: 75 / 25. Experienced but below senior: 40 coding, 20 design, 40 behavioral. Coding should not be neglected.
+#45 | Steve Huynh | method | 0Z9RW_hhUT4 11:04 | Senior: 30/30/40; principal: 20/40/40
+Senior: 30% coding, 30% design, 40% leadership. Principal: 20% coding, 40% design, 40% leadership. Once coding is judged sufficient, everything focuses on the actual level of seniority.
+#169 | Steve Huynh | method | 3gk93625r-o 5:31 | How Steve went from support to developer: study, internal wiki, mock interviews
+With no LeetCode at the time, he looked for coding problems everywhere, solved them on the whiteboard and in an IDE for hours, searched Amazon's internal wiki to learn the types of questions and forced his developer friends to give him mock interviews. Result in 2007: three internal applications, three offers.
+#184 | Uncertain | method | 3yaCq3HP5X0 0:00 (clip from 7FKNmNYAP-4) | Preparing for interviews while employed: break it down and train with others
+Breaking the giant task into subtasks makes it realistic. Surrounding yourself with friends or coworkers who are also looking for a job, organizing study sessions and giving each other mock interviews helps you keep your commitments.
+#209 | Steve Huynh | method | 557a30Ss_44 9:24 | Let interview prep dictate the fundamentals to study
+Start LeetCode directly; when a problem blocks you (for example comparing the complexity of two solutions, or consistency in system design), study precisely that point. Wanting to learn everything first takes years. This is better than reading DDIA from one end to the other.
+#216 | Stefan Mai | criterion | 58mpmDJkFI8 2:51 | AI coding interviews don't have clear criteria yet
+At Meta, coding interviews with AI are widely deployed, but candidates and interviewers don't really know how to evaluate them. Finishing the problem can depend on a lucky prompt, and some succeed without using AI at all.
+#218 | Stefan Mai | method | 58mpmDJkFI8 4:28 | What an AI coding interview looks like
+You are placed in a codebase with several files, more realistic than a Two Sum type problem but smaller than at a company, with an AI chat panel. The interviewer goes through a series of questions (generally 3 or 4 get covered): explore the code, fix bugs, add features, discuss design and scalability. Quality counts, because generated code often works but doesn't hold up over time.
+#220 | Stefan Mai | criterion | 58mpmDJkFI8 7:13 | With AI, the typical failure is delegating everything without critical examination
+Interviewers mostly look at results: does the code work, does the candidate understand what's going on. The frequent failure is letting the AI do everything without rereading or understanding. Few companies know how to evaluate prompt quality, their rubrics are more about usage (use, overuse) and outputs.
+#221 | Stefan Mai | criterion | 58mpmDJkFI8 8:52 | The live interview also serves to check that you're hiring the right person
+Faced with the risks of cheating and of prepared questions leaking, the interview is a verification: abilities are judged by watching the person work, which doesn't come down to the result.
+#222 | Stefan Mai | criterion | 58mpmDJkFI8 9:24 | In system design, trade-offs and reasoning are judged, not just the solution
+The evaluation isn't only about a solution deemed correct: it's about the trade-offs made along the way and about how the candidate thinks. These judgments remain subjective and hard to structure.
+#223 | Stefan Mai | criterion | 58mpmDJkFI8 11:02 | In these new interviews, memorizing LeetCode patterns weighs less
+Data structures and algorithms are still there, but there is less expectation of recognizing "sliding window" or "dynamic programming," which AI knows how to do. The emphasis is on building a feature and finding the next step on your own.
+#254 | Stefan Mai | advice | 58mpmDJkFI8 52:36 | In system design there is no right answer, only trade-offs
+Many engineers are uncomfortable outside the binary of right or wrong: design is a matter of taste and judgment. Accepting it is the first step. Reading replaces part of experience, but not all of it (a memory leak in production gets internalized differently).
+#256 | Stefan Mai | method | 58mpmDJkFI8 54:49 | Learn system design backwards from the system to build
+Rather than starting from building blocks like consistent hashing and hoping to know how to build WhatsApp, start from the need (a large-scale chat system) and ask which intuitions and proven patterns to draw on. Example of a pattern: for a leaderboard, record, aggregate offline, serve from a cache.
+#257 | Stefan Mai | criterion | 58mpmDJkFI8 56:26 | The system design interview is a diagnostic, not the real work
+It looks for a signal that correlates with effectiveness: framing requirements, laying out a high-level architecture, diving into parts, weighing trade-offs. The really hard trade-offs take days and benchmarks, which you don't see in 45 minutes.
+#258 | Stefan Mai | criterion | 58mpmDJkFI8 57:30 | Beyond senior or early staff, they rely on the project retrospective
+Classic system design tops out around senior level, or even early staff. For higher levels, you're asked to talk about a system actually built, with the decisions, the approach and the constraints. These interviews require an interviewer competent enough to judge.
+#260 | Steve Huynh | anecdote | 58mpmDJkFI8 59:09 | Steve trained thousands of interviewers at Amazon, without that being enough
+Steve ran 3 to 4 hour sessions to train people in technical interviewing, but they didn't make good interviewers. Hiring at scale required it.
+#263 | Stefan Mai | opinion | 58mpmDJkFI8 1:01:21 | The tech interview makes many mistakes without being completely broken
+Companies keep growing and competing with it; many flaws will persist. Criticisms like "I'll never use this at work" are wrong about the purpose of the interview.
+#264 | Stefan Mai | criterion | 58mpmDJkFI8 1:03:01 | Coding interviews mostly select for raw intelligence and tenacity
+Few LeetCode questions are useful at work, but they filter for two things: raw intelligence and the willingness to work hard toward a goal. Stefan thinks the coding, design, behavioral combination is reaching the end of the line.
+#265 | Stefan Mai | criterion | 58mpmDJkFI8 1:03:34 | System design also serves as a subjective test by a senior engineer
+There is a rubric, but also a large subjective part: a more experienced engineer judges whether the candidate is "good enough." This matters, because hiring people the team doesn't respect makes the organization crack.
+#329 | Maddy Zhang | anecdote | 7FKNmNYAP-4 14:53 | Interviews have surprises: keep a good attitude
+An on-call interviewer interrupted her coding interview for a major incident; she joked that at least she wasn't using their model to cheat, and she passed. Another disappeared after a power outage: after 20 minutes of waiting she wrote to the recruiter and the interview was rescheduled.
+#336 | Maddy Zhang | advice | 7FKNmNYAP-4 20:52 | Keep doing LeetCode
+It's a necessary evil. Some companies like Meta are testing interviews with an AI assistant; for those, she advises practicing coding with LLMs, without being able to say much about it.
+#337 | Maddy Zhang | method | 7FKNmNYAP-4 21:26 | Mix difficulties and really understand the solutions
+Do a mix of easy, medium and hard. When stuck, don't just look at the answer: read it, understand it, retype it and run it. Otherwise a variant of the same problem blocks you again, as happened to her.
+#338 | Maddy Zhang | advice | 7FKNmNYAP-4 21:59 | System design for mid levels and beyond: two resources
+She recommends the Hello Interview channel, which shows what passes at mid, senior or staff level, and "Grokking the System Design Interview" for the fundamentals and classic cases.
+#340 | Maddy Zhang | advice | 7FKNmNYAP-4 23:39 | Form a study group with mock interviews
+Friends who were also looking gave each other mock interviews. The commitment to someone forces you to stick to your goals and makes preparation less lonely.
+#341 | Steve Huynh | anecdote | 7FKNmNYAP-4 24:44 | A team in turmoil turned a meeting into system design review
+A friend of Steve's had scheduled a sync with his working group that was actually used to study system design together; his manager was invited but never came, otherwise he would have seen the interview preparation on the screen.
+#367 | Steve Huynh | method | 7jKH8ROESz0 6:42 | Diagnose by binary search and only one change at a time
+The best people on incident calls do a binary search, cutting the search space in two at each iteration. Two simultaneous fixes prevent you from knowing which one worked, or even whether it resolved itself.
+#726 | Steve Huynh | advice | HXFX9yrenzQ 0:32 | Never say "I've already seen this question"
+It breaks the frame of the interview: either the interviewer expects a perfect answer, or they pick a harder question you haven't prepared. Many famous questions are only the first half, with a constraint or a change of scale planned next. In system design, saying it brings nothing: follow the interviewer's direction.
+#727 | Steve Huynh | example | HXFX9yrenzQ 1:38 | Show your preparation instead of announcing it
+On reversing a linked list, say: "I can do it three ways: with a stack, with recursion and an implicit stack, or in place with no extra memory; which one do you want to see?". The interviewer sees that you have mastered it and generally asks for the optimal solution.
+#729 | Steve Huynh | advice | HXFX9yrenzQ 3:53 | Read and follow the recruiter's prep documents
+Recruiters give guides, videos, articles and sometimes the questions themselves (for example, sorting LeetCode by Meta questions from the last 3 months). A client who had skimmed LinkedIn's document discovered that the examples were exactly the questions asked. Don't study at random.
+#737 | Steve Huynh | criterion | HXFX9yrenzQ 11:35 | There is no optimal answer, you have to convince them you can discuss it
+Designing Instagram in 30 minutes is impossible (hundreds of people, years): the goal is to prove you can lead a solid design discussion. On a disagreement, they mostly check that differences don't turn into a fight. Even in coding, you can succeed without finding the optimal solution right away.
+#765 | Steve Huynh | method | Iuni7rj6OlQ 0:00 | Prepare for coding with a structured list and start right away
+For a beginner: take a problem set like Grind 75 or NeetCode 75, note the number of attempts and the date last solved, and do a bit every day. Don't wait until you've finished an algorithms course or book to start: the later you start, the longer the preparation gets.
+#847 | NeetCode | advice | LLUldqkvS6g 18:56 | LeetCode questions rest on patterns you have to learn before you can play
+Without knowing the applicable pattern, you fail, even if a bit of creativity sometimes helps. So you first have to learn all the patterns. He acknowledges that it's not necessarily the best way to hire.
+#848 | Steve Huynh | opinion | LLUldqkvS6g 20:01 | The entrance gate doesn't look like the club: interview skills are not job skills
+LeetCode questions serve to get in but no longer once you're in the role, where you have to prove your worth in other ways. NeetCode confirms they are not useful at work.
+#849 | Steve Huynh | anecdote | LLUldqkvS6g 20:35 | Even after nearly a thousand interviews, Steve has sometimes asked a question without knowing the optimal answer
+He tries to correct himself and would like a registry of questions where the interviewer would have to prove they can solve them before asking them.
+#855 | Steve Huynh | opinion | LLUldqkvS6g 30:03 | Faced with AI cheating, interviews will go back to in person or raise the bar sharply
+Either candidates are brought in front of a whiteboard, or AI is allowed and you evaluate the 5 or 10% that it can't do.
+#918 | Steve Huynh | advice | MHdPt46R6ec 6:05 | Prepare for system design by building systems
+Without design experience, you can succeed with a few books and an understanding of existing systems, but the answers stay textbook. The best conversations come from experience: knowing why to make one choice rather than another, sometimes because it blew up in your face. Look in your current job for ways to contribute to design.
+#986 | Steve Huynh | anecdote | OKMhTDvvIRw 0:00 (clip from fOnUAAUXC1E) | A competent candidate who failed everything for lack of interview practice
+Steve expected an easy interview: the person had left a big shaky codebase to take a breather for 6 months and travel. They failed completely: they could code but hadn't prepared. You have to keep your interview skills warm even without callbacks, because there are two phases: getting the interview and passing it.
+#987 | Steve Huynh | method | OKMhTDvvIRw 0:39 (clip from fOnUAAUXC1E) | Review a little every day to take advantage of the forgetting curve
+According to the Ebbinghaus curve, relearning what you've already learned takes much less time than starting from zero, and sticks longer the more you review it. Set aside time every day to review what you should already know for interviews.
+#1233 | Michael Novati | opinion | S9ioPP-n-iI 39:50 | The tech interview process isn't ideal but it's a rational trade-off that scales
+Big companies have tuned it to get precise, not perfect, results, and then performance reviews correct hiring mistakes. One-week contract trials (Stripe in the early days) didn't scale and posed legal problems. Facebook cut intern coding interviews from two to one: similar results, 500 engineer hours saved for 500 interns.
+#1234 | Steve Huynh | anecdote | S9ioPP-n-iI 40:55 | At Amazon, going from two phone screens to one changed nothing in the results
+The results were indistinguishable, but the second one doubled the work and eliminated people who would have succeeded, shrinking the pool.
+#1235 | Michael Novati | criterion | S9ioPP-n-iI 43:07 | The coding interview evaluates the problem-solving approach and code organization, not the final answer
+The format aims to neutralize frameworks and languages in order to compare candidates with different backgrounds. The calibrated interviewer looks at how you think about a simplified problem and whether you organize the code cleanly. There is no secret list of questions that would exempt you from this.
+#1236 | Michael Novati | advice | S9ioPP-n-iI 44:14 | AI changes almost nothing about a well-done interview preparation
+His cofounder presented the same slide on preparing for interviews before and after AI, only the title changed. Mental preparation, communication, thinking and the way of talking about the problem remain identical.
+#1237 | Michael Novati | criterion | S9ioPP-n-iI 45:21 | In interviews, a calibrated interviewer looks for senior judgment: twists, decomposition, boundaries between components
+He adds variations to a problem (on trees for example) to see your real fluency. He observes whether you think top-down or in blocks. In system design, he looks at whether you identify the boundaries between the boxes and know how to reconnect them like Legos.
+#1238 | Michael Novati | question | S9ioPP-n-iI 45:21 | Add twists to a problem to probe real fluency
+Novati starts from a problem (for example on trees) and modifies it to see how the candidate reasons: top-down or block by block, and, in design, whether they can re-split and reconnect the components. He mostly evaluates what is between the lines.
+#1239 | Steve Huynh | criterion | S9ioPP-n-iI 45:54 | A good interviewer tests your agility when the constraints change
+Steve tried to see whether the candidate can shift their reasoning when the problem moves a bit. This style doesn't scale: when you have to hire thousands of developers, many interviewers are poorly trained, and some are waiting for only one answer.
+#1240 | Michael Novati | advice | S9ioPP-n-iI 47:02 | You sometimes get an untrained interviewer: it's not the norm
+Candidates coached on approach and communication come back saying their interviewer had been out of school for two years. It happens and skews the game, but it's not the typical case. As he understands it, Meta is trying to rely more on its most senior engineers for interviews.
+#1241 | Steve Huynh | criterion | S9ioPP-n-iI 48:10 | A system design interview should be a useful conversation, not the actual design of the system
+No credible textbook really covers engineering at big companies, beyond books like DDIA. In 45 minutes, nobody designs a Twitter feed that you would put into production. Steve mostly evaluated the ability to hold a useful discussion about existing systems.
+#1242 | Steve Huynh | question | S9ioPP-n-iI 49:16 | "Concretely, how does Meta use AI in interviews?"
+Steve asks what form the change takes in practice, then whether it's lasting or a trial that will be abandoned. He reads the novelty as an experiment rather than as an established shift across the whole industry.
+#1243 | Michael Novati | advice | S9ioPP-n-iI 49:50 | Meta is adding an AI-assisted coding interview, with large amounts of starter code
+According to Novati, as a partial complement to the classic whiteboard, the candidate gets a coding pad, simple LLMs and a lot of starter code, which they must explore and then extend with features. Meta should calibrate these questions before rolling them out widely. Other companies will probably follow.
+#1245 | Michael Novati | advice | S9ioPP-n-iI 53:09 | The format of AI interviews remains highly variable: find out the type of exercise
+A LeetCode-style file with a bit of AI, a few classes of a board game to model or a codebase in which to add a feature give very different experiences. Novati didn't have concrete information yet, except that it will be more practical with more starter code.
+#1263 | Steve Huynh | criterion | Sb0p1-TGjmc 3:50 | The interview doesn't test the job: it serves to avoid bad hires
+Companies use proxy questions because they can't give real work in one hour, and optimize for the fewest false positives, even if it means rejecting good candidates. Don't take it personally and play the game as it is.
+#1264 | Steve Huynh | anecdote | Sb0p1-TGjmc 4:56 | He failed a question about a system he had built himself
+Asked about a system he had built and patented, he talked about the reality of production while the interviewer wanted to go elsewhere, and he failed. The interviewer is looking for a conversation on the topics they choose: listen and let yourself be guided.
+#1282 | Steve Huynh | opinion | UAzQZdttdsA 5:28 | Doing well on interview questions doesn't make you a better engineer
+The gap between interview questions and daily work is huge: the latter takes far more than an hour, whereas interviews ask complicated problems, with a trick or a key insight, solvable quickly. Recursion and dynamic programming, he has almost never used them professionally.
+#1283 | Steve Huynh | anecdote | UAzQZdttdsA 6:01 | Doing LeetCode every morning without looking for a job was a mistake
+As an interviewer (more than 850 technical interviews), he wanted to ask questions he had fully mastered, give good hints and keep up with what other companies were asking; so he solved problems every morning. It became a chore that drained his resources for nothing. A bit of prep on a few questions when an interview was coming up would have been enough.
+#1371 | Steve Huynh | criterion | XLTM3HCzg0o 1:05 | The four evaluation dimensions at senior level
+Quality of what you build (craft), judgment (making the right decisions), problem solving (overcoming difficult obstacles) and communication (reporting on what you did). Each is scored: lowers the bar, meets it or raises it, then comes the offer decision.
+#1375 | Steve Huynh | criterion | XLTM3HCzg0o 6:38 | What raises the bar on judgment: not sacrificing security for speed
+Devin did the extra work that security requires, where the typical engineer at least considers cutting corners on best practices. It also presented the decisions with enough context, without over-engineering, Steve's big fear with agents.
+#1376 | Steve Huynh | criterion | XLTM3HCzg0o 7:44 | Raising the bar on problem solving requires a truly ambiguous problem
+Devin fixed everything it was given, but all the problems had a known shape. It only gets "meets the bar" for lack of proof on an ambiguous problem.
+#1394 | Steve Huynh | criterion | Xq0Fo0W4ttQ 3:59 | Interviews aim to never hire a bad candidate, not to test daily work
+Companies prefer to reject people who would have succeeded rather than risk a false positive, and use proxy questions because they only have one hour. The skills for succeeding at work differ from those for passing the interview: prepare for reality as it is, without taking it personally.
+#1395 | Steve Huynh | anecdote | Xq0Fo0W4ttQ 4:38 | He failed a system design on a system he had built himself
+He had filed patents in that area and talked about the reality of putting it into production, while the interviewer wanted to go elsewhere.
+#1396 | Steve Huynh | advice | Xq0Fo0W4ttQ 5:18 | In system design, listen to the interviewer and let yourself be guided
+The point is not to design a system that would take months: the interviewer wants an interesting conversation on the topics they chose to size you up.
+#1458 | Steve Huynh | advice | _LsreBQ4NF8 6:35 | Algorithms and data structures: a hiring filter to prepare for without making it the whole job
+Many companies use them for the best-paid positions, in live coding. It's mostly book knowledge with excellent videos for learning to solve quickly; don't over-invest.
+#1672 | Christophe Bisciglia | question | efC1_kSIGhA 5:36 | And what if you had 10,000 times more data?
+In new grad interviews at Google, after an algorithms exercise, he followed up with 10,000 times more data, where everything would break. The follow-up tests the ability to reason at large scale, which undergraduate studies didn't teach.
+#1716 | Steve Huynh | anecdote | fOnUAAUXC1E 8:11 | A highly qualified candidate failed his whole loop for lack of preparation
+Referred, coming from a respected company, same level and same tech stack, he had taken a 6-month break. He clearly knew how to code, but had prepared nothing, which showed in every interview. At Amazon, every SDE must demonstrate that they can code.
+#1717 | Steve Huynh | method | fOnUAAUXC1E 8:43 | Maintain your interview skills with the forgetting curve
+Relearning costs far less than starting from zero: review every day, do a few random LeetCode exercises and a mock interview about once a month with friends who are job hunting. According to him, maintaining what you've learned costs 5 to 10% of the initial learning time.
+#1828 | Steve Huynh | figure | gZ2V5VtwrCw 27:45 | The best interviewers choose about 30% better, the worst do worse than chance
+Steve reports the words of a Bar Raiser who trained him: the best interviewers are better by about 30%, but still let through people they shouldn't and reject good ones. The worst do less well than a coin toss. According to Steve, neither Amazon, nor Google, nor Meta has solved the hiring problem.
+#1829 | Casey Muratori | opinion | gZ2V5VtwrCw 28:49 | An interview measures programming skill, not future productivity
+Muratori thinks he can always determine whether someone knows how to program, but no interview tells whether they will be productive at your company. You can see whether they were in the past, not whether they will stay so. He considers this second half possibly unsolvable.
+#1830 | Casey Muratori | method | gZ2V5VtwrCw 29:54 | The "drill down" interview: have the candidate teach their own code down to the implementation detail
+A method learned from Chris Hecker: discuss, pick a piece of the candidate's work from the resume yourself, go down to a literal implementation detail and ask them to teach it to you. A good programmer always manages it, a weak one doesn't, and Muratori says he has never seen it fail. It works better when the interviewer is from the same field and can steer toward what they know.
+#1831 | Casey Muratori | method | gZ2V5VtwrCw 29:54 | The interviewer chooses the topic to dig into, not the candidate
+Muratori reads the resume and then picks a past piece of work himself to go deeper into, so that the candidate cannot bring their prepared topic, while staying on something they really did.
+#1832 | Steve Huynh | opinion | gZ2V5VtwrCw 31:32 | LeetCode and interview system design don't resemble real work
+Coding questions (reversing a linked list, a binary tree) have nothing to do with daily work. Neither does the system design interview: you don't design the Twitter feed in 30 minutes with a stranger, that takes far more effort, detail and coordination.
+#1833 | Casey Muratori | method | gZ2V5VtwrCw 32:08 | During the drill down, the interviewer plays ignorant without setting traps
+He has the candidate teach him things he sometimes already knows: he isn't trying to mislead, but he feeds no answers and lets the candidate do the work. A candidate who is comfortable discussing technical matters with him is the condition for a good interview.
+#1834 | Casey Muratori | method | gZ2V5VtwrCw 32:41 | Ask about the candidate's work to put them on safe ground, then add constraints
+Starting from code the person wrote puts them at ease and gets them reasoning as they do at work, instead of testing them on an exercise they memorized or have never seen. If they don't understand their own code, that is already strong information. Then come the curveballs, for example: and what if it had to be done in 30 milliseconds, or without such and such component?
+#1835 | Casey Muratori | criterion | gZ2V5VtwrCw 32:41 | Not understanding code you wrote is a very strong signal
+A good programmer remembers how they did things, even 30 years later, with a few inaccuracies. If they don't understand their own code, Muratori concludes that they are probably not the right person. Exercises learned by heart, on the other hand, don't help him judge.
+#1836 | Casey Muratori | question | gZ2V5VtwrCw 36:29 | Drill down question: "Which part of this code did you write, and how was it structured?"
+After "tell me about code you wrote yourself," he follows up: which back end, which language, which part exactly, how the program was structured, then what type of request comes in and how the client object is obtained. He is trying to see whether the candidate can keep going down into the details indefinitely. The long version would walk through the whole system, for example locking tickets across several machines.
+#1837 | Steve Huynh | example | gZ2V5VtwrCw 37:03 | Example of Steve's answer on a ticketing system: two-step booking and seat fragmentation
+On a Ticketmaster clone in Java split into web services, he explains the big on-sales where traffic peaks at the opening and you can't sell a seat twice: a search locks the tickets ("encumber"), the customer has 15 minutes to pay, then the timer puts them back on sale. He adds the problem of unsellable isolated seats, close to malloc memory fragmentation, unsolved in general. The answer is good because it gives the constraints, the mechanism and a specific hard problem.
+#1838 | Casey Muratori | question | gZ2V5VtwrCw 38:09 | Dig down to the hard problem: "the tickets need to be locked across several machines"
+The full version of his interview walks through the whole system and pushes toward the difficulty, here locking seats with several servers, by following up again and again. If the candidate keeps answering in depth, they are clearly competent enough for the job; you see it very quickly.
+#1840 | Casey Muratori | criterion | gZ2V5VtwrCw 40:55 | The drill down works better between people from the same field
+An interviewer from the field knows the typical difficulties and can steer the discussion to check that the candidate knows them. Outside the field, as for him facing a ticketing system, he follows what seems interesting and it still works, less well. In practice you generally hire in your own discipline.
+#1918 | Steve Huynh | criterion | hOYzvUQKq8s 8:54 | A diagram made of AWS icons connected by lines is not a system design
+Steve says that one of his annoyances with SDE 1s and 2s was getting, as a "system design," AWS building blocks assembled like Legos. What he expects is the design itself, not an assembly of services.
+#1964 | Arjay McCandless | advice | hOYzvUQKq8s 1:18:00 | Expose yourself to paradigms missing from your daily work for system design
+At Amazon, everything he did was CRUD with API Gateway, Lambda and DynamoDB, without ever touching Kafka and rarely SQS. He also recommends LeetCode and Hello Interview to go in depth.
+#1980 | Num | advice | hQPrILnHlpQ 4:25 | Do real interviews rather than grinding through LeetCode alone
+Instead of aiming for a number of problems solved in isolation, do real interviews. There you learn to manage stress, pick up the interviewer's hints and explain your reasoning; interviewing is a skill you can only master by practicing it.
+#2203 | Steve Huynh | criterion | l7JHKa_Qocw 1:04 | You can get an offer with big hints, and be rejected while knowing the optimal answers
+He conducted nearly a thousand technical interviews at Amazon. Each question (coding, system design for the more senior, behavioral) has a surface level and a "question behind the question," which is what is actually being evaluated.
+#2204 | Steve Huynh | criterion | l7JHKa_Qocw 2:10 | Coding: the real question is "is this person a good problem solver?"
+An optimal solution produced in 3 minutes in silence only shows overtraining. It's better to reason out loud, from brute force (sort, n log n) to a linear hash table and then a running calculation without linear memory, even when you know the answer. This lets you succeed without knowing the answer at the start.
+#2205 | Steve Huynh | method | l7JHKa_Qocw 3:16 | Prepare for coding: concepts and patterns rather than blind LeetCode
+Master the fundamental concepts and recognize the patterns. During the interview, thinking out loud, saying what you know and welcoming hints lets you synthesize the solution on the spot.
+#2208 | Steve Huynh | method | l7JHKa_Qocw 6:37 | Expose yourself to stress in stages before the real interview
+First film yourself alone and force yourself to watch the video, then mock interviews with friends or coworkers, then paid mocks. The nervousness never goes away, but you shouldn't be discovering it on the day of the interview.
+#2211 | Steve Huynh | criterion | l7JHKa_Qocw 12:10 | System design: "could this person contribute to our design?"
+"Design Amazon" or Prime Video makes no sense as real design work: systems evolve over years and there is no right answer. What is evaluated is the quality of a conversation: active listening, critical thinking, contribution.
+#2212 | Steve Huynh | method | l7JHKa_Qocw 12:44 | How a system design interview unfolds
+1) Clarify the need and gather functional and non-functional requirements, without which the interviewer concludes that you build without thinking about the problem. 2) Define the main entities and sensible APIs. 3) Propose a high-level architecture that holds up. 4) Follow the interviewer into the deep dives (scaling, tricky case, extensibility).
+#2213 | Steve Huynh | question | l7JHKa_Qocw 14:25 | Design Ticketmaster: how do you guarantee seats side by side?
+After entities (customer, ticket, event), search and transaction, he dug into a tricky point: four tickets bought for a concert with assigned seating must be adjacent, how do you model that? He wasn't looking for Amazon's solution (he ran its ticketing offering) but a useful discussion. The worst candidates steered toward a prepared topic or looked for a trap.
+#2217 | Steve Huynh | advice | l7JHKa_Qocw 17:42 | Always think out loud, in all three types of interviews
+It maximizes the chance of getting a decisive little hint in coding, allows a real conversation in system design even on unfamiliar ground, and shows your reasoning in behavioral. Add it explicitly to your preparation.
+#2323 | John | anecdote | oNxRxSE_eog 22:04 | Jumping in without preparation cost John dearly
+John did 12 to 15 interviews in almost a year. Sure he would quickly find a job again, he started right away, including Amazon first, where he got "crucified": too little prepared in system design and class design (the Amazon locker). He couldn't get over that failure, even on the management questions where he thought he was strong.
+#2324 | John | anecdote | oNxRxSE_eog 24:15 | How John filled his technical gaps
+At Anduril, a class design interview (write a class that transfers a file to the cloud) revealed a weakness. He got help from a peer at Netflix who coaches, then turned to AI engineering (ByteByteGo's AI engineering track, MLOps communities) and started coding and building, which gave him more confidence than LeetCode. He now works with a young startup.
+#2327 | Steve Huynh | criterion | oNxRxSE_eog 26:28 | Teaching the interviewer something makes an interview exceptional
+What takes you from good to exceptional is teaching the interviewer something about a subject they know well. Example: a system development engineer candidate answered all the coding questions and then taught Steve a lot about systems, and was hired. Same thing for the YouTube manager position Steve is hiring for; it's easy and not very telling if the recruiter doesn't know the field (sales for Steve).
+#2328 | Steve Huynh | method | oNxRxSE_eog 28:06 | Prepare a sharp technical question for "Do you have any questions?"
+Find a post or a video from the company related to the targeted organization, say you found it interesting, then ask the most technical person on the panel about a specific aspect, glossed over or sensitive. This signals bias for action, technical understanding and the ability to formulate an impressive question.
+#2675 | Steve Huynh (name inferred) | advice | v84Hqh6y1Zs 0:00 (clip from oNxRxSE_eog) | Teaching the interviewer something makes an interview exceptional
+A candidate for a systems engineer position had answered all the coding questions, then taught the interviewer many things about systems: he was hired and advanced very quickly. Turning a good interview into an exceptional one consists of teaching the interviewer something about a subject they nevertheless know well.
+#2742 | Steve Huynh (name inferred) | opinion | vjMJjIzowpI 0:00 (clip from LLUldqkvS6g) | Faced with AI cheating: back to the whiteboard or AI allowed with a higher bar
+Cheating with GPT has become widespread, including in coding interviews. Two possible responses: bring candidates back on site in front of a whiteboard, or explicitly allow AI and sharply raise the requirements.
+#2758 | Steve Huynh | advice | wc9gBBybgLw 5:30 | Don't let your interview skills get rusty, by conducting interviews
+Steve has done 850 technical interviews at Amazon, trained thousands of engineers and is a bar raiser. An interview costs about 2 h to 2 h 30 (questions, interview, write-up, debrief), but it's leverage because it maintains other rare skills.
+#2762 | Steve Huynh | advice | wc9gBBybgLw 9:18 | Conducting interviews doesn't prepare you to take them
+It helps a bit (listening), but not preparing means watching yourself fail live. Once you're comfortable, doing interviews periodically is enough; more than 100 a year, like Steve some years, becomes a burden and is no longer leverage.
+#2763 | Steve Huynh | anecdote | wc9gBBybgLw 9:51 | Steve failed an internal interview for lack of preparation
+Ten years ago, as a very self-confident senior developer and freshly minted bar raiser, he wanted to change teams and didn't prepare for his interview with a senior principal, who has since become a distinguished engineer. He failed badly and knew it during the interview.

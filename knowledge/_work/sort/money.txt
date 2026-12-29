@@ -1,0 +1,132 @@
+#71 | Steve Huynh | figure | 1QF-3dchcL8 0:33 | Household gross income in 2021: $1,030,401
+Steve, an L7 principal engineer at Amazon, publishes his joint tax return with his wife for 2021: $1,030,401 in adjusted gross income. He does it because advice about income stays general while precise numbers are the most useful, and he points out that this income is not guaranteed.
+#73 | Steve Huynh | figure | 1QF-3dchcL8 3:18 | Non-salary income 2021: $355,139, mostly crypto
+He wants to grow the share of income that doesn't require trading time for money. In 2021: about $331,107 from crypto (invested since 2015, mostly Bitcoin and Ethereum), 5,837 in dividends, 18,155 in capital gains. His YouTube channel brought in only $289 in 2021 and remains heavily in the red, especially in hours.
+#75 | Steve Huynh | advice | 1QF-3dchcL8 6:35 | Invest for the long term and don't sell everything in turmoil
+Aim for a return over years, not over the current year; time spent in the market beats timing it. Having a bit more cash is acceptable, but don't liquidate everything, especially if there's a penalty. He sold his long-term investments in 2007-2008, which will cost him more than a million in retirement.
+#76 | Steve Huynh | advice | 1QF-3dchcL8 7:08 | A boom year shouldn't greatly inflate your lifestyle
+After an exceptional income year, don't raise your standard of living much: a boat bought last year would hurt a lot with this year's losses, and would remain a money pit.
+#77 | Steve Huynh | advice | 1QF-3dchcL8 7:42 | Align finances with your partner before committing
+Without his wife ($139,728 in 2021, senior and then at a startup after a pay cut), they wouldn't have passed a million. Single people should check financial alignment before a long-term commitment like marriage, just like religion or children; a divorce can cost more than half.
+#81 | Steve Huynh | advice | 1QF-3dchcL8 11:35 | Beware of the hedonic treadmill
+You quickly get used to better things and expand your lifestyle: do it slowly. A reasonable house and car, the high-end version for a few hobbies but not for everything. Halving or doubling his income would barely change his life.
+#82 | Steve Huynh | method | 1QF-3dchcL8 12:09 | Everything beyond living expenses is saved and invested
+Pay expenses, then invest the rest to retire earlier; the investment can be in yourself or in your partner (education), real estate, crypto, stocks or safe investments. Earning more shortens the career, earning less lengthens it, without changing daily life.
+#83 | Steve Huynh | opinion | 1QF-3dchcL8 13:13 | Don't wear yourself out optimizing taxes or geography
+He paid $322,474 in taxes in Texas (effective rate around 36.1%) for a net of 707,927. He doesn't move to reduce them: elsewhere, he would look for a remote job with a West Coast salary, otherwise maximize his earnings, save and invest.
+#165 | Steve Huynh | figure | 3gk93625r-o 0:33 | Steve: $528,000 in 2023 at Amazon, and $732,000 expected in 2024
+Total compensation stated as a Principal Engineer for his last full year (2023), and the amount he would have received in 2024 at the current stock price if he hadn't resigned that year. Later in the video he gives a slightly different total for 2023 (about $539,000 according to the subtitles).
+#172 | Steve Huynh | method | 3gk93625r-o 9:59 | Pay yourself first and aim for 25 times your expenses (FIRE movement)
+Wealth is what you save, not what you earn. The first part of the paycheck goes to savings and investment, then the bills, and the rest is free. The 4% rule: with 25 times your annual expenses, you can withdraw 4% a year with near certainty of not running out of money, and therefore be able to quit your job.
+#173 | Steve Huynh | anecdote | 3gk93625r-o 10:32 | Steve sold his stock for index funds and considers it was the right decision
+He sold most of his Amazon stock over the years to invest it elsewhere, notably in index funds, and maxed out his retirement accounts. Keeping it would have been worth much more today, but nobody had a crystal ball at the time of deciding.
+#177 | Steve Huynh | advice | 3gk93625r-o 16:06 | Choose a life partner aligned with your financial values
+It matters to Steve that his wife, an engineer and then a manager, isn't a big spender and agrees to save and pay themselves first. They treat themselves, such as with an expensive wedding, because they had the money; the first-class honeymoon was paid for almost entirely with points and miles.
+#180 | Steve Huynh | advice | 3gk93625r-o 21:08 | Automate savings and bills, and stop looking at your paycheck
+His salary increased tenfold without him feeling rich, which he considers a good thing. After about five years, money went automatically to retirement and investments and the bills were on autopay; he could freely spend what was left in the account, never an impressive amount.
+#268 | Stefan Mai | anecdote | 58mpmDJkFI8 1:08:26 | Getting out of debt with a strict budget
+Coming out of school, with his wife and a lot of debt, he wanted a budget and a plan; fear of debt pushed him into extreme frugality for years.
+#269 | Stefan Mai | anecdote | 58mpmDJkFI8 1:09:32 | The FIRE movement taught him budgeting
+In debt coming out of school, he ate rice and beans for years and discovered Mr. Money Mustache. What he takes from it is respect for the dollar and awareness of trade-offs, including career ones.
+#270 | Stefan Mai | anecdote | 58mpmDJkFI8 1:10:39 | His stinginess cost him on the human side
+He split bills aggressively and regrets having treated his friends so rarely. Unlearning those reflexes took years.
+#271 | Stefan Mai | opinion | 58mpmDJkFI8 1:10:39 | Do FIRE for a while, then relax
+Accumulating too much does damage: security that is partly illusory, stinginess (splitting bills to the cent), hard to unlearn. His take: practice it for a limited time and then do a "detox".
+#272 | Steve Huynh | opinion | 58mpmDJkFI8 1:12:51 | Give to your children when they need it, not as an inheritance
+Rather than a large inheritance received around their mid-fifties, give between about 25 and 35, when they can get established and buy a house. Steve says he was recently converted to the idea of Bill Perkins's "Die with Zero", without going on a spending spree.
+#273 | Steve Huynh | anecdote | 58mpmDJkFI8 1:13:58 | Income as a "financial pacifier" even after financial independence
+Steve recounts that Ethan Evans, a former Amazon VP who has earned the last dollar he needs, takes on the burden of a coaching business because the flow of money reassures him, even though time to ski or be with family is limited.
+#274 | Stefan Mai | opinion | 58mpmDJkFI8 1:15:06 | Over-optimizing money creates quirks
+Calculating the efficiency of every donation too much (as in effective altruism) ends up forbidding you from giving to a friend. You need a balance, and engineers are particularly prone to over-optimization.
+#275 | Stefan Mai | anecdote | 58mpmDJkFI8 1:16:44 | Beyond a certain net worth, a bit more changes nothing
+A friend who cofounded Cloudera told him that doubling his net worth wouldn't change his life, he would have to triple it or more. This calls into question the reason for continuing to chase money.
+#396 | Steve Huynh | method | AIs9mQaerZE 3:22 | Look for asymmetric risks
+Aim for situations where you have little to lose and a large, uncapped gain. Example: Golden Gate Capital paid 2.1 billion for Red Lobster and then sold the real estate for 1.5 billion two months later (which afterwards weighed the chain down with rent). At Amazon, excellent work earned at best a pat on the back, about a 5% raise and some stock.
+#401 | Steve Huynh | opinion | AIs9mQaerZE 11:02 | Money rich but time poor is still being poor
+Through the parable of the Brazilian fisherman who already has the life the businessman promises him after years of effort: experiences have an expiration date. Once housing, food and needs are covered, stop trading time for more things.
+#438 | Dave Anderson | advice | AJq-bo9tSCs 45:21 | Save at least 50% of your net salary from the start
+Seeing new grads looking for ways to spend their money, he told them not to get on the hedonic treadmill. Saving 50% on a tech salary, you can retire in about 16 or 17 years, less if you keep your standard of living as income rises. He saved 85% and retired at 42.
+#439 | Dave Anderson | example | AJq-bo9tSCs 46:26 | The small sacrifices of a 50% savings rate go unnoticed
+Concretely: a cheaper apartment than your coworkers, a new computer bought a month later. He recommends that everyone starting out aim for this rate, extreme but doable.
+#480 | Philip Su | method | BgE6yfblex0 49:11 | Sell your RSUs if you wouldn't buy the stock back with your own money
+Test: would you take $10,000 out of your savings to buy this stock today? If not, don't keep $10,000 in the stock; it's not house money. You can keep only part of it, up to what you would actually buy. He says this principle has cost him millions but sticks to it because of unrealized risk: surviving Russian roulette doesn't prove it was a good idea.
+#481 | Steve Huynh | opinion | BgE6yfblex0 50:20 | Sell only part of the stock to keep some upside
+Steve objects that there is an asymmetry: by selling only 50 or 75%, you still benefit from a rise with limited risk. Philip Su accepts, on the condition that the part kept is a sum you would have taken out of your bank to buy it.
+#482 | Philip Su | advice | BgE6yfblex0 52:32 | Take your own psychology into account in financial choices
+He paid off his house despite a 3% 30-year loan, a choice he acknowledges is irrational. Likewise, someone who would suffer enormously from missing a surge can keep their stock, provided they also consider the case where it doesn't work out.
+#483 | Philip Su | anecdote | BgE6yfblex0 53:36 | Most company bets fail: protect yourself from survivorship bias
+His brother worked about 27 years in Silicon Valley, at seven startups, none of which succeeded. People readily picture themselves among the first at Uber, never among those at pets.com. So you need to limit your risk.
+#583 | Steve Huynh | advice | E0SfGdeVzQE 8:55 | Pay yourself first and let compound interest work
+Even at 30, there are still more than 30 years of returns before retirement. First save a little, then pay the bills, the rest being discretionary.
+#584 | Steve Huynh | advice | E0SfGdeVzQE 9:30 | Spend on experiences rather than things
+Apart from the house and the car, he no longer has anything he bought in his thirties. Experiences pay "memory dividends"; things end up in the trash.
+#710 | Philip Su | figure | HLxA1Gh-x3g 51:04 | Our appetites absorb productivity gains
+Keynes predicted a 15-hour work week around the 1980s; productivity followed his estimates, but white-collar workers work more than back then. In 1950, the median new house in the United States was 950 square feet, about a third of one built recently, for households more than twice as large.
+#753 | Steve Huynh | figure | I9NMbBJbeOo 0:00 | His income as a Principal Engineer at Amazon in 2021
+Steve reports $1,030,401 in income in 2021. His wage was $535,533, including 160,000 in base and 375,533 in RSUs; his wife earned $139,728. He made $355,139 in investment income, mostly cryptocurrency gains, and only $289.48 on YouTube.
+#1019 | Steve Huynh | anecdote | Q9yTbdsL1aI 1:39 | He left more than $250,000 behind by leaving 10 weeks before a stock vest
+After 18 years at Amazon, the urgency to get away (on-call, reviews, meetings) and to seize his channel's momentum made him resign in March 2024 without waiting for the vest. He considers that 10 weeks were nothing and that this immediate need to leave was burnout talking.
+#1171 | David Markley | example | RhGbvprFzGw 1:10:14 | Wanting a boat: check whether it's for yourself or for the neighbors
+In Virginia, seeing boats and jet skis at his neighbors' places, David started wanting them and then asked himself why. If you love fishing, great; if it's to look like you've made it, comparison steals the joy.
+#1272 | Steve Huynh | advice | TRgJT5gHXxo 7:07 | I for investment: buy back time with money for your project.
+Pay for a laundry service, meal kits or occasional cleaning, without going overboard. If the freed-up time goes to games or scrolling, it's a luxury; if it goes to the project, it's an investment. Time is the scarcest resource: about 4000 weeks in a lifetime.
+#1273 | Steve Huynh | anecdote | TRgJT5gHXxo 7:39 | Raised to do everything himself, he had to learn to trade money for time.
+The child of immigrants who arrived in the United States with nothing, he saw his parents trade time for money: laundry, cleaning, cooking done at home. A scarcity mindset can hold you back; he turned it into frugality with his time, and paying makes him more focused.
+#1317 | Steve Huynh | anecdote | VIUI6TyKpc0 0:00 | Having stopped saving after a loss in 2008 will cost him nearly 3 million
+Steve invested $4,500 for retirement and immediately lost 2,000 of it during the Great Recession. He concluded that investing was a scam, stopped for years and missed one of the biggest bull markets. He estimates the shortfall at retirement at nearly 3 million dollars.
+#1318 | Steve Huynh | anecdote | VIUI6TyKpc0 2:42 | As a young engineer at Amazon, he lived paycheck to paycheck
+Around 2006, with $75,000 and a $10,000 signing bonus, he bought a new car, got an apartment in a trendy neighborhood, a PC, an Apple laptop, golf clubs, etc. No debt, but nothing remains of that income. The good times came from his attitude and openness, not from purchases.
+#1319 | Steve Huynh | method | VIUI6TyKpc0 3:47 | Pay yourself first, automatically, and in the right order
+When the paycheck arrives, first set aside a percentage, then pay the bills, then spend the rest. Automating it reduces the cognitive load. Saving last exposes you to the hedonic treadmill: you get used to luxury, your lifestyle inflates without limit and eats the savings.
+#1320 | Steve Huynh | figure | VIUI6TyKpc0 5:25 | Save at least 25% of gross salary (example of an SDE1)
+For an Amazon SDE1 at around $150,000 ($12,500 gross per month, about $9,000 net in Washington State), he suggests saving at least 25% of gross. With expenses under $3,000 per month, nearly $3,000 is left free, which can also be saved to approach a 50% savings rate. The percentage-based reasoning applies to other incomes.
+#1321 | Steve Huynh | advice | VIUI6TyKpc0 6:29 | Learn to read financial statements by building your own
+Net worth, projections versus actuals, income statement, cash flow and balance sheet: everyone should know how to read them, because they tell the health of a company, the one that employs you or the one you invest in. Building them for your personal finances is the best way to learn. The passage accompanies the sponsorship of a HubSpot template.
+#1322 | Steve Huynh | advice | VIUI6TyKpc0 7:04 | Time in the market beats trying to time the market
+Calculated with a 9% annual return not adjusted for inflation and retirement at 66, his period of not investing costs 2.75 million, and more than 3 million with the missed bull market. Buying and selling at the optimal moment is nearly impossible.
+#1323 | Steve Huynh | figure | VIUI6TyKpc0 8:08 | $36,000 saved the first year becomes about $750,000 at 66
+At a 7% inflation-adjusted return, $1,000 invested at 21 is worth $21,000 after 45 years, and $36,000 about $750,000 in constant dollars. Young people have time on their side: even small sums snowball thanks to compound interest.
+#1324 | Steve Huynh | method | VIUI6TyKpc0 9:15 | His plan: max out 401k and IRA, then a brokerage account in funds, all automatic
+He maxes out the 401k (about $22,500 that year), the IRA via a "backdoor" Roth (one step to do per year), and puts the rest in a brokerage account, automatically invested in funds following a three-fund portfolio. Anyone who doesn't want to rebalance can take a target retirement date fund. US context.
+#1325 | Steve Huynh | advice | VIUI6TyKpc0 9:48 | Speculative bets are allowed, with only a small share
+You can set aside a small percentage for individual stocks or emerging technologies without touching the bulk of your savings. A crypto bet of a few thousand dollars in 2015 earned him an enormous amount, but other investments fell to zero, with no consequence for his retirement.
+#1326 | Steve Huynh | advice | VIUI6TyKpc0 10:21 | Even if you prefer real estate, take the 401k match
+Anyone aiming for another investment should at minimum have a 401k to get the employer match, then put the surplus toward a real estate down payment or paying off debt. An indirect Roth IRA lets you withdraw your contributions without penalty.
+#1327 | Steve Huynh | figure | VIUI6TyKpc0 10:53 | Financial independence: about 25 times your annual expenses (4% rule)
+By withdrawing 4% of your savings per year, the money outlives us; so you need 25 times your annual expenses. For $80,000 in expenses, the target is 2 million, reachable fairly quickly if you start young. The transcript says "25%" but the example shows that it is 25 times.
+#1328 | Steve Huynh | anecdote | VIUI6TyKpc0 11:26 | He swung into excessive saving and became unbearable to be around
+To make up for lost time, he stopped going to restaurants and cut all luxuries and calculated the future cost of every expense. At social gatherings, he inflicted tax optimization details on people, and this obsession damaged his relationships.
+#1408 | Sundas Khalid | opinion | XvtuW0UN4aA 15:00 | Push hard during your peak to retire early
+She considers the trade worth it because she is at her peak in content and at work. She wants to earn enough to no longer work at 45 or 50, weary after ten years in corporate.
+#1554 | Ethan Evans | advice | aTshQwxKk4Q 28:14 | Have an exit plan before you need it
+Sooner or later you end up with a bad boss. Without a good network or savings, the situation is much worse; with them you can say that this isn't the place for you (28:49).
+#1696 | Christophe Bisciglia | example | efC1_kSIGhA 38:10 | Sell part of your stock when liquidity comes up
+During a private equity round at about 4 billion, higher than the later IPO, he sold 25% of his stock. He thus had real money and made decisions without stress.
+#1697 | Christophe Bisciglia | method | efC1_kSIGhA 39:16 | Define your criteria before investing a large sum
+After selling 25% of his stock, he set criteria: a lasting family asset, a creative outlet, a semi-permanent community without being tied to one place, and a good long-term investment. He then evaluated a property in Hawaii criterion by criterion.
+#1699 | Christophe Bisciglia | anecdote | efC1_kSIGhA 44:45 | Angel investing cost him dearly; he prefers being an investor in funds
+His direct investments didn't work out and he considers himself lucky to have been able to afford those losses. Being a limited partner in venture capital funds lets him stay close to tech.
+#1705 | Christophe Bisciglia | figure | efC1_kSIGhA 51:54 | The employee path is the lowest risk: 72 million had he stayed at Google
+He had exercised $30,000 of options with his credit cards; had he stayed 20 years without selling, he estimates he would have about 72 million, more than what he has earned. Aiming for the top as a very senior individual contributor or VP for 15 years settles the money question; he acknowledges that his Google case was unique.
+#1761 | Chris Brown | advice | frqiUkjxAOE 58:15 | A bit of planning, especially financial, pays off a lot
+To his younger self and to those who don't plan naturally: a bit of career and financial planning goes a long way. In tech salaries are good and it's easy to set money aside and let compound interest work. He suggests possibly a real financial advisor.
+#2094 | Steve Huynh | advice | jvxvPGz0RA4 8:50 | Pay for legroom and the seat, and spend on experiences now
+On a long domestic flight, legroom is enough; internationally, a lie-flat seat gives you back a day of travel. Inspired by Die with Zero, in his mid-forties he is working through his bucket list rather than postponing.
+#2095 | Steve Huynh | method | jvxvPGz0RA4 9:58 | Travel with card points and help from AI
+Put personal and business expenses on cards, take advantage of sign-up bonuses and keep the points for long flights in lie-flat seats. A trip to Asia for four, about $45,000 at full fare, cost him about $10,000 with first-class flights.
+#2097 | Steve Huynh | anecdote | jvxvPGz0RA4 12:09 | He stopped investing after the crash, then overcorrected toward FIRE
+At Amazon, $5,000 put into an IRA melted away during the financial crisis; he stopped saving for retirement for a few years and missed the start of one of the biggest bull markets. He then swung toward FIRE, cutting to the bone, without enjoying life.
+#2098 | Steve Huynh | advice | jvxvPGz0RA4 13:49 | Choose one or two passions with no spending cap, a normal budget for the rest
+Counterexample: the blogger Mr. Money Mustache, a multimillionaire, refusing his children a few Magic cards. Spend without a reasonable limit on one or two things (for him watches and photography), not on everything, otherwise you fall into the hedonic treadmill.
+#2099 | Steve Huynh | opinion | jvxvPGz0RA4 16:01 | Save while young, but think about when you'll spend your last dollar
+It's reasonable to save a lot while young. He calls himself "barista FIRE": his channel and his coaching cover expenses, his savings stay untouched for 20 years from now, and he can enjoy now. Don't end your life with money and no good memories.
+#2111 | Dave Anderson (name inferred) | opinion | kTEAJ7tCVS0 0:40 (clip from AJq-bo9tSCs) | Watch interest rates to anticipate hiring
+The market is driven by finance: with very low Fed rates, hiring was strong, and the rate increases triggered layoffs. The person expects hiring to return when rates come down.
+#2617 | Christophe Bisciglia (name inferred) | anecdote | tGF72CPhJOM 0:00 (clip from efC1_kSIGhA) | $30,000 of Google options worth about 72 million
+The guest bought $30,000 of Google options in its early days. Had he never sold and stayed there 20 years, he thinks it would be worth about 72 million dollars.
+#2628 | Steve Huynh | anecdote | uX719LQBLXw 1:07 | Mistake 3: liquidating everything after the 2008 crash
+His retirement account opened in 2007 lost a few thousand dollars; scared, he liquidated it with a big penalty and saved almost nothing for five or six years, apart from the 401k match. Shortfall: about $300,000 to date and a million in retirement. Since 2012, he has maxed out both his retirement accounts.
+#2629 | Steve Huynh | advice | uX719LQBLXw 2:12 | Pay yourself first and invest, in whatever form you want
+Time in the market is far better than timing. Index funds, cryptocurrency, real estate, a side project or a useful skill: the main thing is to invest, to have more options later. 55 comes fast. His daughter's college plan went down from 10,000 to $8,500 and he isn't selling.
+#2677 | Colin Lernout | anecdote | v87stFQMFNY 1:38 | Pay has nothing to do with performance
+At Udacity, Colin Lernout discovered that the lowest performer on his team was earning about $120,000 a year more than the best one. That is what pushed him to study compensation and negotiation, at a time when Levels.fyi didn't exist yet.

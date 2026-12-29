@@ -1,0 +1,300 @@
+#137 | Drew | example | 2_HxguGi3Ek 32:59 | Result of Drew's investigation: badly tuned default parameters, once fixed, gave a 20x gain and a publication.
+A query with no data in a new country received generic results that were poorly re-ranked by a super ranking step. He read a paper on KL divergence to transfer a signal from an existing distribution, then tuned the default parameters: about 20 times more problems solved, including unreported ones, a method reused in other countries.
+#145 | Steve Huynh | opinion | 2_HxguGi3Ek 43:19 | A well-defined problem is 80% solved.
+Once you have gone from unknown unknowns to known unknowns (here an undocumented behavior when an empty set is returned), you can ask the company's community of experts how to solve it. In an interview story, it is a valid path: finding the cause without knowing how to fix it, then rallying the right people.
+#160 | Steve Huynh | opinion | 2_HxguGi3Ek 1:03:47 | Estimates converge in software development, not in research.
+In development, with practice, the gap between estimate and actual narrows. In research, you never know when the next breakthrough will come. Explaining this difference can shed light on why estimation is hard for someone coming from science.
+#198 | Guest (name unknown) | opinion | 4mq9Atkh_h8 0:00 (clip from hOYzvUQKq8s) | Distributed systems remain very hard
+Availability and distributed systems are complex: quantities of data to transfer, network, machines that must behave the same way. That is why the few distributed systems engineers are very well paid.
+#200 | Guest (name unknown) | opinion | 4mq9Atkh_h8 1:06 (clip from hOYzvUQKq8s) | GitHub's outages come from multiplied traffic, not necessarily from sloppy code
+Faced with an order of magnitude change, the teams are working to 10x their capacity with sometimes limited compute resources. The guest thinks GitHub will survive, but that competitors will emerge.
+#282 | Steve Huynh | example | 5s5e-CVfKDw 2:44 | An Excel macro rather than a new system
+At Prime Video, the engineers wanted ever more complex validation systems, but the operations teams preferred the Excel macros written for them, with a near-zero development cost.
+#284 | Steve Huynh | anecdote | 5s5e-CVfKDw 3:50 | He automated a check that was already useless
+New to the team, Steve spent a few days automating the consultation of a dashboard required by a procedure, before discovering that this dashboard was already monitored: the procedure predated that and had not been removed.
+#300 | Steve Huynh | anecdote | 67SDQQipZJc 9:50 | During the Great Recession, Steve bet on quality and operations
+He wrote clean, tested code, brought down his team's tickets, joined serious incidents even when not on call and found the root causes of recurring problems. His pleasure: shipping code that keeps tickets from appearing.
+#361 | Steve Huynh | opinion | 7jKH8ROESz0 1:40 | AI has multiplied the writing of code, not its verification or its operation
+At Meta code changes increased by 220% in one year and major incidents by 40%. When a change was shipped every one or two weeks, everything could be verified; now each change has to be confirmed as doing what was intended without breaking something else.
+#365 | Steve Huynh | anecdote | 7jKH8ROESz0 5:37 | Changing five things at once: the outage disappears and nobody knows why
+On call at Amazon, the juniors would try five things at once, and the person paged next would start over. Same flaw today when you paste errors into an AI and accept a batch of changes.
+#370 | Steve Huynh | advice | 7jKH8ROESz0 10:00 | Learn the house style: your change should blend in with the others
+Just as a law firm has its way of writing, a team has its steps, its way of testing and deploying. Code that passes the tests but skips these steps is sent back, and the team blames the misunderstanding on you. AI adapts poorly to these habits.
+#373 | Steve Huynh | advice | 7jKH8ROESz0 12:11 | Choosing projects is the most critical part of the job
+One excellent big project beats 25 projects of which 10 are false starts, 10 have no real problem and 5 are of no interest. AI makes starting cheap, but solving the wrong problem is worse than doing nothing.
+#375 | Steve Huynh | method | 7jKH8ROESz0 13:20 | Ask "should we build it?" then match the effort to the blast radius
+Ask yourself whether you should build, continue or pivot, then what happens if it goes wrong. A script that pulls your own contributions can be hacked together; changing a public API (a one-way door) requires bringing the stakeholders together and having a human make the call.
+#398 | Steve Huynh | anecdote | AIs9mQaerZE 7:43 | Jawbone: betting the whole company on a one-way door
+Valued at 4 billion thanks to Bluetooth headsets and speakers, Jawbone bet everything on connected wristbands: lack of testing, a 100 million recall, weak quality and margins, then the Apple Watch. Amazon instead makes many small bets, lets the failures die and doubles down on the successes.
+#419 | Steve Huynh | example | AJq-bo9tSCs 18:48 | Don't over-engineer an internal tool
+Example of what not to do: an admin tool to restart your servers with 17 layers of tests, a nice interface and a deployment in three regions, when a script on your machine would have been enough in 10 minutes. Treating everything at a global level yields diminishing returns and wastes money.
+#421 | Dave Anderson | opinion | AJq-bo9tSCs 21:34 | Teams rarely fail because of badly written code
+When there is a code problem, it most often comes from a bad design or bad requirements. The manager must understand the plan and the designs, not write the code. In 12 years, he looked at only one of his teams' code reviews, interns aside, and it was as a joke.
+#467 | Philip Su | opinion | BgE6yfblex0 34:16 | Working as two or three is better than a vibe-coding one-man show
+Having a coworker lets you debate an idea and handle an urgent hotfix with more than one person. He predicts that after a few months alone, you realize the value of being at least two or three.
+#505 | Demetri Spanos | method | DF5M5CJi9sM 9:54 | Understand at least one level below the one you work at
+Intuition about a system's behavior comes from an understanding located at least one level below the one you work at. In Python, that means knowing the behavior of the interpreter, the built-in data structures, the memory consumption of a dict versus a list. This intuition is mostly useful where the effect of a choice (rewriting in Go or Rust) is impossible to measure strictly.
+#507 | Demetri Spanos | opinion | DF5M5CJi9sM 12:07 | Whether or not to read AI code depends on personality and type of work
+He reads the code: in mathematical computation and in AI internals, a wrong minus sign or an integer instead of a float do not show up in the outputs. Among his clients, some generate 10,000 lines and read everything, a bit more slowly but much faster than by writing, while some very good friends settle for testing. In his view, it is more a matter of personality and nature of the work than of management policy.
+#508 | Demetri Spanos | method | DF5M5CJi9sM 14:20 | Keep a mental model of the project with its control "knobs"
+The bad case: AI generated 100,000 lines and you do not know the subsystems, the database schema or whether microservices exist. The good case: you can say which components the latency comes from, how to act on it, and in which module to factor things to differentiate two styles. As the person responsible, ask yourself what levers you have to improve, control and adapt the system; this ties in with Mitchell Hashimoto's whiteboard test, cited by Steve.
+#509 | Demetri Spanos | criterion | DF5M5CJi9sM 14:52 | The proof that you understand a system: knowing how to aim your changes
+If you put a system on a whiteboard, it is to explain it to someone who wants to change it. The key is an understanding detailed enough to direct the modifications, rather than begging the LLM. He thinks that knowing where the internal decisions were made will remain valuable.
+#542 | Steve Huynh | question | DF5M5CJi9sM 1:02:56 | Will AI make possible a complex system with no tech debt at all?
+Steve cites Steve Yegge, who has been working on a game for 20 years and now sees, thanks to agents, how to empty a backlog that he used to triage according to what he would do before dying. He asks Demetri whether zero defects and zero debt becomes possible; Demetri answers that he is skeptical.
+#545 | Demetri Spanos | method | DF5M5CJi9sM 1:08:55 | Use AI to prototype the projects just below the line
+After committing to the 10 priorities, prototype projects 11, 12 and 13 to see whether it changes the decision. AI moves each stage up a notch: a coffee chat becomes a clickable draft, the draft a prototype, the prototype a pillar with side features. This pushes back how far down the list you capture value with the same people.
+#551 | Demetri Spanos | method | DF5M5CJi9sM 1:17:54 | Isolate AI in the pipeline and keep the rest in deterministic code
+Chain small isolated LLM computations, then process them with ordinary code (an approach Jev pushes further with structured data). This way you locate where quirks can occur and where quality control is needed; the rest is classic software engineering.
+#552 | Steve Huynh | opinion | DF5M5CJi9sM 1:19:00 | Don't burn a big model on a task that simple computation or a classifier does
+Every prompt consumes a non-negligible amount of electricity, perhaps from a polluting source: asking an LLM 2 + 2 is the wrong way. Steve likes the idea of a classifier with predetermined decisions that returns a distribution and does not blow up the scope.
+#554 | Demetri Spanos | opinion | DF5M5CJi9sM 1:20:06 | Plugging an LLM with no structure into customers is a mistake
+Handling free-form customer messages with a general-purpose LLM invites problems, even if it is very easy to plug in. Steve and he cite the necessary guardrails, prompt injection, security flaws, customers who get the customer service bot to write code and a bad user experience.
+#687 | Steve Huynh | opinion | HLxA1Gh-x3g 22:48 | Critical infrastructure is not something you "vibe code" without review
+Non-technical people can produce applications, just as YouTube opened video to everyone, but the studios have not disappeared. For the core of a service like S3 or Azure, which runs the internet, coding by instinct without reviewing would make no sense.
+#688 | Philip Su | opinion | HLxA1Gh-x3g 23:20 | Code review bots now find what humans miss
+About two and a half years ago at OpenAI, the review bots were noisy and full of false positives. Today one or two bots on GitHub flag a lot of things that a human reviewer had not thought of. Once that quality threshold is crossed, the norm flips.
+#770 | Steve Huynh | method | IwFYaDuiqsk 11:12 | A poison pill order could have been stopped in five places
+Input validation (front and back) and quantity limits; a dead letter queue for messages that fail too often; memory limits and circuit breakers with automatic restart; a real test environment; service isolation (partitioning the fleet so that half the orders go through, which also makes it possible to find the culprit by bisection). Each team took its share without blaming.
+#771 | Steve Huynh | opinion | IwFYaDuiqsk 12:50 | Big incidents come from several aligned flaws; the real fault is not learning
+They rarely have a single person or error as their cause: it is the Swiss cheese model. In a complex system errors are inevitable, and each incident is a chance to make systems, processes and teams more robust, which Amazon's blameless culture allows.
+#804 | Aneesh Chopra | advice | L4-sJcTr0YU 23:45 | If everything gets shipped, you need an experimentation system
+When every feature can be built, you have to know how to test it, decide what goes to production, expose it to the right users, roll it out widely or remove it. According to Aneesh, middle management will devote its effort to building these systems.
+#808 | Aneesh Chopra | opinion | L4-sJcTr0YU 27:03 | Try everything rather than debate everything
+Not every experiment will be rolled out to 100%, but more will see the light of day; you will reach a better product because you will have tried everything, not because PMs argued. Designing these systems becomes harder.
+#815 | Aneesh Chopra | opinion | L4-sJcTr0YU 29:45 | Rebuilding a critical system hides traps
+Third-party ecosystems, professional services, runtime behaviors the company depends on and that only one isolated engineer has known for 20 years: a coding agent guesses them very poorly. Why take the risk?
+#818 | Steve Huynh | anecdote | L4-sJcTr0YU 31:26 | Getting off Oracle at Amazon was very painful
+Amazon, an emblematic Oracle customer, ran a multi-year program to free itself from it, with a great many databases to migrate without data loss or breakage in production. In their view it is an excellent use case for coding agents.
+#851 | Steve Huynh | opinion | LLUldqkvS6g 24:30 | In big companies, specialization dilutes individual impact
+You no longer work on the application but, for example, on its startup to gain 100 ms, at the cost of enormous work. It becomes hard to show your own impact.
+#891 | Steve Yegge | advice | MFsYKQdcdz0 30:27 | You are responsible for the outcome: you can never blame AI
+AI is a collaborator, to be treated like a partner in pair programming, but it remains a tool. Blaming it amounts to blaming a hammer.
+#892 | Steve Yegge | advice | MFsYKQdcdz0 31:00 | Modularity determines the use of agents
+Agents have a limited context: in a big monolith, the necessary information fills the window and leaves no room to think. He predicts, deliberately provocatively, the disappearance of companies that have never broken up their monoliths.
+#904 | Steve Yegge | opinion | MFsYKQdcdz0 45:45 | We build experiences, not code
+In video games in 1991 people cared about polygons, whereas what counts is the expressions, the combat, the quests. The engineer must think about the experience they create with AI; this also makes you much more ambitious (he is relaunching his game Wyvern).
+#905 | Steve Yegge | opinion | MFsYKQdcdz0 46:17 | Programming had become painful before AI
+You accomplish much more than before, but getting a basic thing done takes much more work: setting up a web application involves a host of competing frameworks and dependencies.
+#907 | Steve Yegge | advice | MFsYKQdcdz0 47:22 | Don't lock yourself into a tool or a model when everything changes fast
+Getting attached to a specific IDE or model can become a burden when everything flips within six months. Staying resourceful and keeping up with the changes has served Sourcegraph well.
+#908 | Steve Yegge | opinion | MFsYKQdcdz0 48:28 | Typing and writing code were never the bottleneck
+The debate about code as the bottleneck derails the conversation; it is like discussing how fast robot soccer players put on their shorts instead of the match.
+#909 | Steve Yegge | opinion | MFsYKQdcdz0 49:00 | Debugging is very underrated
+The newer generations use prints rather than debuggers, which sometimes work better.
+#910 | Steve Yegge | advice | MFsYKQdcdz0 50:04 | As you detach from the code, you will need to triangulate better to find bugs
+Some are detectives able to simulate execution in their head. The further you get from the code, the more this bug-locating skill will have to improve.
+#999 | Steve Huynh | method | Ocr0bdB1d9M 10:24 | Distinguish difficult work from complex work
+Difficult: you know what to do, it takes a long time, and working more helps. Complex: you do not know where to start, and working more makes things worse. You then have to first remove the ambiguity to get a list of things you know how to do.
+#1000 | Steve Huynh | anecdote | Ocr0bdB1d9M 11:33 | As a junior, he made a batch process worse by putting more hours into it
+He had to handle failures: the whole batch is bad, one item fails, retry everything or only one with tracking of the partial state. Each case handled revealed two more, and the delivered result simply stopped and alerted a human. It took an entirely different approach.
+#1072 | Steve Huynh | method | QbFgSk70Or0 39:25 | Facing a deadline at risk: move the date, add resources or cut scope
+It is basic project management expected of a senior. Added resources have a ramp-up time; if they do not arrive in time and the date is fixed, only the scope is left. Ask what is truly essential and what can follow right after as a "fast follow".
+#1076 | Ahmed | anecdote | QbFgSk70Or0 42:41 | On a two-year project, he held several roles at once
+On it Ahmed was a senior engineer, tech lead and backup project manager, working with a technical product manager to align the other teams he depended on. This combination of roles is what makes him choose this project as his best story.
+#1129 | David Markley | advice | RhGbvprFzGw 14:43 | Get the design reviewed in the design phase, at worst before launch
+The review should take place before the work; in practice David has often seen it two weeks before delivery. You can do both: a review at the start, then one before launch, early enough to assess what can break.
+#1131 | David Markley | anecdote | RhGbvprFzGw 15:15 | Ignoring a principal's advice, then invoking their approval
+David has seen teams come back only when things go wrong, saying "you signed off", when they had not closed the loop or applied the suggestions. The principal then has to defend themselves.
+#1143 | David Markley | anecdote | RhGbvprFzGw 29:06 | Securing your system is not enough: also check the dependent teams
+After the question about scaling, the team protected its own systems but did not work with the other teams to keep theirs from going down. David acknowledges it as a miss.
+#1159 | David Markley | method | RhGbvprFzGw 53:53 | Plan for slack in the schedule
+Without slack, every failure becomes a crisis: you cut features or QA, or you take evenings and weekends. For the Olympics (fixed date), backward planning with 2 months of hardening at the end. It is not inflating estimates: too much slack is waste.
+#1160 | David Markley | method | RhGbvprFzGw 53:53 | Plan backward from a fixed date with two months of hardening
+Start from the date (Olympics), list what needs to be done over 6 to 12 months and reserve 2 months at the end. This reserve absorbs new product ideas and delays from other teams; you also have to know how to say no.
+#1163 | David Markley | opinion | RhGbvprFzGw 1:01:32 | Slack is mostly useful at large scale
+Amazon rejects the word to push people to deliver, and David understands. But the bigger the effort and the more components to coordinate, the more slack you need; for a single two-pizza team it makes little sense.
+#1164 | David Markley | anecdote | RhGbvprFzGw 1:02:06 | Hardening spared his team the on-call nights
+Thanks to the time spent strengthening the code, his team was not the one up at 2 a.m. and could devote itself to more features.
+#1295 | Demetri Spanos | advice | UqXg5l-8VZY 2:12 (clip from DF5M5CJi9sM) | Understand at least one level below the one you work at
+Intuition about a system comes from there. In Python: know what the interpreter does, its built-in structures, the memory of a dict versus a list.
+#1298 | Demetri Spanos | method | UqXg5l-8VZY 6:37 (clip from DF5M5CJi9sM) | Keep control levers over the project
+Bad case: 100,000 generated lines, no idea of the subsystems, the schema or the services. Good case: knowing that the latency comes from three components and how to act, where to place a change. Ask yourself what knobs and dials you have in your mental model.
+#1370 | Steve Huynh | anecdote | XLTM3HCzg0o 0:00 | The vibe coding trap: a project that AI alone could no longer repair
+While adding features to his YouTube script tool, Steve would break the rest, ask the AI to fix itself and not look at the code. He had to go back to real engineering practices.
+#1373 | Steve Huynh | advice | XLTM3HCzg0o 4:59 | Grant least privilege for permissions
+During an authentication and API integration, the temptation is to check everything to go fast; Devin restricted the permissions correctly, which Steve praises.
+#1374 | Steve Huynh | anecdote | XLTM3HCzg0o 5:31 | Going through pull requests remains the good practice, even alone
+The agent's dozens of pull requests made Steve a bottleneck. He wanted to be annoyed by it but acknowledges that it is the right way to do things and that he is the one with the bad habit of pushing every change blindly.
+#1384 | Steve Huynh | anecdote | Xa0Dcxd-qA8 8:11 | At Amazon, a slow team had a process problem, not a skills problem
+People wanted to train a team with buggy code that was slow. After a week of observation: a deployment took days, with dozens of manual steps, hence batches of risky changes. Cost: two developer-weeks per month. Observe before building a solution.
+#1410 | Sundas Khalid | method | XvtuW0UN4aA 20:02 | A/B test even big features to quantify their impact
+A feature costs money to develop and then to maintain; the A/B test lets you show, for example, that it brings in 200,000 dollars for 50,000 in operating cost, and justifies keeping it. She acknowledges that some teams overuse it, because PMs want to prove that their feature works and one experiment spawns others. At Amazon, a simple change of font color increased purchases.
+#1465 | Carlos Arguelles | anecdote | _ToZs0OVAUs 6:05 | The Black Friday 2011 outage came from a sacrificed load test
+As a tester, he prioritized his list and the load test fell just below the line, the risk judged low because the components scaled. They added hosts, which moved the problem to an undersized Oracle database: about 8 hours of outage.
+#1466 | Carlos Arguelles | example | _ToZs0OVAUs 7:45 | Adding machines can move the bottleneck
+The thousands of added hosts saturated the Oracle database that stored metadata; it went down, then the whole fleet with it. You have to check downstream dependencies before scaling horizontally.
+#1496 | Carlos Arguelles | example | _ToZs0OVAUs 47:21 | Building without checking who uses it: six months for two users
+A principal on his team at Google had built infrastructure supporting millions of TPS without knowing who used it; after telemetry, two people. Start from the customer need, not from the technology you want to build.
+#1606 | Steve Huynh | example | c3pzcV9yi24 6:07 | Produce an excellent design document in two to three weeks
+To improve at system design, take the lead on an important design document and have it reviewed by seniors and principals. With 2 to 4 hours a day: study the related systems and concepts, find examples of well-written documents by others, have your team review drafts and incorporate the feedback. This yields an excellent document in two to three weeks, provided you do not clutter your calendar again.
+#1655 | Casey Muratori | opinion | eZCpM8qTnkw 0:00 (clip from suZ2Gt6i8do) | Not using an AI assistant for real coding work
+The guest likes finding new ways of doing things and thinks he has to code himself to get there. If AI becomes capable of it, it will be able to do it without him. To the question of whether he uses an AI code assistant for real work, the answer is no.
+#1662 | Steve Huynh | opinion | eawHgYNFn3Q 8:19 | Systems of the same type are conceptually identical
+Orders, search, payment, video, microservices: the details change, the patterns are stable (a catalog ingests, cleans, matches, merges; a payment validates, authorizes, executes, handles failures). When changing teams at Amazon, he did not start from scratch: he learned the local names.
+#1726 | Chris Brown | anecdote | frqiUkjxAOE 13:12 | EC2 was born from the religion of APIs: putting an API in front of infrastructure
+EC2 came from a small group of engineers who were playing "what if", at the time when Amazon had just adopted service-oriented architecture. Putting an API in front of infrastructure made it possible to solve two problems at once. The first two years or more were developed in a small office in Cape Town, with little contact with the leaders in Seattle.
+#1737 | Chris Brown | opinion | frqiUkjxAOE 26:19 | Software has no engineer title with legal liability
+In physical engineering, "principal engineer" is a licensed title: you need experience, exams, and you sign the plans, taking on liability. Software never had that; at Amazon, people joked about the "approved by a principal" stamp.
+#1739 | Steve Huynh | example | frqiUkjxAOE 28:02 | Prime Day failures reveal hidden couplings
+When the retail site went down around 2018-2019, Prime Video went down too, revealing an unexpected coupling. About 30 COEs launched big re-architecture projects that would never have seen the light of day, for lack of urgency.
+#1741 | Chris Brown | anecdote | frqiUkjxAOE 30:46 | Chris locked himself out of EC2's only router by changing the firewall by hand
+From Cape Town, he ran a script changing many firewall rules at once on EC2's only border router, located in Virginia, with very little network training. He locked everyone out, himself included, and someone had to physically plug into the router to repair it. You learn from this kind of mistake and do not make exactly the same one again.
+#1743 | Chris Brown | anecdote | frqiUkjxAOE 33:32 | The production database deleted by mistake at Opscode
+Shortly after the launch of hosted Chef, a team member who was debugging pointed their terminal at the wrong machine and deleted the production database. Everyone who has run large services has outage stories of this kind.
+#1744 | Steve Huynh | anecdote | frqiUkjxAOE 34:04 | Steve wiped a production table because of auto-commit
+He had turned on auto-commit because it was more convenient than typing the commit, with no automatic rollback safety net. An update overwrote everything and the Oracle database had to be rebuilt from a 7-day-old snapshot, on tapes. Until you have the scar, the good practice remains abstract and you tolerate the risk.
+#1757 | Steve Huynh | example | frqiUkjxAOE 53:47 | A technically interesting project can fail on cost
+Scout was not economically viable: each robot and its software cost too much compared with a human delivery driver. Chris adds that perceiving the sidewalk is very hard, and that the hardest part is not the last mile but the last 50 feet to the door.
+#1785 | Tuomas Artman | example | g8iO2Z-oJDY 24:56 | Invest early in infrastructure so you never have to put out fires
+Linear spent six months on a sync engine before any product, and anticipates its bottlenecks one to two years ahead. At Uber, a sloppy infrastructure overtaken by growth cost two years of firefighting, exhausted teams, then four years of rebuilding under load. The bet rested on a market already proven for 25 years.
+#1786 | Tuomas Artman | opinion | g8iO2Z-oJDY 26:02 | In a crowded market, the only strategy is quality
+Facing hundreds of competitors and the cost of migration (integrations to redo), you need a product that is not a little better but ten times better, to the point that customers are afraid of missing out. Quality covers the product, the design and the interaction.
+#1787 | Tuomas Artman | opinion | g8iO2Z-oJDY 28:15 | A culture of quality can't be added after the fact
+When the product enters an existing market, the minimum product must already be good enough for people to migrate. A company cannot easily become quality-conscious with hundreds of engineers who are not: you have to hire for that from the start.
+#1788 | Tuomas Artman | method | g8iO2Z-oJDY 29:53 | Zero-bug policy: pay off the debt once, then fix immediately
+Bugs appear at a constant rate: fixing them as fast as they arrive with a large stock costs as much as fixing them with no stock. Linear spent three to four weeks doing only bugs, and has held at zero since. Every incoming bug becomes top priority, which pushes toward better testing.
+#1789 | Tuomas Artman | figure | g8iO2Z-oJDY 30:26 | A bug fixed in 12 hours amazes the customer
+When a customer reports a bug and 12 hours later receives an email saying to refresh, they are delighted, and that is part of the product's quality.
+#1790 | Tuomas Artman | opinion | g8iO2Z-oJDY 31:00 | The hard part is not issue tracking but project management
+An issue tracker can be "vibe coded". The difficulty is the mass of features, the flow of data and the many integrations (Salesforce, Intercom, bug tracking) that turn customer feedback into projects and actionable tickets.
+#1797 | Tuomas Artman | advice | g8iO2Z-oJDY 40:53 | AI does not propose the right architecture to someone who doesn't know to ask for it
+It implements what you ask but quickly goes off the rails without direction: it will build a simple HTML client with a REST API without suggesting a sync engine. You have to know the other options (websockets, synchronization) and ask for them, as for performance and UX. Designers and engineers remain necessary.
+#1820 | Casey Muratori | criterion | gZ2V5VtwrCw 18:51 | A good programmer is recognized by refusing to let slide what they don't understand
+Muratori looks at whether the person notices details, gets stuck on an unsatisfying explanation and is not content with the box checked to pass code review: they want to know whether the code is really good and how it works. Even if not strong yet, such a person has a good chance of becoming so, because never letting anything slide creates a loop of progress. Most just want to finish or impress.
+#1824 | Casey Muratori | opinion | gZ2V5VtwrCw 22:46 | The goal is good software, not a "clean code" label
+He accepts layers and does not dispute what each person calls clean code, which may coincide with what he finds good. His criticism targets certain rules canonized under the name of "clean code", some of which he considers ill-founded.
+#1825 | Casey Muratori | advice | gZ2V5VtwrCw 23:52 | Know how your code runs on the CPU, at a minimum
+To approach a programming problem, you must at a minimum know how the code you write will be executed by the processor. Today a few bad decisions or habits are enough to make software horribly slow: there are performance cliffs that are easy to fall off.
+#1826 | Casey Muratori | opinion | gZ2V5VtwrCw 25:33 | "Clean code" rules (small functions, polymorphism) can keep the compiler from optimizing
+The cost of a virtual function alone is low if the CPU predicts the branch. The problem comes from accumulation: small methods, virtual getters and setters and late binding atomize the code, and the compiler can no longer reduce the whole stack to a simple operation. Switching to static dispatch, where the type is known, makes the same code fast, especially in a loop, without much more work. Muratori specifies that he is not defending sloppy code or the refusal of layers.
+#1827 | Casey Muratori | advice | gZ2V5VtwrCw 26:37 | Small changes in reasoning avoid performance losses with no extra work
+A function that is catastrophic with dynamic dispatch, especially in a loop, becomes fine with static dispatch. Programmers do not necessarily have to work much more: they just need to know the difference.
+#1839 | Steve Huynh | example | gZ2V5VtwrCw 39:49 | Unsellable single seats: a fragmentation problem like in memory allocation
+Some sales leave lone seats that nobody wants, while customers ask for adjacent spots. After research, Steve related it to malloc: fragmentation is not a solved problem, it depends on the frequency and size of the requests. Bringing such a problem yourself shows depth in an interview.
+#1846 | Casey Muratori | opinion | gZ2V5VtwrCw 47:03 | Performance is once again a topic people talk about
+Five years earlier, he would have named it as the most underrated topic; he judges that this battle is being won because many people talk about it now.
+#1856 | Steve Huynh | example | gZv6QSUZNQg 3:50 | Coding against an API that doesn't exist yet
+Instead of waiting for the other team's design document, he wrote the client, defining the contract he wanted, and ran it. The delivered API differed a little, small adjustments, but his code revealed problems the very day it went live. About two weeks saved.
+#1861 | Steve Huynh | method | gZv6QSUZNQg 7:43 | The research spike: throwaway code to understand
+For recurring billing with a poorly documented vendor, he wrote no production code for two weeks, only a throwaway prototype to get a test payment through in sandbox. He deleted it, then wrote the integration with tests in 4 hours. The criterion: if you cannot explain it to a junior, you are not ready to write production code.
+#1870 | Steve Huynh | criterion | gd_q_evF6QI 4:56 | A good product manager knows the problem and stays flexible on the solution
+They give enough context and explain the why, instead of bringing developers solutions specifying how to write the software. Software has subtle constraints: without understanding the problem, developers come across as uncooperative and cannot propose anything.
+#1872 | Steve Huynh | method | gd_q_evF6QI 6:37 | Late project: cut scope, add resources or move the date
+These are the only three levers. A good project manager announces which one they are pulling and how far; they are proactive and the schedule serves to determine the launch date. A bad one moves none of them and uses an aggressive date to make people work, which burns out and drives people away.
+#1924 | Arjay McCandless | example | hOYzvUQKq8s 16:43 | The agent still misses some recent best practices: you have to keep a high-level eye
+Two cases he experienced: too many workers relative to the cores, with poor FastAPI performance (the agent later profiled it and found it), and a Java API without virtual threads, even though they are very important with modern Spring Boot. He assumes that training on old code causes practices that are two to three years old to be missed.
+#1931 | Arjay McCandless | method | hOYzvUQKq8s 36:59 | Migrate a database with active users in several phases, with no downtime
+The answer depends on the number of active users, but one minute of unavailability is still very serious. He would do two or three phases: both databases in parallel, verification that the data is synchronized, then cutover.
+#1933 | Steve Huynh | question | hOYzvUQKq8s 37:34 | Will technical debt still be an issue when product complains about slowness?
+Steve objects that "we've accumulated debt" isn't a good answer to a product manager who asks why we aren't moving faster, and asks whether we could have AI plan and pay down that debt while we sleep. Arjay thinks so.
+#1934 | Arjay McCandless | anecdote | hOYzvUQKq8s 38:41 | A poorly designed API with 150 clients: the real cost is the migration
+An incompatible V2 only delivers its gains once the old version can be removed, so once all the clients have migrated. That blocker is what kept the debt frozen, not writing the new API.
+#1936 | Steve Huynh | anecdote | hOYzvUQKq8s 39:46 | Selling CD to VPs with hygiene as the only argument was hard
+Steve was driving continuous deployment across thousands of pipelines at Prime Video. The VPs asked what the investment would return compared with new features, and he had little better than "it's the hygienic thing to do and it will let us scale." He notes that agentic development is now pushing everyone toward CI/CD.
+#1937 | Arjay McCandless | opinion | hOYzvUQKq8s 40:22 | Without CI/CD, an organization is doomed in the age of agents
+At today's development speed, not deploying continuously stacks up features: after two days, you ship 100 changes at once in a cascade, which isn't sustainable. CI/CD is also a prerequisite for large-scale automated migrations.
+#1940 | Steve Huynh | anecdote | hOYzvUQKq8s 43:36 | A slip-up at Amazon modified 70 million rows in production
+In his early days, a small interface let people run arbitrary SQL against the production Oracle database, with rudimentary access control. Someone misclicked, the query was auto committed and overwrote the state of about 70 million rows; they had to own up to the business and restore from tapes.
+#1941 | Arjay McCandless | advice | hOYzvUQKq8s 45:15 | Keep the old database after a migration and only delete it by hand
+The agent kept the DynamoDB table and set it to not be deleted. Deletion is then done deliberately in the console, by typing the table name. Steve considers this a healthy practice.
+#1942 | Arjay McCandless | advice | hOYzvUQKq8s 47:27 | Have the agent do the profiling and keep the decision
+Many developers were hesitant to do in-depth profiling. The agent can install the observability tools, find what is consuming CPU and give the high-level results; the developer decides what to do.
+#1943 | Steve Huynh | opinion | hOYzvUQKq8s 48:01 | At large scale, gaining 2 to 3% on performance is real money
+For lack of time, people often preferred to increase AWS spend and scale horizontally. Yet profiling reveals gains (dependencies to remove, number of threads, log writing) that are worth a lot on large fleets. For Amazon's advertising teams, a request not processed within the latency budget is lost revenue.
+#1944 | Steve Huynh | anecdote | hOYzvUQKq8s 49:41 | The log level is a tradeoff every team learns the hard way
+At Prime Video, application logs were very noisy; cutting them down to errors and fatals meant losing observability during incidents, keeping them cost IO, and a default log level ends up filling the disk. Steve imagines a local classifier that would keep only the messages likely to be useful.
+#1945 | Arjay McCandless | question | hOYzvUQKq8s 52:27 | Would an agent know to reuse the CDK dashboard constructs in a large codebase?
+Arjay wonders whether it would go find the in-house construct that already provides P50, P95, P99 and utilization. This ability to interpret a large company codebase remains an open question, impossible to demonstrate outside of one.
+#1946 | Steve Huynh | opinion | hOYzvUQKq8s 53:00 | The hardest part of monitoring is having reliable alarms
+The constant struggle: a noisy alarm, or one that should have gone off and didn't. You should be able to ask the agent to verify that an alarm really does fire when CPU goes up and that the data actually arrives among 200 metrics.
+#1948 | Steve Huynh | example | hOYzvUQKq8s 55:13 | A public site has to protect itself from automated agent traffic
+A member of his community, Cloud with Raj, discovered that most of his traffic was coming from automated sources, especially agents, and had to install heavy protection up front to stay online.
+#1949 | Arjay McCandless | method | hOYzvUQKq8s 57:25 | Load test from a small EC2 instance with a lightweight script
+Arjay has a cheap instance created along with a small Go application that hammers the endpoint, to see the effect on the dashboard. Without specifics, the agent may choose another technology, sometimes an expensive one.
+#1962 | Steve Huynh | anecdote | hOYzvUQKq8s 1:15:17 | A badly written loop against SQS got him a call from the developer in the middle of the night
+While testing AWS services in beta to build a prototype of CloudWatch, he was checking the queue size in the inner loop. The SQS lead called him because of the traffic and had him move that check out of the loop, then went back to sleep.
+#1974 | Arjay McCandless | opinion | hOYzvUQKq8s 1:30:37 | Distributed systems remain hard: GitHub's outages come from multiplied load
+Availability isn't solved the way code is, hence the high pay of the rare distributed systems engineers. The volumes of repositories, commits and pushes have exploded: at Amazon, one commit a day put him in the top 5% of his organization, and today he makes 30 to 40 a day. GitHub wasn't designed for that, and he doesn't believe its developers are shipping slop.
+#2046 | Steve Huynh | example | i8xSpSwm-90 5:31 | Absorbing complexity for the customer: get object, put object
+According to Christopher Brown (distinguished engineer at Nvidia, founding engineer of EC2), in the early days of S3 the engineers wanted to expose their sophisticated structure and Bezos demanded get object, put object, redundant and fast. At Prime Video, Steve dug through logs and telemetry to make the play button work: the customer doesn't care how elegant the architecture is.
+#2048 | Steve Huynh | example | i8xSpSwm-90 6:36 | The imaginary problem: a scale you'll never have
+A team wanted to spend months on infinitely extensible schemas and multi-region failover for thousands of requests per second when it didn't have one. A new region had to be launched with a few functions. Instead of talking about hacking something together, he had them specify which dimension actually needed to scale.
+#2049 | Steve Huynh | method | i8xSpSwm-90 7:09 | Size for the next order of magnitude, not for infinity
+At 1,000 users, ask what breaks at 10,000 and design for that: a system built for a future that never arrives costs time and money. With every design, ask what the next realistic level is and what exactly breaks.
+#2050 | Carlos Arguelles | anecdote | i8xSpSwm-90 7:43 | His skipped load test: 8 hours of outage, then a tool used everywhere
+As a young tester at Amazon, he skipped the load test of a component before Black Friday; he brought down the database. His director asked how to keep it from happening again; he built TPS Generator, a generic load testing tool used by almost every pipeline at Amazon and AWS. Today he is a senior principal.
+#2052 | Steve Huynh | opinion | i8xSpSwm-90 10:27 | Approving a PR means putting your name on it
+Code review spreads responsibility; a rubber stamp signs off on unread code. Only a human can judge whether the change fits the system and solves the customer's real problem. Agents speed up writing, but review doesn't keep up.
+#2149 | Steve Huynh | method | kpK1YHq2iUg 9:23 | Check that the game is worth the candle before a cost-saving project
+Spending 3 months switching databases to save 5,000 dollars a month is a bad calculation: the team's time and what it would have built are worth far more. Look for a big effect for minimal effort; the reverse shows a lack of judgment that holds back promotion.
+#2223 | Steve Huynh | advice | lbhnKnzb3I4 3:51 | Like a DJ: first do the job you were hired for
+What you like doing and what pays don't always coincide; an opening DJ doesn't play only bangers. Do the job asked of you well even when it's not to your taste: engineers often pull projects in selfish directions, which you can only afford when you're the one deciding.
+#2287 | Steve Huynh | figure | oAdDPtj0svc 1:37 | Generated code you don't understand costs you in debugging
+He cites a study by Uplevel according to which code written with Copilot increases bugs by 41%. Having whole systems written that you don't understand is risky: when it breaks, a competent human will have to fix it.
+#2389 | Kun Chen | method | q3ca41YIZjc 14:51 | Deliver fast by controlling scope, without sacrificing quality
+Start very scrappy with the existing building blocks, don't reinvent the wheel or spend 2 weeks on a detail that is interesting but not very useful. Deliver something useful quickly and gather feedback.
+#2390 | Kun Chen | method | q3ca41YIZjc 15:57 | Show a first version to a few people and iterate
+For his tool, he built a first version, showed it to a few people, gathered what was useful or needed changing, then did several iterations. Sometimes the feedback is that it isn't as useful as you hoped.
+#2395 | Kun Chen | example | q3ca41YIZjc 21:01 | Compressing a 9 GB index to 400 MB by looking at the data
+Machine memory was limited and expanding it was expensive. By analyzing the data, he saw, for example, many bits used for numbers never greater than 256, and compressed massively.
+#2396 | Kun Chen | opinion | q3ca41YIZjc 23:51 | On product teams, the real challenge is product-market fit
+At Facebook the infrastructure (cache, databases) already exists. The difficulty is knowing which features will be adopted and useful, which led him to talk with game developers and players (when, with whom, what privacy expectations).
+#2397 | Kun Chen | anecdote | q3ca41YIZjc 26:37 | Building a platform on an assumption without talking to customers
+For months the team built a games platform around score and leaderboard, inspired by the basketball game in Messenger, then imposed the SDK on developers without discussion. After the holidays, retention was very bad: turn-based or multiplayer games didn't fit into it (27:10). They removed the assumption, let developers decide what to publish, and it took off.
+#2398 | Kun Chen | advice | q3ca41YIZjc 28:15 | A three-party platform has to reconcile their interests
+The platform, game developers and players have different concerns; you have to navigate across all three to find what works.
+#2414 | Kun Chen | advice | q3ca41YIZjc 51:02 | Juniors: be very good at your craft by building a lot
+The advice differs between junior, mid-level and senior. For a junior, the foundation of everything is being good: build lots of things that interest you and are fun.
+#2417 | Steve Huynh | advice | q3ca41YIZjc 54:19 | Aim for 90th percentile execution instead of just checking off the task
+At a big company you work on a tiny surface area (shaving 10 ms off the load time of Instagram Android), which requires understanding it in depth. Steve suggests making a game of it, finding out what a 90th percentile implementation looks like (54:19) and aiming for it.
+#2438 | Steve Huynh | advice | q3ca41YIZjc 1:22:15 | Reduce the blast radius of outages in the face of generated code
+Steve doesn't claim to have a definitive answer: refactor the code and the architecture to limit the blast radius, and attach to the review the prompt used, which includes how to make sure production problems are avoided (1:22:50).
+#2442 | Kun Chen | opinion | q3ca41YIZjc 1:26:46 | Outages come first from system design
+Purely human organizations (Facebook, AWS) went down too. AI may amplify the weaknesses but isn't the cause; limit the blast radius, use feature flags and A/B tests before a large-scale rollout (1:27:18).
+#2453 | Steve Huynh | method | q5oD3hxNTn8 3:49 | Recursive inversion to get started when you're stuck
+Instead of "how do I do it?", ask "how can I be sure not to do it?", then invert each answer to get the first steps, and repeat. Example: to lose weight, "how do I gain weight?" (junk food, eating at all hours, not counting). He used it with a client who had nothing to present at a leadership review, starting from "what would be boring?".
+#2487 | Steve Huynh | opinion | rMi8-c1T0Ao 30:24 | Traditional open source is swamped by AI-generated pull requests
+Maintainers of big packages get an avalanche of poor-quality PRs, impossible to review by hand. Demetri adds that many reject everything wholesale, otherwise you need an AI to triage and keep only a few PRs worth reviewing.
+#2488 | Demetri Spanos | method | rMi8-c1T0Ao 31:31 | Facing the flood of PRs, use AI to triage if you don't reject everything
+The AI preselects, for example, 3 PRs out of 50 or 500, explains how they would fit in and writes a test suite to verify them.
+#2489 | Demetri Spanos | example | rMi8-c1T0Ao 33:12 | What remains of never-ending work: an evolving threat and an evolving spec
+curl is in direct contact with the network, so exposed to new threats, and has to keep up with changes to the HTTP protocol. Projects subject to either of these two pressures require ongoing maintenance; he doubts there are that many.
+#2490 | Demetri Spanos | opinion | rMi8-c1T0Ao 33:43 | An open source model that only works if contributors enjoy it won't last if you damage that desire
+The idea of publishing an 80% skeleton that everyone completes with their own AI runs into the problem of motivation: open source rested on desire, not economic rationality. If people no longer see the project through, many will stop, unless a new generation likes this model.
+#2500 | Demetri Spanos | opinion | rMi8-c1T0Ao 49:04 | Alternate between a taste for craftsmanship and fast delivery depending on business need
+He has one mode where quality code interests him for its own sake, and one mode where you have to get a dashboard out before next week's investor presentation. For his clients, it's mostly the second.
+#2501 | Demetri Spanos | anecdote | rMi8-c1T0Ao 49:36 | Engineering priorities come from each person's background
+His friend Casey comes from video games, closer to the creative side; he himself did AI at traditional companies and venture-backed startups, with other priorities. He explains their disagreements that way rather than by one of them being wrong.
+#2502 | Demetri Spanos | advice | rMi8-c1T0Ao 51:14 | Choose coding practices that withstand turnover and skill gaps
+On a commercial team, people leave (promotion, firing, better offer) and skill is uneven: hiring 50 people inevitably gives you a spread. Patterns that an average developer can easily pick up are preferable, even if their internal quality is less elegant.
+#2514 | Demetri Spanos | criterion | rMi8-c1T0Ao 1:04:24 | The value of a solution also depends on how it gets through the organization
+An API design that avoids involving another team may cost 15 ms of latency but allow shipping two months earlier, with no buy-in to obtain. Seniors have a big advantage here: a junior can't know that getting a team's agreement will be a disaster if it helps nobody on that team get promoted.
+#2545 | Steve Huynh | method | sglsqMSHkeA 0:00 (clip from gd_q_evF6QI) | Express requirements as "the system does X so that the customer can Y"
+A product manager defines with the technical team what is being built; that context helps a lot on complex software. On the developer side, clarify what the PM wants and don't take their solution at face value.
+#2546 | Steve Huynh | method | sglsqMSHkeA 0:39 (clip from gd_q_evF6QI) | A late project has only three levers: scope, people, date
+A good project manager uses the schedule as a tool to determine the launch date. If the project slips, you can cut scope, add people and resources, or move the date. They must say frankly which levers will be pulled and to what extent.
+#2554 | Steve Huynh | opinion | suZ2Gt6i8do 9:55 | Software serves a product: is the unit the band or the drummer?
+A reply to the drum machine analogy: the drummer mostly has to keep time for the band. Likewise, software serves a product, a team, an organization; there will always be better and worse developers, but what happens if nobody wants a drummer anymore?
+#2580 | Casey Muratori | opinion | suZ2Gt6i8do 45:05 | The web never had a culture of waiting for a robust solution
+The motto "move fast and break things" was taken seriously. So he isn't surprised that AI is being deployed at these companies before it is reliable, and that reviews by seniors are then imposed.
+#2582 | Steve Huynh | opinion | suZ2Gt6i8do 47:52 | An agent allowed to push to production on its own puts the responsibility on those who gave it the keys
+He doubts an AI deleted environments through a normal review: no reviewer, junior or principal, would approve that. If an agent had the right to ship on its own, someone approved that right, and the responsibility is human.
+#2584 | Casey Muratori | example | suZ2Gt6i8do 51:44 | Amazon's October 2025 outage: a fragile Route 53 behavior
+According to his reading (article, presentation and a test by a listener), updating an alias to a nonexistent name fails outright: creating the entry and then the alias works, the reverse order doesn't, unless you retry. A badly updated DNS made an API unreachable for many hours. Failing hard isn't always good for fault tolerance.
+#2586 | Steve Huynh | anecdote | suZ2Gt6i8do 53:25 | Code freeze at Prime Video: any change is a risk
+As a principal on the live events team, during the launch of major sports rights, he went through a fourth-quarter freeze: no code was allowed in, with the rights worth billions and trust at stake. Dozens of teams, in a service-oriented architecture, still asked to get through.
+#2607 | Casey Muratori | opinion | suZ2Gt6i8do 1:17:37 | Large-scale AI changes can create more bugs than they fix
+He hears complaints about codebases that are hard to maintain: fixing one bug by creating ten is a problem. He doesn't know when models will stop doing that.
+#2608 | Casey Muratori | opinion | suZ2Gt6i8do 1:18:44 | Rust won't replace C and C++, and no massive return to performance
+Prediction game: C and C++ will stay (COBOL is still running), AI-generated video game assets will increase without necessarily being liked, and the mass return of performance-oriented programming won't happen, even though he would like it to.
+#2611 | Casey Muratori | method | suZ2Gt6i8do 1:22:37 | A chore signals something to understand or to eliminate
+For him, 99% of the pain in software development is self-inflicted, like 17 package managers that break every five days. Rather than having an AI automate them, get rid of them; and if the C language is getting in the way, ask why and design something better.
+#2651 | Aaron | example | v3Pn71WQmOI 17:42 | Extending a framework without depending on the data source
+Aaron had three problems to solve: a dataset format independent of storage and able to handle multimodal, an inference abstraction to plug in other endpoints and clients (including a streaming production endpoint), and a redesign of the data flow. The scientists wanted to evaluate multiple datasets and models.
+#2652 | Aaron | example | v3Pn71WQmOI 19:26 | Choosing S3 file mode over FSx or homegrown chunking
+To load large data into a SageMaker job, Aaron compared his own chunked download algorithm, FSx for Lustre (powerful but expensive) and S3 file mode. He went with the last one: cheaper, sufficient performance, no chunking code to maintain. He then wrote a document and passed on the method.
+#2657 | Steve Huynh | anecdote | v3Pn71WQmOI 26:34 | Extensibility versus simplicity: both were right and wrong
+Steve leans toward the extensible option, which costs more time and buy-in. A senior principal he was at odds with told him you don't know where you'll be in a year or along which dimensions to extend, and that an overly generic object will end up breaking. Nobody has the definitive answer: it's a bet you have to own.
+#2783 | Steve Huynh | method | xbvE_aoZ508 2:13 | Build with an agent in layers rather than in a single prompt
+Start with a minimal base (e.g. a diagram with hard-coded data), add features gradually, then test, debug and adjust, and finally publish. Example: a Chrome extension for Sankey diagrams, with no prior experience, submitted to the Chrome Web Store in one day.

@@ -1,0 +1,366 @@
+#65 | Steve Huynh | method | 0y6ausItcx4 1:40 | Work backward from the target role to the first action
+Staff example: lead cross-team initiatives, so build influence outside the team, so write design docs that other teams use, so look for what would have impact this quarter. First step: study influential documents and ask their authors how they went about it.
+#68 | Steve Huynh | opinion | 0y6ausItcx4 3:54 | Durable skills protect you: choosing the work, influencing, judging, telling your impact
+Finding the right work, building influence, showing judgment when things get complicated, telling your impact and surviving reorgs. Nothing new in 15 years, and AI will widen the gap with those who don't have them.
+#91 | Steve Huynh | figure | 24zp6pabmrk 4:21 | Benchmark for a beginner: promotion in one year, senior in five years
+He suggests that an entry-level engineer target a first promotion in one year and the senior level in five years; beyond ten years, it's up to each person.
+#95 | Steve Huynh | method | 24zp6pabmrk 8:44 | Refuse endless deferrals, after checking that you're meeting your level
+You have to meet expectations before exceeding them: get a signal on your current performance. If it's good and the promotion is a priority, say clearly and professionally that you'll look elsewhere if the scope doesn't open up. Despite a tough market, an internal transfer is still possible in a large company.
+#98 | Steve Huynh | anecdote | 2TqAC_VGRAc 0:33 | Steve became a senior engineer at Amazon in three years without a computer science degree
+In 18 years at Amazon, he trained thousands of people on career growth, interviews and talent assessment. He then coached engineers with his accelerated promotion program.
+#102 | Steve Huynh | criterion | 2TqAC_VGRAc 3:53 | "Steve is creating copies of himself" is a strong line in a promotion packet
+What you want to show at the senior level is that you grow the skills of the people around you; splitting up or dividing the work isn't enough.
+#106 | Steve Huynh | figure | 2TqAC_VGRAc 6:41 | Internal promotion is preferred over hiring seniors externally
+Demand for seniors remains strong, and at equal quality an internal promotion is preferred: performance history, knowledge of the company, no ramp-up, less risk. Managers are also viewed well when they get people promoted, especially to the senior level and above.
+#107 | Steve Huynh | criterion | 2TqAC_VGRAc 7:15 | Promotions are rare because a failed promotion is very costly
+Promoted too early, a high performer becomes a low performer who may have to be managed out and then replaced, to the manager's discredit. The company would rather get senior work out of a mid-level engineer than take that risk.
+#110 | Steve Huynh | example | 2TqAC_VGRAc 9:59 | Checking every technical box isn't enough: David's case
+David, a senior aiming for staff, masters the whole stack, codes a huge amount, mentors, leads cross-cutting projects on schedule and gives talks. He flags to the skip-level that active users are below target, defects are rising and there is attrition due to operational load, asking what the skip intends to do about it. His packet is rejected: "show more influence".
+#111 | Steve Huynh | criterion | 2TqAC_VGRAc 11:06 | Senior: being a leader, meaning owning the problems
+Senior is the first role where you're considered a leader, generally at the level of one team; staff at the level of at least two teams. To get promoted, you have to take ownership of your team's problems.
+#112 | Steve Huynh | example | 2TqAC_VGRAc 12:11 | The right way to raise a problem: with solutions
+David should have acted as a technical advisor: adoption dropping, reprioritize features; defects, find out whether they come from the same place and inform the teams or set up training; attrition, create a group that analyzes the pain points and recommends actions.
+#128 | Steve Huynh | criterion | 2_HxguGi3Ek 20:23 | A senior-level story: noticing a problem, helping when it isn't your role, and leaving a reusable method.
+Steve judges the story to be senior-level because Drew noticed that someone was struggling and helped them even though it wasn't his job. Added to that, his onboarding technique was good enough to be used again with a senior engineer with no machine learning experience at all. The story only needs to be tightened.
+#133 | Steve Huynh | criterion | 2_HxguGi3Ek 25:49 | A senior is expected to notice coworkers who are struggling and help them.
+In chaotic companies with many complex subdomains, people are bound to struggle. The question "helped a struggling coworker" checks that the company can hire a senior who sees it and acts.
+#171 | Steve Huynh | anecdote | 3gk93625r-o 8:17 | Steve's promotion path: SDE2 in 2009, senior in 2012, Principal in 2020
+Contractor in support in 2006, developer in 2007, promoted to SDE2 in April 2009 then senior in 2012, with a liberal arts degree earned in 2005. The promotion to Principal came in 2020, eight years after senior. Approximate compensation: $85,000 in 2008, $100,000 in 2009, $173,000 in 2012, $527,000 in 2020.
+#176 | Steve Huynh | advice | 3gk93625r-o 15:01 | Reaching staff and beyond generally requires staying several years
+With some exceptions, the LinkedIn profiles of high-level individual contributors show a long stint at the company where they got the key promotion. Changing companies forces you to rebuild a reputation. Steve thought his ten years opened the door to Principal for him; it took him four more years.
+#178 | Steve Huynh | anecdote | 3gk93625r-o 17:13 | Frustration: passed over for promotion to Principal for years at the peak of his performance
+In 2019, he had believed he was ready for three years, kept getting passed over and was earning $40,000 less than in 2018 even though he had never performed so well. The promotion came in 2020.
+#190 | Steve Huynh | criterion | 4i5iFlP01mQ 5:58 | Test: strangers take you for the lead in a meeting
+If engineers who don't know you assume you're a team lead from the way you talk, you're there; if they find out afterward that you're not senior, you're ready to be. You show that you think about long-term consequences and a healthy steady state, without making the debt worse.
+#191 | Steve Huynh | criterion | 4i5iFlP01mQ 6:30 | People who already operate at the next level get promoted
+In tech there's no demotion (only a performance improvement plan or a layoff), so companies are cautious (Peter principle). You have to clearly demonstrate the traits of the next level, even with gaps. Some promotions come down to circumstances; focus on what you control.
+#192 | Steve Huynh | advice | 4i5iFlP01mQ 7:34 | Think 12 months out rather than the next two sprints
+Reject hyperbolic discounting (preferring the immediate gain over a larger future gain). Ask yourself how a one-year horizon would change today's choices. The ideas have to be thoroughly worked out: a rearchitecture that doesn't pay off destroys credibility.
+#195 | Steve Huynh | criterion | 4i5iFlP01mQ 9:47 | The four universal traits of a senior
+1) Technical depth and on-time delivery (necessary, but often overinvested). 2) Leadership and a horizon of about one year, with no immediate gain at the expense of the future. 3) Creating time. 4) Growing others, which is the right way to create that time.
+#232 | Stefan Mai | criterion | 58mpmDJkFI8 21:00 | Those who advance connect technology to the business objective
+Apart from a few exceptional technologists, the engineers who get ahead know how to blend the reason they're paid with technology. AI shifts even more weight toward the business and the product.
+#279 | Steve Huynh | opinion | 5s5e-CVfKDw 0:00 | Shipping ever more is no longer enough
+A principal at SpaceX AI shipped 2,000 pull requests in one month: that kind of output is becoming the norm. According to Steve, the behaviors of the people promoted fastest matter more than working harder, and it's often those who look the laziest who have mastered them.
+#295 | Steve Huynh | advice | 67SDQQipZJc 6:01 | In a crisis, don't try to expand your scope
+A promotion requires doing next-level work, which scatters your attention at the wrong time. You can get promoted during a crisis, and scope will come naturally when people leave, but you shouldn't go looking for it.
+#302 | Steve Huynh | method | 6SVg2qtRKc4 0:00 | Be your manager's favorite by taking work off their plate
+A promotion requires the manager to take a risk for you, and raises are at their discretion. In a 1:1, ask: "Is there something I can do for you so that you don't have to?", then do it very well. Deliver quickly and well what you're given and ask for more work: trust grows, then you can ask for work that leads to promotion and for a raise at the annual review.
+#312 | Steve Huynh | advice | 6cxK0CCnfy8 6:35 | Don't tie your promotion to being assigned the perfect project
+An ideally sized project is rare: too big, your part is hard to see; it may ship a year too late, be canceled or slip away from you after a reorg. The way you deliver also proves the level: improve a process to ship faster, propose a refactoring that helps the code in production, bring coworkers up to speed on a technology you master.
+#313 | Steve Huynh | method | 6cxK0CCnfy8 7:08 | Ask what a senior would do with your work, then do it
+Take the tasks you've been given, imagine how a senior engineer would handle them and do that. This gets you to promotion faster than waiting for a big project. If you don't know what they would do, your job is to find out.
+#318 | Steve Huynh | criterion | 76ezA79C7GY 0:00 | The "promotion donut": neglecting your current level while aiming for the next
+It's the main failure he has seen, especially from senior onward: 100% of the effort on higher-level projects, 0% on current expectations. Most companies rate you on the expectations of your current level but promote you on next-level work: you can get a bad review that delays the promotion. Keep a little time for your responsibilities, which take little effort for a good performer.
+#344 | Maddy Zhang | anecdote | 7FKNmNYAP-4 29:41 | Her manager pushed her to go up for promotion earlier than planned
+Maddy was aiming for the next cycle; her manager judged the packet strong enough and said that a failure wouldn't matter since they would try again. Maddy's takeaway is that she was too hard on herself and now wants to seize these opportunities even without feeling ready.
+#345 | Maddy Zhang | method | 7FKNmNYAP-4 30:46 | Check that you're ready by comparing with the packets of promoted coworkers
+Promotion packets at Google are detailed (artifacts, code samples). She asked coworkers who had been promoted to share theirs and looked for the gaps with her own, so as not to rely on her impression alone.
+#346 | Maddy Zhang | method | 7FKNmNYAP-4 31:19 | Do a gap analysis with your manager, criterion by criterion
+At Google, a template lists the required categories (leadership, technical complexity, community contributions, etc.). You write down what you've done for each, then identify with your manager the gaps and the projects to take on to reach the next level.
+#347 | Steve Huynh | advice | 7FKNmNYAP-4 32:26 | Push and let the system say no
+Even without certainty, move toward the promotion or the application: if there's a no, you have your answer. Telling yourself you don't deserve to be there often becomes a self-fulfilling prophecy.
+#374 | Steve Huynh | criterion | 7jKH8ROESz0 12:11 | The higher you go, the more the work comes down to a few high-stakes judgments
+At Amazon, deciding to launch Prime or third-party sellers could take months. The value of the high levels is in these decisions, which even frontier AI companies keep human.
+#394 | Steve Huynh | advice | 9Xl7LIzJM5c 0:00 | Choose your promotion project based on what the company values
+Don't create a framework or a platform just because it seems "promotion-worthy". Depending on the context, it will be a big automation, or else taking on technical debt to ship features. Develop a nose for impact and find it before committing, otherwise you work a lot without moving toward promotion.
+#411 | Dave Anderson | method | AJq-bo9tSCs 9:56 | Say yes to opportunities when your peers say they're too busy
+When his manager asked for a volunteer (for example to organize technical training for the VP and his peers), Dave raised his hand immediately, even without having the time, while the others said they were busy. He says he almost never said no during his period of strong growth, while recommending that others know how to say no.
+#412 | Dave Anderson | method | AJq-bo9tSCs 11:02 | Choose an "escalator" that goes up fast
+For his L7 and L8 roles, he chose teams whose growth would lead almost inevitably to his promotion. He questioned the managers about the scope he would have, the growth of the business and the headcount trajectory, to make sure his headcount would pass the promotion threshold in about one or two years.
+#413 | Steve Huynh | method | AJq-bo9tSCs 12:07 | Fast growth comes from effort multiplied by the right team choice
+Steve sums up: even without pushing hard, Dave would probably have done well on a growing team; working hard and choosing the fastest-rising escalator amounts to multiplying two big numbers. Dave confirms that if he had stayed 12 years on the same payments team, he would probably have ended up a director.
+#414 | Dave Anderson | criterion | AJq-bo9tSCs 12:39 | For a manager, the size of the organization determines promotion
+Despite the official line saying that empire building isn't rewarded, the size of the organization is at the top of the manager promotion document. He had been given a precise number: below it, no promotion; far above it, promotion almost guaranteed. For engineers, nothing is automatic and you can stagnate for 12 years.
+#416 | Steve Huynh | opinion | AJq-bo9tSCs 15:28 | Companies reward those who burn themselves out, even if it's unfair
+In an ideal world, you would have a family and still move up. In practice, between someone with healthy boundaries and someone who gives their life to it for lack of obligations, the one who made unhealthy choices gets picked.
+#417 | Dave Anderson | criterion | AJq-bo9tSCs 16:00 | A manager promotes whoever already shows next-level impact, often the one who puts in more hours
+Dave looks to promote those who will have even more impact at the next level: someone who succeeds on one project then on another, whom he wants to see influence as an L7 rather than an L6. He doesn't punish the person who works 8 hours, he rewards the one who works 12, even if it isn't fair.
+#424 | Dave Anderson | criterion | AJq-bo9tSCs 26:02 | The higher you go, the less technical skill separates the candidates
+Between three VPs for one role, the question is who will lead it best, not who is the most technical. Communication and managing up matter more. Technical directors and VPs saw their advancement slowed because they got involved in technical decisions they should have stepped back from.
+#429 | Dave Anderson | opinion | AJq-bo9tSCs 32:38 | Better to promote a little early than too late
+Meta's logic: promoted too early, you grow into the role or you fail and the manager is penalized; promoted too late, a high potential wears out jumping through hoops and leaves. Dave considers Amazon's process "stupid" and has seen many people who were asked to wait another 6 months burn out or quit.
+#445 | Philip Su | figure | BgE6yfblex0 1:44 | There are only six promotions between IC3 and distinguished engineer over a 45-year career
+At Meta, a new graduate starts at IC3 and the ceiling is IC9: six levels for about 45 years, or one promotion every seven years on average. Reaching E6 three years after graduating would be exceptional, but then only three promotions remain between ages 26 and 66, about one every twelve years. He advises doing this math before charging ahead.
+#446 | Philip Su | advice | BgE6yfblex0 3:23 | Keep some movement for the later years instead of sprinting to your terminal level
+A satisfying career gives a sense of progress; using up half your promotions in the first years makes the following 40 difficult. He doesn't say to slow down on purpose, but to ask yourself what you'll do once you get there and whether you want to live like that for more than 20 years. If not, leave a little room to grow.
+#448 | Steve Huynh | opinion | BgE6yfblex0 3:55 | Wanting to catch the car is still legitimate
+Steve replies to Philip Su that a dog chases the car because it wants to: someone who wants to run after a promotion should be able to try. Philip Su agrees, provided you're enthusiastic and have your priorities straight.
+#486 | Steve Huynh | opinion | BpD4PXAUAtI 0:32 | "Senior" in a title says nothing about system design on its own
+To someone who doubts being truly senior for lack of design experience: if it's your title, you are. But if you're targeting a company that expects system design at that level, work on it before interviewing there.
+#504 | Demetri Spanos | criterion | DF5M5CJi9sM 8:47 | The senior stands out through decisions whose consequences are long-lasting and hard to measure
+Junior work is narrow: a feature or a group of bugs, with clear success and failure, and once it's delivered you don't think about it anymore. As you move up, the systems you build and especially those you choose to integrate or adopt have long-term effects that are harder to evaluate.
+#562 | Steve Huynh | criterion | DtSDaD4L3p0 0:00 | Beyond senior, what's judged is multiplication through others
+What gets you to senior and above isn't the technology but the ability to multiply your impact through others without being their manager. As a principal, Steve was evaluated on his influence over 400 developers who didn't report to him.
+#606 | Steve Huynh | anecdote | FCdFTStzmi8 9:28 | His past curiosities (catalog, search, delivery) earned him the project that got him promoted
+At Kindle, Steve became passionate about Amazon's catalog, search inside books and content delivery, then about product search. Years later, Prime Video had a big catalog problem that overlapped with these subjects. Without that curiosity, he probably wouldn't have been picked for the project that got him his promotion, and none of it was planned.
+#614 | Ethan Evans | criterion | Gf0pR4_bv-o 5:01 | A brilliant but difficult engineer is tolerated, not promoted
+Believing you're allowed to be cold, thorny or a diva because you're good leads the manager to keep you without ever trying to move you up. Don't put yourself in the position where they promote you only if they have no choice. The relationship colors, consciously or not, the way you're treated.
+#634 | Steve Huynh | criterion | Gf0pR4_bv-o 36:18 | No promotion goes through without the manager's support
+Someone in the chain has to put their reputation on the line for you. If your manager won't support you (style, incompetence, manipulation), that's enough of a signal to change, even if the current project checks the boxes of the next level.
+#639 | Ethan Evans | method | Gf0pR4_bv-o 42:27 | The magic loop: handling needs the manager didn't know about
+The highest level of help is saying: "I saw that C, D and E needed to be done, I handled them". The manager, who has few such people, will try to keep you happy. The opposite: showing up on Friday saying you've been blocked by another team since Tuesday and were waiting for the one-on-one.
+#649 | Ethan Evans | criterion | Gf0pR4_bv-o 57:33 | Offers of help are rare and set you apart
+According to thousands of managers surveyed, each one has in mind a list of worries (people and projects). Give them a safe space to voice them and take one on: it is then in their own interest to give you information, permission, encouragement or skills, even without any affinity.
+#755 | Gergely Orosz (name inferred) | anecdote | IH3lL6qxSSI 0:41 (clip from o7Asyo9s2_M) | His conference talks didn't count toward promotion
+He had given two talks, more than anyone on his team, as staff engineers do, and his manager only judged that he was meeting expectations. Once he became a manager, he understood that it didn't help either the team or the business, whereas staff engineers spoke at conferences with a specific goal, for example recruiting.
+#814 | Aneesh Chopra | criterion | L4-sJcTr0YU 29:10 | You get promoted by shipping new things, not savings
+In an organization like Amazon, you generally get promoted by shipping new things, not slightly less costly versions of what exists. It's an argument against rebuilding purchased tools in-house.
+#957 | Steve Huynh | opinion | OE4lIN235EQ 20:29 | Effort and impact aren't correlated, the choice of projects comes first
+Steve argues that with AI doing more of the work, the projects you choose matter more than anything for your career. Many work harder than their peers without it showing in their review, because they let others choose their projects for them. Good projects largely take care of visibility.
+#996 | Steve Huynh | anecdote | Ocr0bdB1d9M 7:41 | Managers invest in those who say they want to grow
+After becoming a manager, Gergely Orosz (The Pragmatic Engineer) made a development plan for each report: 75% were happy where they were. So, like most, he focused his effort on those who ask. Clients of Steve's were promoted within the month after saying it: "I was thinking about promoting you, I didn't know you wanted it".
+#997 | Steve Huynh | example | Ocr0bdB1d9M 8:47 | The right way to open the promotion discussion
+Bad: with 3 minutes left, "what do I need to do to get promoted?", a big homework assignment with no notice that gets you "keep it up". Good: "I'd like to talk about how to grow here, without blindsiding you. Can I come to the next one-on-one with ideas about what I could do better, so we can look at them together?". Ten seconds, and the answer is always yes.
+#998 | Steve Huynh | method | Ocr0bdB1d9M 9:20 | Bring a one-page plan that the manager only has to correct
+Compare your work with the criteria of the next level, note what's holding you back and two or three things to take ownership of. Put it first on the agenda, then come back to it every month, 10 minutes at the start of the one-on-one. Correcting takes 5 minutes, writing takes hours; if the list is wrong, you learn what really matters to them.
+#1005 | Steve Huynh | criterion | Ocr0bdB1d9M 17:04 | A promotion is an argument for a bigger scope, not more volume
+Going from 2 to 3 projects doesn't widen your scope. A senior excels at receiving and finishing a project; the level above creates the projects that are handed to others ("being upstream"). For every project you receive, ask who scoped it and how they knew it was worth it.
+#1040 | Steve Huynh | advice | QItzhtTQO9g 1:39 | Develop and show the skills the organization badly lacks, and cut the rest
+It's his example of useful advice for advancing: identify the skills and expertise that your organization doesn't have enough of or values highly, acquire them and demonstrate it. You have to aggressively set aside the rest so as not to waste time.
+#1099 | Steve Huynh | anecdote | R4ZhSoZwiyk 13:47 | A daily email to nearly 1000 people contributed to his principal promotion.
+A Prime Video project involving nearly 100 teams and a fixed deadline: on top of the TPM's weekly updates, he sent for nearly three months a daily technical email, which quickly surfaced blockers, connected people and explained the architecture. These emails built confidence, and at the on-time launch everyone knew their role. The frequency should fit the stakes.
+#1101 | Steve Huynh | opinion | RUlvn0dbA0k 0:00 | Promotion has almost nothing to do with technical skill
+After coaching nearly 500 people in one year, Steve says that a single trait separates those who advance from those who stall, and that it's neither technology, nor leadership, nor communication: it's acting instead of waiting.
+#1102 | Steve Huynh | advice | RUlvn0dbA0k 3:20 | Take your promotion instead of waiting your turn
+He compares waiting to a carpool that keeps driving past your house: you can go downstairs and take your own car. Those who get their promotion take it; those who wait always wait longer than necessary.
+#1103 | Steve Huynh | advice | RUlvn0dbA0k 3:52 | Neither late hours nor silent fixes are enough
+Taking the wheel doesn't mean waiting for the manager to notice the effort or the late nights, or silently fixing what breaks. Saying "I was given a promotion" is passive and serves the employer; surprise promotions are rare and mostly at low levels.
+#1105 | Steve Huynh | method | RUlvn0dbA0k 6:41 | Clearly tell your manager you want to be promoted
+At the next one-on-one, say: I want to get promoted, help me understand where I stand and what it would take. Three outcomes: active support, reservations but a willingness to help (workable), or resistance and postponement. Good work doesn't speak for itself, it whispers.
+#1108 | Steve Huynh | anecdote | RUlvn0dbA0k 11:12 | Ben, an excellent coder stuck at senior for 6 years, was playing a different game
+By being invited to design reviews among principals (choice of distributed databases, caching strategy, 100x traffic, capacity, product impact), Ben understood that being a better senior doesn't lead to the next level. He had to show broad architecture, cross-cutting projects and business impact.
+#1109 | Steve Huynh | criterion | RUlvn0dbA0k 11:44 | A promotion is the argument that you deserve a bigger scope
+You don't prove that you excel at your current scope, but that you're ready for a bigger one. That means progressing in uncomfortable areas.
+#1110 | Steve Huynh | method | RUlvn0dbA0k 12:18 | Review the criteria of the next level and address the gaps
+Take the company's expectations by level, review them with your manager, expect items that are missing or require a lot of work, and don't ignore them to redo what you already know how to do. Doing more of the same doesn't close a gap.
+#1111 | Steve Huynh | opinion | RUlvn0dbA0k 13:57 | Wanting to get promoted and becoming better are compatible
+The advice "don't aim for promotion, get better" (against promotion-driven development) often comes from people already promoted, like the rich person who says money doesn't buy happiness.
+#1113 | Steve Huynh | advice | RUlvn0dbA0k 15:04 | Waiting costs more and more
+Like dynamic pricing: the requirements don't go down, neither does the competition, and the window of accomplishments that count moves forward, so your successes from a year ago fade away.
+#1114 | Steve Huynh | anecdote | RUlvn0dbA0k 16:12 | Submit your packet without waiting for the next launch
+A senior at Amazon was waiting for a project's metrics, then the project was canceled, reorg, new manager. Steve badgered him to submit: promoted on the first try, to one of the hardest levels. No risk: a rejection at least confirms the direction. Steve estimates that he had lost about a million dollars by waiting.
+#1119 | David Markley | method | RhGbvprFzGw 4:25 | First check that you're performing before talking about levels
+If the manager says not to think about levels for now, clarify: am I meeting or exceeding expectations? Many wrongly believe they're doing well. Once that's confirmed, propose areas or projects and ask whether they're valuable to them, because the worst thing is working on what they consider useless.
+#1128 | David Markley | advice | RhGbvprFzGw 13:39 | Ask early for a review by a principal engineer
+For an L6 or a senior L5 (Amazon, but valid elsewhere), request a design review from a more senior engineer, as early as possible. Even if it goes badly, you become visible to the principals and get feedback; a design that was reviewed and then delivered is a good argument with your manager.
+#1130 | Steve Huynh | anecdote | RhGbvprFzGw 15:15 | Close the loop with the principal who reviewed your work
+Steve, a former principal at Amazon: many asked for his review to check the box, then silence, and later asked him for year-end feedback. Come back and share the results after receiving advice, otherwise the principal has nothing to say about you.
+#1172 | David Markley | opinion | RhGbvprFzGw 1:11:19 | Staying mid-level and happy is acceptable, stagnating without thinking about it isn't
+The debate exists at Amazon about SDE2 as a terminal position. If the person delivers and has chosen to put their energy elsewhere, great; David made the mistake of assuming that an SDE wanted to move up. But never having assessed why you do what you do is a red flag.
+#1173 | Steve Huynh | anecdote | RhGbvprFzGw 1:12:23 | Principal engineer is a different job from senior
+Steve, as a senior, told himself he had to become a principal; it's a completely different job, which he was lucky to prefer. David adds that it requires talking, communicating and coaching more, which is harder for quiet people.
+#1199 | Michael Novati (name inferred) | opinion | Rit15Cc9h_Q 0:00 (clip from S9ioPP-n-iI) | The best engineers are recruited through relationships, not through LinkedIn
+The five best engineers in the world aren't on LinkedIn. Very senior and very well-paid recruiters at the big companies maintain long-term personal relationships with them.
+#1207 | Michael Novati | anecdote | S9ioPP-n-iI 0:33 | His rise from intern to E7 at Meta came from total investment driven by the vision, not by compensation
+Michael Novati went from intern to E7 at Meta in 6 years by giving almost everything to the company, to the point of nearly living at the office. He wasn't trying to check boxes or earn more, but to contribute as much as possible to the vision. The visible impact created a snowball effect that sustained the effort.
+#1208 | Michael Novati | criterion | S9ioPP-n-iI 1:41 | The step from E6 to E7 is the hardest, with about 1% of the company at that level or above
+At Facebook, E5 (senior) is a terminal level where you can stay, and reaching E6 already takes effort. E7 had expected archetypes, such as the specialist or the "fixer" who writes very little code but saves hundreds of millions. Fitting no archetype, Novati had no model to compare himself to: he needed broader impact than a typical E6 and the support of the leaders.
+#1213 | Michael Novati | anecdote | S9ioPP-n-iI 7:48 | His first review below expectations pushed him to seek influence, with a technical summit
+Around 2016, he received less than "meets all" for the first time: they wanted him to go beyond code and have more influence in order to aim for E8. He organized an in-person "code health summit", bringing together 10 to 12 people leading migrations and infrastructure projects. The following half he got "exceeds expectations" with an E8 trajectory.
+#1216 | Michael Novati | criterion | S9ioPP-n-iI 11:41 | At the highest IC level, you're recognized for making others better more than for your volume of code
+The few VP-level ICs that Novati knows still code, in varying amounts. He is known for his volume of code, they for the fact that a conversation with them makes you better. Some write a few lines a year after untangling problems with many dependencies and finding the single point to touch.
+#1294 | Demetri Spanos | criterion | UqXg5l-8VZY 1:39 (clip from DF5M5CJi9sM) | Senior decisions have long-lasting consequences that are hard to measure
+A junior task (a feature, bugs) has a clear success. When you're more senior, you choose systems to adopt whose effect is hard to isolate (rewriting in Rust: is the gain due to the language, the rewrite, the load?). That's where intuition counts.
+#1301 | Demetri Spanos | criterion | UqXg5l-8VZY 12:07 (clip from DF5M5CJi9sM) | People delegate to trusted humans who propose options
+A senior says for example: "we need to improve P95" and expects five avenues from a more junior person, in order to weigh the business impact (cloud cost included). Stay useful to those who want to delegate.
+#1313 | Steve Huynh | anecdote | UxgGrO9GBvY 12:43 | It took him five tries and 8 years to reach L7 at Amazon
+He recounts a long and painful path in reply to someone stuck at the same level for 6 years.
+#1314 | Steve Huynh | advice | UxgGrO9GBvY 13:16 | Don't change teams if the change needed is within you
+An engineer he knew, technically solid, delivering on time and comfortable with ambiguity, but condescending, changed teams and companies without getting promoted, always for the same reason. You take your flaws with you. If the same feedback keeps coming from one company to the next, maybe it's you.
+#1315 | Steve Huynh | method | UxgGrO9GBvY 13:49 | Treat a promotion rejection as a map and build a plan on it
+Large companies generally say why you failed. Once you've recovered, build a plan that targets exactly that feedback; the next failure will give more precise and actionable feedback. His own promotion only moved forward after he addressed his feedback in a structured way. High-level promotions are difficult: failing at first is normal.
+#1361 | Steve Huynh | criterion | XL-Tge8a2eg 1:38 | Promotions go through on evidence, not on effort
+The packets that pass easily show clear and undeniable impact; those that stall highlight how hard the person worked. Performing well at your level only proves that you're good at that level.
+#1362 | Steve Huynh | anecdote | XL-Tge8a2eg 2:45 | You don't need permission to act at the next level
+Blocked by an engineer from another team, one level above, whom he didn't dare bother, Steve wrote to him, on his manager's advice, a long email with the context and the Monday deadline; reply: "Okay". Very few things are forbidden by your level.
+#1363 | Steve Huynh | question | XL-Tge8a2eg 3:18 | How would someone two levels above you do your work?
+Coaching exercise: compare with the way the next level, then two levels above, would do the same work. Almost none of the differences require permission.
+#1364 | Steve Huynh | advice | XL-Tge8a2eg 4:57 | Keep performing at your level while aiming higher
+If your current responsibilities slip, people conclude you can't handle more scope. In support, with hundreds of alerts per week, Steve prepared for interviews and did small dev tasks without neglecting his job, because he was applying internally.
+#1365 | Steve Huynh | method | XL-Tge8a2eg 5:31 | Cut the work of your level down to the required minimum
+Seniors who only do principal work (outside code) get low ratings, because they're evaluated on senior work. Refuse everything optional, find the minimum thresholds and do only that, with evidence of impact, to free up time for the next level.
+#1366 | Steve Huynh | method | XL-Tge8a2eg 6:35 | Choose a few big visible projects
+Reorged within Prime Video, as a senior, Steve preferred a big, highly visible project with an impossible deadline over a team whose main scope was many medium projects and legacy. A committee easily adds up the contributions to a single project; disparate projects are hard to compare and the easy solution is to refuse for "unclear impact".
+#1367 | Steve Huynh | example | XL-Tge8a2eg 7:41 | Have a punchy headline for your promotion
+A senior principal's headline: Amazon's first truly global service, Prime Video from 4 to nearly 200 countries in one year, a method copied by other branches. Steve's: launching multi-billion live sports by overhauling Prime Video's architecture, hundreds of systems, a fixed deadline. The question goes from "do they deserve it?" to checking the details.
+#1368 | Steve Huynh | method | XL-Tge8a2eg 8:47 | Condense your accomplishments, taking inspiration from promotion announcements
+Read the announcement emails for past promotions at your company, which sum up the contributions in one short paragraph, and turn yours into one or two sentences.
+#1380 | Steve Huynh | opinion | Xa0Dcxd-qA8 0:32 | Working harder on the wrong target doesn't move you forward
+Only the value created counts, not the effort. Working more on the same things amounts to hitting the same spot off the center of the target again and again. A hard worker's average reviews often come from that.
+#1428 | Sundas Khalid | criterion | XvtuW0UN4aA 41:42 | Work outside your role doesn't count toward promotion
+She realized that her volunteer work for women in tech didn't go into her promotion packet, which only counts work related to the role. At Google, she appreciated that diversity was carried by everyone and not by women alone.
+#1432 | Steve Huynh | criterion | Y-q6IP0_Gbg 0:00 | You have to operate at the next level before being promoted
+Most people stay stuck at the mid level because what got them there is no longer enough. To avoid the Peter principle, companies require you to work for a while at the next level before considering the promotion. When that level is a different job (taking on a leadership role, not just coding well), you do two jobs at once, hence burnout and getting stuck if you don't rethink your work.
+#1441 | Steve Huynh | criterion | Z9UrJdd2CFs 2:42 | Above senior, what counts is the projects, who knows, and the story told in your absence
+It isn't the engineer with the most depth who gets promoted: it's the choice of projects, who knows about your work and how your story lands in a room you're not in.
+#1442 | Steve Huynh | anecdote | Z9UrJdd2CFs 2:42 | Steve stayed senior for eight years
+It wasn't a lack of technical depth; it took him eight years to understand these rules.
+#1444 | Dave Anderson (name inferred) | opinion | ZjwmnXzfKHs 0:38 (clip from AJq-bo9tSCs) | Better to promote a little early than too late
+Someone promoted too early grows into the role or fails. Much worse: a high potential who should have been promoted a year earlier misses cycle after cycle for not checking the right boxes, gets discouraged and leaves.
+#1448 | Steve Huynh | anecdote | _HUqK9LaP0w 1:19 | Junior to senior in 3 and a half years, then 8 years to become principal
+He then earned more than 300,000 dollars more per year, and attributes the breakthrough to mastering the unwritten rules rather than to technology. He says he has conducted nearly a thousand technical interviews and sat on promotion committees at Amazon.
+#1481 | Carlos Arguelles | method | _ToZs0OVAUs 30:21 | The flywheel: deliver, earn trust, think big, act
+With the Leadership Principles: first deliver what's expected, on the planned date, which earns trust, a social capital to spend carefully. Then think big, then act fast (bias for action), which produces more results. If you're wrong, be self-critical out loud, which earns back trust. His career amounts to about six turns.
+#1482 | Carlos Arguelles | criterion | _ToZs0OVAUs 30:52 | Without accumulated trust, a big idea doesn't get through
+He sees people with good ideas who don't yet have the capital to get them accepted, and others who never take action.
+#1483 | Carlos Arguelles | criterion | _ToZs0OVAUs 31:25 | Good ideas without taking action leave you stuck
+He sees people who are stuck because they have great ideas but don't do the work to make them happen.
+#1486 | Carlos Arguelles | criterion | _ToZs0OVAUs 34:45 | Aim for 70% success: 100% shows you didn't aim high enough
+At Amazon, about 30% of goals are expected to be missed. If a team delivers everything, people ask whether it aimed high enough. The point isn't to seek failure but to accept that it happens.
+#1488 | Carlos Arguelles | anecdote | _ToZs0OVAUs 38:02 | Twelve years at the SDE2 level, then from senior to principal in 2 and a half years
+He didn't want to stay SDE2: he was doing things that weren't helping him. He also failed his first principal application before getting it. Careers aren't linear, even if LinkedIn makes it look that way.
+#1490 | Carlos Arguelles | anecdote | _ToZs0OVAUs 39:41 | Letting others benefit from his lessons led him to principal
+What changed his level of action: going from fixing his own service to helping other teams not repeat the same mistake.
+#1492 | Carlos Arguelles | anecdote | _ToZs0OVAUs 42:25 | Working only on his technical skills stalled him at the L5 level
+He believed that writing better code was enough. Going from L5 to L6 required learning to influence without authority; after that, influencing ever larger scopes by articulating ideas and convincing people.
+#1494 | Steve Huynh | anecdote | _ToZs0OVAUs 44:38 | Customer obsession was enough for Steve to make senior
+Steve first believed that engineering was a matter of knowledge. He went from mid to senior mostly by insisting on the customer and getting his teammates to serve them.
+#1538 | Ethan Evans | criterion | aTshQwxKk4Q 3:57 | The signs of high potential: curiosity, creativity and ambition
+Beyond intelligence, which is common, he spotted those who look beyond what they were asked, driven by a passion to dig deeper or to create. They build, test or ask questions, unlike those who do their job and go home (which there's nothing wrong with). The signal is that they want to do what others would call work without being made to (4:34 and 5:09).
+#1539 | Ethan Evans | criterion | aTshQwxKk4Q 5:09 | Push the boundaries without necessarily breaking the rules
+High potentials question boundaries: they don't necessarily violate a rule but they insist and find permitted ways to move forward. Ethan quotes "the reasonable man adapts himself to his environment, therefore all progress depends on unreasonable men": a dissatisfaction with the status quo, whereas "that's just how it is" rarely leads to a breakthrough.
+#1545 | Ethan Evans | opinion | aTshQwxKk4Q 13:31 | If you don't take risks, you get overtaken
+Some who take risks will fail, but others will succeed, through talent or luck, and claim talent; they will move up faster than those who stayed on the safe path. Being a high performer involves some gambling.
+#1552 | Ethan Evans | anecdote | aTshQwxKk4Q 24:43 | Ethan was promoted to VP after a failed launch
+Bezos's letter was never published, but he later promoted Ethan to VP (Bezos approved all VP promotions) because he had shown he could handle a crisis and handle Bezos himself, without fleeing or being a yes-man. Senior executives lack people who don't always say yes.
+#1607 | Steve Huynh | criterion | c3pzcV9yi24 6:41 | Promotion recognizes the ability to handle a broader scope, not good work
+Being promoted isn't the reward for a job very well done: it's the recognition that you can take on more scope. Since your old role would feel like a vacation, act as if you had just been promoted: drop the nonessential, do very well what has impact and accept not doing the rest.
+#1643 | Steve Huynh | advice | e2hf--WnJ-Y 3:50 | The best insurance against layoffs is to be among the best
+Running just a little faster than the slowest person on the team is no longer enough. The best are rarely laid off, and even when a whole division is cut, they're often warned in advance so they can find a landing spot.
+#1775 | Tuomas Artman | opinion | g8iO2Z-oJDY 13:22 | In large companies, the promotion game diverts from the product
+Beyond about a thousand engineers, everyone feels their contribution weighs little and focuses on their promotion and salary. People follow the rubric and invent projects that are useless to the company but impressive on paper in order to get promoted.
+#1808 | Steve Huynh | opinion | gF_JUryYxe4 2:14 | Those who get promoted find their internal "product market fit"
+They aren't always the hardest working or the most gifted, but those who connect what they can do that's distinctive to problems that people absolutely want solved. Ask about pain, not performance, and develop the skills that solve costly problems.
+#1821 | Steve Huynh | criterion | gZ2V5VtwrCw 19:56 | Truly caring about your work (ownership) eventually shows
+Steve connects what Muratori expects to Amazon's Ownership Leadership Principle: act like an owner, and the stock received is supposed to encourage that. You don't maintain what you don't care about, even if you claim otherwise, and maintenance debt piles up. Whatever the field, if you truly care about something, someone will notice.
+#1863 | Steve Huynh | criterion | gZv6QSUZNQg 9:55 | Going from waiting to making things happen earns a "bias for action" reputation
+Moving work forward makes you deliver more and gives you a reputation for acting. Getting more work than your peers means you're operating at a higher level, sustainable if the pace is. He points out that all of this is useless if your work isn't visible.
+#1869 | Steve Huynh | criterion | gd_q_evF6QI 4:23 | On the way to the senior level, what holds you back is often behavior
+At first the bottleneck is technical knowledge and team-specific knowledge, for several years. Around senior, what holds you back is often written and oral communication, an uncultivated reputation, the lack of root cause analysis, the refusal to mentor and grow others. Technology remains important, but ignoring the rest because you're "a coder" holds back your career.
+#1882 | Steve Huynh | advice | gd_q_evF6QI 13:11 | Reorgs and mergers open up opportunities
+After departures there is more scope; a merger creates projects to eliminate duplicates, and they need leaders. It's an earthquake that also opens a rebuilding phase, valuable if a lack of scope was blocking the promotion.
+#1893 | Steve Huynh | criterion | gd_q_evF6QI 20:51 | Growing others is a promotion criterion because you multiply your reach
+The staff level requires being very strong as an individual contributor and growing others. By multiplying yourself, you make copies of yourself, with a return that multiplies over time.
+#1981 | Utsav | method | hQPrILnHlpQ 5:30 | A 1, 3 and 5 year roadmap reviewed every quarter
+Write down where you see yourself in one, three and five years, then build the route with your manager and your mentor: milestones, support needed, types of projects and challenges, technical and interpersonal skills to improve. Check in every quarter with the manager, look for the cause of gaps and adjust. After each promotion, adapt the roadmap to the new expectations.
+#2017 | Steve Huynh | advice | hc8X6RDh4ns 0:00 | You can't work around an uncooperative manager for a promotion: change teams
+With a manager who doesn't support you or who is incompetent, no workaround strategy works. You have to find another team.
+#2044 | Michael Novati | anecdote | i8xSpSwm-90 3:17 | Individual output has a ceiling: go through others
+Having gone from intern to principal at Meta in 6 years by being the "coding machine", he hit a wall; the feedback was to widen his influence, not to code more. He organized a code health summit bringing together a dozen people in charge of difficult migrations, which earned him the step up.
+#2055 | Uncertain | criterion | iRij6nd1DgI 0:00 (clip from AJq-bo9tSCs) | Reward results, including those due to long days
+Someone who delivers successful project after successful project deserves a higher level. If it's by working 12 hours when others work 8, you don't punish the latter but you reward the former, even if efficiency counts too.
+#2075 | Steve Huynh | anecdote | jSleBySk9sI 3:18 | Senior at Amazon, well rated but at a standstill
+He had good reviews but was buried under projects he already knew how to do. When he finally asked for scope, his manager's first reaction was: but you're doing so well where you are. That, according to him, is the voice of a company that benefits from your stagnation.
+#2102 | Steve Huynh | anecdote | k65UW0gjsgU 0:00 | Promoted to principal in 2020 after five failures in four years
+Having joined Amazon in 2006 as a support engineer, SDE1 in late 2007, SDE2 in 2009, senior in 2012, he believed he was ready for L7 in 2016. He had advanced on instinct and didn't know how to get unstuck; the success did him less good than the five failures had done him harm.
+#2103 | Steve Huynh | opinion | k65UW0gjsgU 2:13 | Promotions aren't a meritocracy but a process
+Russell works evenings and helps everyone hoping to be noticed; Matt, average and unpleasant, knows the promotion process inside out: you can't say who will get through first. A process is imperfect, but can be broken down and optimized.
+#2104 | Steve Huynh | method | k65UW0gjsgU 2:46 | Learn the promotion rules and follow their changes
+Ask your manager, promoted coworkers or the HR partner. The L7 process changed three times during his attempt; unaware that one step had moved to his manager, they missed it, which cost him a 6-month cycle. Your career is your responsibility.
+#2105 | Steve Huynh | criterion | k65UW0gjsgU 3:53 | A promotion rewards proof of the next level, not performance at the current level
+Lance, an excellent coder liked by everyone, wasn't getting support from his reviewers. Tech is "anti Peter principle": you have to demonstrate the competence of the higher level before the title, through several pieces of evidence of a broader scope. He took on more than planned on his next project and was promoted 3 months later.
+#2106 | Steve Huynh | criterion | k65UW0gjsgU 5:29 | Concrete evidence beats praise
+Like a surgeon with a 95% success rate compared with another who only has good reviews, precise data beats recommendations. Steve has seen packets sent back because they were filled only with qualitative assessments.
+#2107 | Steve Huynh | example | k65UW0gjsgU 6:02 | Bad and good peer feedback in a promotion packet
+Bad: "Steve is an excellent engineer", "without him the project would have been late": the contribution is neither isolated nor tied to the next level. Good: "he designed, coded and delivered a critical component that had to respond in under 10 ms versus 100 ms before, thanks to the idea that many responses could be precomputed".
+#2108 | Steve Huynh | method | k65UW0gjsgU 6:35 | Write in advance the feedback you want to receive, then work accordingly
+You generally know who will evaluate you. Draft what you would like them to write, even before delivery, act to earn it, and remind them when the time comes of what they saw. He does the same with the comments he wants under his videos.
+#2130 | Steve Huynh | criterion | kmnG5Fy8kEs 6:33 | Early-career expectations: a useful contribution as an intern, autonomy in one to two years
+No prior knowledge is expected, but going from zero to one and taking part in the development life cycle is. Intern: a meaningful contribution before the end of the internship. Junior: take part in all aspects and become independent in a year or two, depending on the team.
+#2132 | Steve Huynh | criterion | kmnG5Fy8kEs 7:39 | What sets you apart early in your career is how fast you become autonomous
+What sets you apart more than the content delivered is how quickly you contribute to the development life cycle independently, because the tasks given to beginners are deliberately small.
+#2134 | Steve Huynh | opinion | kmnG5Fy8kEs 8:44 | Getting promoted too fast is a risk
+Scope rises with the level; unprepared, you run into performance trouble and struggle to find a job at that level again. An intern promoted to senior would get a rude awakening at the next review. You control your skills, not luck.
+#2135 | Steve Huynh | advice | kmnG5Fy8kEs 10:22 | To aim for principal, first excel at your current level
+You don't skip steps, like belts in martial arts; experience is part of the criteria. Aiming two levels up without meeting present expectations costs energy, blocks the promotion and exposes you to performance problems. Exceed expectations as SDE1, move to SDE2, start again.
+#2141 | Steve Huynh | opinion | kpK1YHq2iUg 0:00 | Becoming senior fast is the best insurance against layoffs
+In 2023, 250,000 people in tech were laid off, 50,000 in 2024 as of the date of the video; apart from shutdowns of entire businesses, the lowest performers and the low levels go first, and hiring is mostly for seniors. "Senior is the new junior."
+#2142 | Steve Huynh | anecdote | kpK1YHq2iUg 2:49 | A bad manager made him miss his principal promotion by forgetting a simple click
+In 2016, senior for about 4 years and the best engineer of the 4 teams in his organization, he reminded his manager "Bob" one month, one week, the day before and the day of the deadline; the review request was never submitted. He no longer found his work fulfilling.
+#2146 | Steve Huynh | opinion | kpK1YHq2iUg 6:06 | Doing nothing is choosing not to be promoted
+He liked his product and his coworkers and thought he could work around a manager who didn't support him. Inaction is a choice with a cost; moving is painful but that's the price.
+#2147 | Steve Huynh | criterion | kpK1YHq2iUg 7:14 | The best promotion project is the one aligned with the company's needs and values
+Automation, scalable architecture and savings always seem the most deserving on paper, but work that isn't necessary can set you back. E.g.: automating tests is worth it if the team loses a lot of time testing by hand, not in the middle of a delivery deadline.
+#2150 | Steve Huynh | advice | kpK1YHq2iUg 9:56 | Develop a nose for impact by identifying what the company values
+If you don't know what your company values and what it needs, start by finding out.
+#2151 | Steve Huynh | example | kpK1YHq2iUg 11:02 | The classic mistake: putting everything into the next-level project and neglecting your job
+The cross-cutting project succeeds and you get congratulated, but you coded little, neglected maintenance and operations and missed team meetings: an average rating and no promotion. Especially true for staff and principal, jobs often very different from senior.
+#2152 | Steve Huynh | method | kpK1YHq2iUg 11:35 | Put about 75% of your capacity into the promotion project and keep the rest for your level
+Before aiming higher, have become very efficient at your level so that day-to-day work costs little. Annual reviews focus first on the expectations of the current level; you have to do both.
+#2227 | Steve Huynh | method | lbhnKnzb3I4 7:38 | To get promoted, be the world's worst criminal: leave evidence everywhere
+A promotion is the argument that you can take on more than the scope of your level. Reputation ("I call Steve, he'll do what's needed") is qualitative and could describe anyone. You need artifacts: design documents and commits for a complex solution, root cause tickets and fixes for operations.
+#2231 | Steve Huynh | advice | lbhnKnzb3I4 10:56 | Coming back with a promotion: interview like a stranger
+You should already have been on the path to promotion before leaving, and since then have solid examples showing you operate at the higher level. Interviewers look for real progress, not a summary of already known performance.
+#2279 | Gergely Orosz | anecdote | o7Asyo9s2_M 35:36 | Conference talks that don't help the team don't count toward promotion.
+At Skype, he had given more conference talks than his team and was told he was meeting expectations. The staff engineers, for their part, went to conferences with a goal agreed with their manager: for example recruiting senior platform engineers at Droidcon. Same logic for LinkedIn or YouTube posts: it doesn't penalize you but won't be taken into account.
+#2280 | Gergely Orosz | criterion | o7Asyo9s2_M 36:10 | Growing professionally isn't the same as bringing value to the company.
+Don't confuse the output (a talk) with the intended value. The company can only reward what helps it, since you're paid because you bring in more than you cost. It's acceptable to do things that are useful only to yourself, knowing they won't be rewarded.
+#2298 | Steve Huynh | criterion | oLzj67H-OHo 4:56 | At the senior level and beyond, impact is measured by what you enable in others
+Past a threshold, technical skill is no longer what holds you back. Ask yourself whether people want you in the room or are relieved you're not there, whether a basic question makes someone feel smart or stupid, and whether a disagreement in a PR aims to help understand or to be right.
+#2376 | Steve Huynh | criterion | pURzxK34hP8 0:36 (clip from s0h3nkvx-cQ) | Potential is the trend, not the absolute level
+Alice always delivers well; Bob is inconsistent and shifts the blame elsewhere; Chad botched his first projects but his last five are on the way up. Chad is judged to have the higher potential because managers project the trend into the future. After a mistake, treat it as a starting point, own it and turn the curve around.
+#2377 | Steve Huynh | advice | pURzxK34hP8 1:19 (clip from s0h3nkvx-cQ) | Show progress without relapse
+A pattern of improvement without regression gets you classified as "high potential" even without the best absolute performance. With inconsistent performance, no one can draw the curve.
+#2387 | Kun Chen | example | q3ca41YIZjc 13:12 | Building, without being asked, a tool useful to the team
+At Bing, the product team was getting complaints about bad results but couldn't easily see where people clicked for a query. Kun, a junior engineer (level 59), built the tool, which became very popular. That autonomy and initiative earned him his first fast promotions.
+#2391 | Kun Chen | advice | q3ca41YIZjc 17:07 | Doing only what you're assigned doesn't justify a promotion
+A junior shouldn't assume they should only do what they're given. Identify problems of users, the team or the company and tackle them; if you bring value, the work finds its place and you grow. Steve says many people ask him what to do when their manager doesn't assign them scope.
+#2392 | Kun Chen | advice | q3ca41YIZjc 18:13 | First cover the fundamentals, then free up time
+Doing the basic expectations well is the minimum; it's because he finished fast that he had free time. According to him, it's very rare for a junior to be taken up 100% by deadlines.
+#2405 | Kun Chen | example | q3ca41YIZjc 39:59 | From senior to staff: product impact and strategic influence
+He got the games platform on Messenger to take off all the way to product-market fit, by going to see studios and taking part in product decisions, beyond a senior role.
+#2406 | Kun Chen | criterion | q3ca41YIZjc 41:42 | Go to the business bottleneck, even outside your job description
+Making product decisions wasn't expected on his team, but product-market fit was the bottleneck. Without that the project would have been less successful and he wouldn't have been promoted.
+#2408 | Kun Chen | opinion | q3ca41YIZjc 43:21 | The title doesn't change what you have to do
+Since that project, whether he is an engineer or something else, he always does the most useful thing for the success of the business, seeing himself as a smart person who can play a big role.
+#2409 | Kun Chen | example | q3ca41YIZjc 44:28 | From staff to E7: evolving a platform's strategy
+He played a big role in the shift from a turn-based games platform in Messenger to a Facebook-scale ecosystem (News Feed, game streaming) and in streamlining the strategy.
+#2410 | Kun Chen | method | q3ca41YIZjc 45:02 | Constantly ask yourself how to get to the next level up
+When a project runs by itself, he worries that he is no longer adding value. He then looks for step changes: not more of the same thing, but rethinking the story and the strategy (45:35).
+#2460 | Steve Huynh | example | q5oD3hxNTn8 12:02 | Replace "when will I be promoted?" with "what would need to be true?"
+Asking for a date requires a commitment that the manager dodges ("titles will come"). Say: "My goal is to be a senior one day, what would need to be true for me to get there?". Then rate yourself on each criterion of the level guidelines and ask them to confirm or not.
+#2461 | Steve Huynh | method | q5oD3hxNTn8 12:36 | Rubric, cross-rating, quarterly focus, no date or ultimatum
+Name the target level in a one-on-one, rate yourself privately on the rubric, have the manager rate you; everything below the bar becomes the quarter's focus, tracked in one-on-ones. Don't impose a date or an ultimatum. If the honest timeline is two years or more, you have time to change teams or companies.
+#2531 | Steve Huynh | criterion | s0h3nkvx-cQ 0:33 | In calibration meetings, who worked the hardest is rarely discussed.
+He spent years in the rooms where managers debated promotions and performance exits. They look for subtle signals there, which you don't know about until you've been inside. You're judged constantly at work.
+#2533 | Steve Huynh | criterion | s0h3nkvx-cQ 3:20 | Potential is the trend of performance over time.
+Alice always delivers well, Bob is inconsistent and makes excuses for himself, Chad started very badly but has been progressing for five projects without reaching their level. In case of a forced layoff, it would be between Bob and Chad, and Steve would cut Bob. Performance is velocity, potential is acceleration: Alice is very high-performing but low-potential.
+#2536 | Steve Huynh | criterion | s0h3nkvx-cQ 7:10 | Those who take responsibility are seen as high performers.
+It's not about working more but about showing you care about your work instead of doing the bare minimum.
+#2618 | Carlos Arguelles (name inferred) | advice | tQJ33dY8xiY 0:00 (clip from _ToZs0OVAUs) | Coding better isn't enough to advance
+The person believed that writing better code would be enough and neglected the non-technical. Software is a team sport: you have to build relationships. A good part of their move from L5 to L6 consisted of learning to influence bigger and bigger scopes.
+#2619 | Kun Chen (name inferred) | opinion | tvHMMIDMnHE 0:00 (clip from q3ca41YIZjc) | When a project runs by itself, look for how to add value
+Many see chaos as a flaw and dream of calm waters. This person, on the other hand, panics when everything is rolling: if the project advances with or without them, they're no longer bringing value. They then look for how to take it to a whole other level, or do something else more useful.
+#2624 | Steve Huynh | criterion | uUKAVfIahCY 0:32 | Growing others is key evidence for a promotion
+At high levels you're expected to grow the people around you: passing on your skills shows you're becoming a force multiplier instead of simply working more. The student gains a skill, you get the credit for their progress and the satisfaction.
+#2630 | Steve Huynh | anecdote | uX719LQBLXw 3:53 | Mistake 2: he confused volume of work with performance
+In his first years, he believed he was high-performing by taking on the most bugs, code and tickets. But without him someone else would have done it. You have to do your share, but closing 45 or 60 tickets a year changes nothing, especially at the cost of sacrifices.
+#2631 | Steve Huynh | criterion | uX719LQBLXw 3:53 | Fast promotions come from a nose for differentiated impact
+Those who get the best ratings have an impact that is disproportionate to their level ("nose for impact", Rahul Pandey's expression). Examples: a refactoring that prevents defects, or looking for the root cause of a family of tickets that wake up the team.
+#2650 | Steve Huynh | criterion | v3Pn71WQmOI 16:04 | A problem is next-level if you wouldn't give it to a junior
+The solutions are often unglamorous, but knowing what to watch in production and anticipating operational problems takes experience. An internal service is still high stakes.
+#2666 | Steve Huynh | criterion | v3Pn71WQmOI 38:03 | Resolving a cross-team blocker at your own level proves the senior level
+When a team has its own roadmap and you have goals that conflict with it, getting it to move yourself shows you're at least senior. Going through your product manager or your management chain gives a weaker example of influence than direct contact with your counterpart.
+#2761 | Steve Huynh | figure | wc9gBBybgLw 7:41 | More than 99% of Amazon engineers fit in four levels
+SDE 1 (straight out of school), SDE 2 (a few years), SDE 3 (senior) and principal like him. Conducting interviews keeps level calibration up, also useful for feedback during reviews and promotions.
+#2771 | Steve Huynh | anecdote | xV6j2Dxvoxw 0:00 | More than eight years as a senior before making principal; he thinks he lost 3 to 4 years
+Mentors, books and the internet gave him only part of what he needed to know.
+#2772 | Steve Huynh | criterion | xV6j2Dxvoxw 1:10 | Staff or principal: a technical leader whose reach covers several teams
+Their influence touches about 50 to 150 engineers, and these levels represent, according to him, the top 1 to 2% of engineers at the FAANG companies. Some places call a good senior "principal".
+#2773 | Steve Huynh | criterion | xV6j2Dxvoxw 1:43 | Without a need for a principal in the organization, the promotion is nearly impossible
+The CTO of a startup may already be playing that role, or principals already cover the team. Two teams on a project that is going well support 1 to 3 seniors and no principal. Don't depend on a departure or a scope expansion: move.
+#2776 | Steve Huynh | criterion | xV6j2Dxvoxw 4:26 | Being an excellent senior is necessary but not sufficient
+You need technical influence over several teams and dozens of engineers: impact limited to a team of 10 doesn't show you're in the top 1%.
+#2780 | Steve Huynh | method | xV6j2Dxvoxw 7:11 | The sequence for making principal
+Be where a principal is missing, under a manager with multi-team reach who has already promoted some and supports you; be a senior clearly above average; then plan with them a highly visible cross-team impact. Otherwise, change teams or companies.
+#2781 | Steve Huynh | anecdote | xV6j2Dxvoxw 7:43 | He regrets his title, not his years of experience
+It took him several years to bring together the right conditions, without those years being wasted: he says he is hardly any stronger than as an engineer four years earlier.
+#2786 | Ethan Evans (name inferred) | advice | xsDgipDQhUM 0:00 (clip from aTshQwxKk4Q) | Without risk-taking, you get overtaken
+Some who dare fail; others succeed, through talent or luck, claim talent and move up faster than those who stayed cautious. Wanting to be a high performer involves some gambling.
+#2797 | Steve Huynh | example | zSEgcrsrgUk 2:49 | A coworker gets all the good projects: what to do
+Bad reaction: complaining about favoritism, waiting to be noticed. Good: ask to follow the project ("can I join the planning meetings?"), tell the manager "I want to lead the next initiative, what do you need to see from me?", spot an ignored problem, prototype and write it up to create your own visible project. If nothing changes, resume, interviews and leave.
+#2805 | Steve Huynh | method | zSEgcrsrgUk 12:17 | Start from the goal and work back to the first action
+For staff engineer: lead cross-team initiatives, so extend your influence, so write design docs used elsewhere, so look for high-impact topics this quarter; first step: study influential documents and ask their authors how they went about it.
+#2809 | Uncertain | criterion | zmGcJRYc03w 0:00 | The number one cause of non-promotion: your strength isn't valued there
+Often, your strong point isn't valued by that team, that project and that manager at that time. Fighting won't change anything: wait for a change of manager, or move to a project or a team that values that talent.

@@ -1,0 +1,466 @@
+#63 | Steve Huynh | advice | 0y6ausItcx4 0:00 | If you don't know what you want, others use you for what they want
+A manager for their goals, a company for its vision, a family for its idea of success: you become an NPC in someone else's game. You need the same clarity as Amazon has with customer obsession.
+#64 | Steve Huynh | question | 0y6ausItcx4 1:06 | If you could have only one thing in your career, what would it be?
+A coaching question that forces you to be specific: "success" or "happiness" is too vague. Follow-ups: staff at a FAANG at 35, your own startup, $1M in compensation? What does an ordinary Tuesday look like in that life?
+#80 | Steve Huynh | opinion | 1QF-3dchcL8 11:02 | Don't switch companies for a bit more money at an advanced stage
+Going to Meta, Coinbase or Stripe could have brought hundreds of thousands more, but at his stage that hardly increases the odds of a big promotion and quality of life could drop. As long as compensation is at market or better over time, he stays and devotes his free time to YouTube.
+#90 | Steve Huynh | method | 24zp6pabmrk 3:48 | Define success concretely at 1, 5 and 10 years
+Like when you daydream about winning the lottery and detail the cars, houses and loved ones. Then judge each career decision by whether it helps or hurts these targets, so as not to drown in the day-to-day.
+#93 | Steve Huynh | advice | 24zp6pabmrk 7:05 | Happy at level L5: well done, but leave room to change your mind
+People acknowledge having changed a lot in ten years but underestimate their future changes. In 2013 he was a senior, single, with no children, mortgage, dogs or YouTube channel.
+#175 | Steve Huynh | opinion | 3gk93625r-o 12:46 | Changing employers raises income on average, but the concrete situation decides
+Studies show that changing companies increases career earnings, and he might have reached senior faster that way. He stayed because of significant unvested stock, fast promotions, a company growing exponentially and a long bull market. Had these variables been reversed, he would have decided otherwise.
+#181 | Steve Huynh | opinion | 3gk93625r-o 21:40 | Luck played a big part, but you can manufacture some of it
+Steve says he has been incredibly lucky and wishes younger people the same luck, or that they manufacture part of it through smart choices. He also notes that beyond money, Amazon gave him invaluable growth.
+#185 | Kun Chen (name inferred) | advice | 4MiDYf34yeE 0:00 (clip from q3ca41YIZjc) | Going back from manager to IC shouldn't be a worry
+Some fear how others will see them when they become an individual contributor again. On the same team, trust and relationships already exist, which lets you regain strong influence right away. The advice is not to worry about it too much.
+#231 | Stefan Mai | advice | 58mpmDJkFI8 20:26 | Choose a specialty as a draft for 2 or 3 years
+Most people change over the course of a career, so there's no need to be sure. Give yourself a precise hypothesis to dig into for 2 or 3 years, knowing that new opportunities will open up. Precision has a lot of value in the current market.
+#236 | Stefan Mai | advice | 58mpmDJkFI8 26:33 | Becoming a manager is as much a personal transition as a professional one
+The transition changes how you see the world and derive value from your work. Before attempting it, talk to managers in your organization or to friends who have been through it, and make sure you have good reasons and good support.
+#237 | Stefan Mai | anecdote | 58mpmDJkFI8 27:06 | Choose the path where you stand out the most
+Stefan thought he could easily reach staff level, maybe principal, without being a world-class engineer. He stood out through empathy and understanding of people, took on leadership responsibilities and then sought a sponsor. He made many mistakes and only felt comfortable about two years later.
+#238 | Stefan Mai | method | 58mpmDJkFI8 30:25 | Review the pivotal moments of your path, including outside work
+Asked about his turning points, Stefan names several: a crisis line at university, agency consulting, the move to machine learning, Facebook, then startups. Auxiliary experiences often count without our thinking about it.
+#240 | Stefan Mai | anecdote | 58mpmDJkFI8 31:33 | Agency consulting made him aim for big tech
+He built oversized AWS infrastructure for his clients, a sign that he wanted deep technical problems with high impact. He also saw that a consultant doesn't have the trust or authority of an internal member.
+#242 | Stefan Mai | anecdote | 58mpmDJkFI8 33:45 | Looking for meaning beyond money led him to Facebook
+Tired of optimizing cents per purchase at Amazon, he joined a team that dismantled trafficking networks and helped suicidal people. He specifies that he had the opportunity and the financial means to take that risk.
+#292 | Steve Huynh | opinion | 67SDQQipZJc 2:09 | In boom times you're a fox, in a crisis you have to be a hedgehog
+When money is easy, companies make bets and grow; in a crisis they go back to basics and cut costs, people first. Employees should do the same.
+#301 | Steve Huynh | advice | 67SDQQipZJc 10:24 | After a layoff, draw lessons if peers were kept
+If the whole team is cut, there was nothing you could do. Otherwise, reflect on why: the distracted, low-quality work, the unreliable, those on bad terms with their manager or hard to get along with leave. Nobody is safe.
+#307 | Steve Huynh | advice | 6cxK0CCnfy8 2:12 | Senior is a legitimate terminal level: start from the lifestyle you want
+If you want a good balance, little stress and enough money, there's no need to push higher. But life changes fast (family, loan), and "senior" is a very wide band: some small companies give it as a retention tool, elsewhere it's close to staff. $130,000 remote is good, but in the United States you can triple it with a comparable balance: keep developing your skills.
+#308 | Steve Huynh | criterion | 6cxK0CCnfy8 3:18 | Join a startup: for the variety or the bet on a x10, not for the average
+Most startups don't produce a big payoff and at best pay like a stable corporate job. Two valid reasons: gaining broad experience (coding, managing, marketing, support) with visible impact, or trying to multiply your salary by ten, impossible at a traditional company.
+#309 | Steve Huynh | opinion | 6cxK0CCnfy8 3:51 | Big companies offer underrated scale and quality
+Software at large corporations reaches more users, is bigger and more robust, and attention to quality exists there. From what he hears, those who move from a big to a small organization are often shocked by the drop in code quality.
+#319 | Uncertain | advice | 79bFC3V19V4 0:00 | Run toward growth to progress fast
+For fast career growth, spot where the growth is, immerse yourself in it and accept change. You also have to look for how to make yourself and your team as fast as possible, and have an opinion about that. The idea is to understand where things are going (or seem to be going) and then commit to it fully.
+#321 | Maddy Zhang | anecdote | 7FKNmNYAP-4 1:06 | Maddy left Google for three reasons: bureaucracy, internal stack and friends leaving
+After 4 and a half years: safe decisions took months, with too many levels of approval; her team used an internal stack that couldn't be used elsewhere, which threatened her employability if she had to leave; and many friends, whose judgment she trusts, had already left.
+#322 | Maddy Zhang | advice | 7FKNmNYAP-4 1:40 | Keep transferable skills to stay hireable
+With an internal stack, Maddy feared, in case of a forced departure, not being at the level to get interviews and offers. She wanted to move to an industry-standard stack, for her career and to learn.
+#323 | Maddy Zhang | opinion | 7FKNmNYAP-4 2:45 | Golden handcuffs make leaving hard
+Big perks (gym, three meals, friends on site) create a way of life you're afraid to lose, and the company encourages you to build your whole life there. Maddy ended up wanting a life less tied to her employer.
+#328 | Maddy Zhang | opinion | 7FKNmNYAP-4 13:12 | A good team can make you complacent
+Liking your coworkers and your manager is lucky, and she would have been happy staying, but it kept her from asking herself what she really wanted next: it's a double-edged sword.
+#350 | Maddy Zhang | opinion | 7FKNmNYAP-4 36:53 | She keeps engineering as the priority despite content creation
+Very risk-averse, she would find it stressful to depend on an algorithm for her whole income, and she likes coding and being employed. Even if content paid more, she wouldn't switch; having both makes her happy.
+#357 | Maddy Zhang | anecdote | 7FKNmNYAP-4 47:55 | She wanted to be a biologist, but not to do long graduate studies
+Passionate about marine biology, her team won the national Ocean Science Bowl competition in her senior year of high school. She gave it up because a good job in biology often requires a master's, a PhD or med school.
+#359 | Steve Huynh | figure | 7MvOihYAl30 0:38 | Role matters more than language for pay
+According to the JetBrains survey, Scala, Go and Kotlin lead to the highest salaries, then C++, shell, Java and Python, but the job you hold weighs far more than the language chosen. Desktop (53% of code) stays just behind web (58%), far ahead of mobile (30%).
+#360 | Steve Huynh | opinion | 7jKH8ROESz0 0:00 | Volatility is the new normal: there will be cuts and hires
+Companies eliminated tens of thousands of jobs betting on AI, then less than a year later are hiring for those same roles. The point is to be on the right side of the change.
+#366 | Steve Huynh | opinion | 7jKH8ROESz0 5:37 | Reliability and operations are in high demand
+Those who keep the systems up aren't laid off. Testing, operations and reliability are merging, and "AI SRE" is a very sought-after job; dynamic systems are an area where AI has made little progress for now.
+#368 | Steve Huynh | method | 7jKH8ROESz0 7:15 | Against layoffs, move toward the work others avoid
+Start with on-call: be on the call, limit the damage (rollback, failover), try the fixes one by one while documenting each result, then volunteer for the postmortem and get to the root cause.
+#393 | Gergely Orosz (name inferred) | advice | 9LPIIrAS3Gw 0:44 (clip from o7Asyo9s2_M) | When choosing a company, assess its energy level
+Ask yourself how much energy you have yourself (and recharge it if needed), and how much the company you're joining has: in a high-energy place, you go much further.
+#395 | Steve Huynh | anecdote | AIs9mQaerZE 0:00 | Steve leaves his $650,000 principal role at Amazon
+After 18 years at Amazon, he leaves in 2024, while the tech market is turbulent and the job would have paid about $650,000 that year, to make content full time with a team and a studio. His new goal is to help 1 million people grow their careers.
+#397 | Steve Huynh | example | AIs9mQaerZE 4:27 | Check the floor before quitting your job
+In late 2023 and early 2024, his content income was on pace to exceed what he earned at Amazon: he knew his income wouldn't fall to zero. The risk still exists but it's calculated, and he is betting on himself.
+#399 | Steve Huynh | method | AIs9mQaerZE 8:16 | Two-way doors: decide quickly; one-way: slow down
+Most decisions are reversible: make them quickly and without agonizing. The few that are irreversible or painful to undo (marriage, children) require examining them from every angle. Telling the two apart comes with experience.
+#400 | Steve Huynh | example | AIs9mQaerZE 8:49 | Resigning was a reversible door
+Worst case: go back to his old job, or go to another company that pays more for the same level of work. If a weighty decision is easy to reverse, make it; if not, slow down.
+#405 | Steve Huynh | method | AIs9mQaerZE 16:01 | Minimize regrets
+People at the end of their lives mostly regret: not having dared to live true to themselves, having worked too much, not having expressed their feelings, losing their friends, not letting themselves be happy. Like Bezos before Amazon, ask yourself what you would regret on your deathbed; combined with reversible doors and asymmetric risk, many decisions become easy.
+#406 | Dave Anderson | anecdote | AJq-bo9tSCs 1:37 | Kept out of med school by a D in theater, he becomes a computer scientist
+He was aiming for medicine, but a D in introduction to theater, due to chickenpox, excluded him from the program. He switched to computer science, his fallback plan. The other big turning point was Amazon: there, every six months something major happened, whereas before years went by without change.
+#408 | Dave Anderson | anecdote | AJq-bo9tSCs 3:50 | A job that's too easy makes you want to leave
+In his old job, he said it was the job to retire in: very low expectations, weeks doing nothing without anyone noticing. No challenge or stress, but he was going nowhere. At Amazon, boredom was solved by an internal transfer.
+#437 | Dave Anderson | anecdote | AJq-bo9tSCs 44:15 | Retired from salaries, then a newsletter he prefers to any job
+After Amazon, he took a job at a nonprofit (Bezos Academy), no longer needing corporate money, then stopped, traveled and started writing. The newsletter took off; he prefers it to a job because he has nothing to get approved.
+#441 | Steve Huynh (name inferred) | advice | AXJqoPDCo4I 0:00 (clip from kt7HzEMHYbU) | Specialize without boxing yourself in
+Have one or more specialties where you go very deep, but don't say "I only do X". In interviews, you want to maximize your surface area of opportunities. The advice holds regardless of AI.
+#447 | Philip Su | anecdote | BgE6yfblex0 3:23 | Having reached IC9, he voluntarily went back down to an IC7 role
+Philip Su reached E9 at Meta and then went back to an IC7 role with a much smaller scope, because he loved that work. His advice to his younger self: there was no rush at all, since one day he would be happy to step back.
+#450 | Philip Su | method | BgE6yfblex0 5:02 | Before aiming for a level, look at what its days look like
+Ask yourself what an engineer at that level actually does day to day: politics to manage, amount of code, expectations such as leading the architecture of 200 engineers and aligning them on the half's goals. He wanted a "big job" to feel important without having examined this. The way you spend your days is the way you spend your life.
+#451 | Steve Huynh | advice | BgE6yfblex0 6:07 | Are you climbing the ladder because you want the top or because it's set in front of you?
+If you really want what's at the end, climbing fast makes sense. If it's just the continuation of high school, college, marriage, the house and then promotions, you risk being disappointed by the destination.
+#471 | Philip Su | advice | BgE6yfblex0 38:41 | Be wary of facade "AI" projects, but insist on being able to use AI
+When every company, even a retailer, has to have an AI plan, he bets that 90% of projects are bad and not worth the time. On the other hand, he will now refuse any employer that forbids AI, because of the opportunity cost. Five years without these tools can push you out of the profession.
+#484 | Philip Su | anecdote | BgE6yfblex0 54:43 | His dilemma after big tech: craftsmanship or the big AI wave
+He loves coding his little app with his coworker, but wonders whether it isn't a luxury and whether he shouldn't come back into AI to help society prepare for a hard landing. He says he hasn't decided.
+#489 | Steve Huynh | advice | BpD4PXAUAtI 4:27 | Torn between staff/principal and manager: choose IC first to keep your options
+Tech is lucky to have high IC positions. Moving from principal to engineering manager is fairly easy; going back to a high-level IC after managing is very hard, and according to him it's the most frequent case of regret. He chose IC because he likes being an engineer.
+#494 | Steve Huynh | question | BpD4PXAUAtI 9:20 | "If you're so smart, why do you work for Amazon?"
+He rejects the conflation: his career isn't that of every Amazon engineer, and what you read about the company doesn't necessarily concern him. Engineers have a choice: if unhappy, he would change teams or companies. He stays because it's one of the best jobs in the world, he grows there where he wants to, and the pay is good.
+#515 | Demetri Spanos | opinion | DF5M5CJi9sM 21:22 | The planning horizon of a career has fallen from 10 years to 2 or 3
+Demetri says that ten years ago he could project a mentee's career over ten years; today only over two or three. He finds it hard to guarantee that a piece of advice won't cause someone to miss an important opportunity in the long run.
+#517 | Demetri Spanos | figure | DF5M5CJi9sM 24:41 | A third of the experienced engineers around him are worried and hanging on
+Out of about twenty peers with comparable experience (in their forties), whom he knows well, about a third are at Google, Amazon or Meta, well paid, worried and waiting without knowing what the job will become in 10 years. He points out that at 45, you need to have a story for your life at 55 or 65. He warns that this sample is small.
+#519 | Demetri Spanos | opinion | DF5M5CJi9sM 26:17 | A big tech job may not last 10 years, even with long experience
+Leadership could decide it no longer needs as many developers of a given language, even with 25 years of experience: some, not all. It is this worry that pushes some of his peers to prepare an exit.
+#528 | Demetri Spanos | opinion | DF5M5CJi9sM 40:28 | The current layoffs may come down to leaders' gamble and euphoria, not just AI
+Some leaders believe in a radical change, reinforced by Twitter/X surviving about 80% layoffs, and wonder if they could do the same. He also sees about a 50% resemblance to 2007-2008, when rising curves encouraged risky bets before massive layoffs. He specifies that this is speculation, without economic expertise.
+#532 | Demetri Spanos | anecdote | DF5M5CJi9sM 45:56 | High-performing experts resign rather than work "AI first"
+Being well regarded now comes through performance with AI. Yet he knows specialists, excellent before AI, who believe they can't do their job with the required rigor in the way being imposed and have announced their departure. He illustrates with a hypothetical case in computer security so as not to identify the people.
+#574 | Steve Huynh | advice | E0SfGdeVzQE 2:46 | Don't wait for the perfect moment for big decisions
+Ask yourself whether there is a real blocker; if not, do it: children, marriage, buying a house when you need one (you can refinance). Perfectionism when perfection doesn't exist is paralyzing.
+#605 | Steve Huynh | method | FCdFTStzmi8 8:19 | Cross your obsessions to create a rare skill
+Skills don't form a ladder but circles: each is useful on its own, and their overlap creates a super-skill that sets you apart. When you've finished exploring a rabbit hole, also explore a neighboring topic: more circles give more overlaps and advantages. After a few years, others see in you the one who always has the answer.
+#629 | Ethan Evans | method | Gf0pR4_bv-o 30:42 | If the relationship with your manager can't be repaired in 3 to 6 months, leave
+First try to fix it by "managing up", giving it a chance, even a second one, and watching for a signal that it's working. Beyond 3 months, 6 at most, without progress, it's your life burning away: there is a manager for whom you will be perfect.
+#630 | Steve Huynh | anecdote | Gf0pR4_bv-o 31:47 | A client who stayed too long for a promise of promotion
+Technically very good, he had joined a new project that was supposed to take him to staff level, kept going despite the manipulation in the hope of getting to the other side, delivered what was expected and was not rewarded. Steve considers that a project or a promise should not make you delay leaving.
+#631 | Ethan Evans | advice | Gf0pR4_bv-o 32:55 | If you stay to finish a project in a risky context, accept in advance that you may be wronged
+Clients who stayed for interesting work or so as not to see themselves as quitters ended up exposed and bitter. You can stay with full knowledge ("I know I may pay for it"); Ethan says the outcome hurts far less when it is accepted in advance.
+#635 | Ethan Evans | opinion | Gf0pR4_bv-o 36:50 | Good technical problems are found almost everywhere
+For most engineers, technical challenge is unlimited: no need to stay under a bad manager for a project. The exception is a very rare field (cold fusion, with few labs), where it becomes a real trade-off.
+#636 | Ethan Evans | advice | Gf0pR4_bv-o 37:25 | Don't overestimate how hard it is to change jobs
+There are technical problems everywhere: go where you'll be appreciated. People are afraid to leave because looking for a job isn't our job, but it's a skill that can be learned and, if you're good, it's only a matter of time.
+#637 | Ethan Evans | opinion | Gf0pR4_bv-o 39:05 | Don't hope that a bad manager will change
+As in an abusive relationship, you enter a hope cycle ("if I just do this, they'll change"), which almost never happens. The people Ethan coaches who were reorganized or fired found something better almost 100% of the time, including average profiles, while other stronger ones hang on out of fear.
+#672 | Steve Huynh | anecdote | HLxA1Gh-x3g 2:12 | The guest accepted a demotion from E9 to E7 to code again
+Steve recalls that Philip, an E9 at Meta, chose to go back down to E7 to become an individual contributor again and program, and has made the reverse trip from management several times. An example that a step down in level can be a deliberate choice.
+#675 | Philip Su | opinion | HLxA1Gh-x3g 4:25 | Managers will remain necessary for human coordination
+Software will spread to non-technical fields (plumbers, dentists who build their own tools), which creates new activities. Coordination between humans, with layers of managers of managers, will according to him remain a problem that humans will solve for a while yet.
+#698 | Uncertain | opinion | HLxA1Gh-x3g 38:13 | Judge convictions by actions, not by talk
+Many people in tech advise others to retrain in plumbing or welding, but none does it themselves. If you really believe in replacement, you should act; otherwise the talk is worth nothing.
+#712 | Steve Huynh | opinion | HLxA1Gh-x3g 55:28 | The era of a fixed job for a whole lifetime is ending
+The number of jobs over a career, once a few, could increase sharply. The right posture is to stay open to what comes, because the frontier of what will be valuable keeps expanding.
+#714 | Philip Su | opinion | HLxA1Gh-x3g 56:33 | Openness to novelty will be a decisive advantage
+People who are very open to experience will love changing jobs every four years; those who aren't will suffer, because you'll have to change or no longer make a living. Those who keep struggling to make the old model work will slowly discover that it no longer works. Maximizers will also have a hard time being happy with too many choices.
+#723 | Steve Huynh | advice | HLxA1Gh-x3g 1:11:26 | Bet on a market shift rather than on collapse
+An economic collapse is possible, but if it happens nothing matters anymore; so a rational actor bets on a change in what people buy, with effects on employment. You have to choose what will be in demand rather than stockpile weapons, gold and water.
+#761 | Steve Huynh | advice | IMiYawxC6EU 9:24 | Junior with a job: become senior as fast as possible
+Senior positions remain available in case of job loss, which protects you. This is not the time to coast.
+#764 | Steve Huynh | anecdote | IMiYawxC6EU 9:57 | His first role at Amazon: a support contractor, which he considered beneath him
+It turned out to be the best thing that happened to him: he gained exposure while studying to become a developer from the inside, and made the transition in the middle of a recession, when nobody was hiring.
+#772 | Steve Huynh | opinion | JG9lGCybKWM 1:07 | Faced with what's wrong, there are only two options: accept it or act.
+He had nothing pushing him out of Amazon and was staying by default. He uses the image of his braces and of the tree: the best time to plant it was 30 years ago, the next is now.
+#774 | Steve Huynh | anecdote | JG9lGCybKWM 4:31 | He left after two years of "doing the minimum", because he was no longer growing.
+He advised choosing roles that offer growth on several dimensions and prioritizing it; yet he was doing good work without pushing himself and could not give advice he wasn't applying.
+#777 | Steve Huynh | anecdote | JG9lGCybKWM 5:38 | Comfort, a good salary and little stress held him back, but he was very time poor.
+He jokingly speaks of Stockholm syndrome: he had come to defend his captors. 40 to 50 hours a week on top of everything else were no longer sustainable. Amazon remains for him an incredible place to grow, but imperfect.
+#779 | Steve Huynh | method | JG9lGCybKWM 8:27 | Leave with a fallback plan: if it fails within a year, go back to a job.
+He dreads a public failure, but expects to go back to a traditional job after about a year if everything falls apart, considering himself very employable as long as the economy holds. The side activity turned main one doesn't yet bring in as much as his salary, but the trajectory is there. He also has a stock of about a hundred video ideas.
+#780 | Tuomas Artman (name inferred) | opinion | JP6Gs6peetA 0:00 (clip from g8iO2Z-oJDY) | Every company becomes obsolete if it doesn't evolve
+Asked as CTO of Linear about the threat of AI, the guest answers that every company should fear obsolescence if it doesn't change. Without innovation or new features, you get replaced, by AI or by a competitor. He remains enthusiastic about the future.
+#786 | Aneesh Chopra | anecdote | L4-sJcTr0YU 1:05 | A path looks coherent afterwards but it's chaos from the inside
+Aneesh Chopra, a former SDE at Amazon turned founder and then investor, says he has no grand theory: seen from LinkedIn, a path looks like deliberate steps, which is false. He mostly tried to be at the frontier where the most ambitious people work.
+#787 | Aneesh Chopra | advice | L4-sJcTr0YU 1:40 | Go where the most ambitious people work
+Aneesh followed the "frontier": Waterloo in the late 1990s, Seattle at Amazon, then in 2006-2007 the Facebook platform and the iPhone. Most of his friends stayed in Toronto for very legitimate reasons; he chose to bet everything on that frontier.
+#826 | Aneesh Chopra | advice | L4-sJcTr0YU 40:44 | Before founding, go through a hypergrowth company
+Aneesh distinguishes big tech and hyperscale: at a very large company you learn skills that are mainly valuable there. Early in a career, joining an organization in very strong growth with a good cohort, then founding, is in his view the best combination.
+#830 | Uncertain | method | LEF7ZIRDFbg 0:00 | Check that you're in the right place by talking and researching
+Talk to people at the companies that intimidate you (impostor syndrome): their daily work, how they got the job, how much they earn. Also study competitors at the same stage. This can change how you see things.
+#836 | NeetCode | advice | LLUldqkvS6g 5:00 | A beginner risks taking a bad team for the reality of the job
+Someone with 10 years of experience would see a toxic situation and look elsewhere. A beginner generalizes and concludes that they're the one who is bad.
+#839 | NeetCode | anecdote | LLUldqkvS6g 8:22 | A systemically failing team can't be saved by anyone, not even the manager
+At Amazon Alexa, working remotely during covid, coworkers were committing at 2 or 3 a.m. and talked about thankless work. He left, for that and for personal reasons. He sometimes wonders what staying would have led to: at worst, a layoff with severance.
+#859 | NeetCode | opinion | LLUldqkvS6g 33:23 | Computer science remains a reasonable choice, but the degree is no longer enough
+The market is tougher, yet students still find jobs, probably the majority. What you do on top of the degree counts more than the degree.
+#872 | Steve Yegge | anecdote | MFsYKQdcdz0 3:17 | The "billion dollar" mistake: a resume aimed at IBM sent to Amazon
+Yegge only got into Amazon on the fourth try, partly because his first resume displayed at the top "objective: obtain a position at IBM". He was later hired as a technical program manager, a different role from the one he was after.
+#873 | Steve Yegge | anecdote | MFsYKQdcdz0 3:50 | Going back and forth between leadership and individual contributor roles
+Yegge says the truly non-linear part of his path is having alternated several times between leadership roles and IC roles.
+#874 | Steve Yegge | anecdote | MFsYKQdcdz0 5:28 | He left Amazon while working directly with Bezos
+He was leading secret projects for Jeff Bezos, had lunch with him and reported to him, and he left anyway because Google had become the "black hole" that attracted talent.
+#875 | Steve Yegge | anecdote | MFsYKQdcdz0 6:00 | He left Amazon when interns started choosing Google
+He was convincing interns to come back with a perfect success rate, until the day they preferred Google. Digging in, he saw that Google was attracting elite professors and researchers and had redefined employee care and the incentive to innovate.
+#876 | Steve Yegge | advice | MFsYKQdcdz0 7:05 | The most important choice: the company you attach yourself to, and the role
+Spot the "gravitational black holes" where all the talent converges (Amazon, Google, Microsoft in the 90s, Anthropic according to him in 2025). A small role at such a company before it goes public is better, he says, than a position at most big tech companies.
+#878 | Steve Yegge | advice | MFsYKQdcdz0 9:54 | A stint in the TPM role teaches you to ship and remains useful afterwards
+He recommends it to those with the aptitude: you learn delivery, project management and human relations there. Someone close to him at Sourcegraph did it for a year and a half and then became an engineer again with that extra hat.
+#896 | Steve Yegge | opinion | MFsYKQdcdz0 34:50 | Juniors will review the code of non-engineers who vibe code
+Product managers, designers, sales or finance will write software and will need a trained engineer to review it: missing database, configuration, security. He imagines an on-demand model, close to the gig economy.
+#911 | Steve Yegge | opinion | MFsYKQdcdz0 50:36 | A new job: the "fixer" of systems ruined by AI
+Companies will pay very dearly for someone to rescue projects damaged by AI. To prepare: talk to integrators, read, and understand what disasters will happen during AI adoption.
+#919 | Steve Huynh | opinion | MHdPt46R6ec 7:44 | Seek growth and good coworkers before wanting to change the world
+Most work in industry is about making money (advertising, sales), and the company that changes the world is rare and not always a good place to learn. Ask yourself instead: am I learning skills that other employers consider valuable, with people I find excellent? Then, at 5 p.m., close the computer and see your family. Changing the world is for him priority 3 or 4.
+#922 | Steve Huynh | advice | MrjbQfLX5bI 0:00 | Regularly ask yourself whether you're on the right team
+Take stock periodically and, if the answer is no, change teams or companies. All the experienced engineers he knows, himself included, have regretted staying too long somewhere.
+#923 | Steve Huynh | opinion | MrjbQfLX5bI 0:32 | The status quo wins by default, and the quality of the manager weighs heavily
+It's hard to leave when nothing is clearly broken, because changing teams is painful and risky: you reroll the dice, which is not to be taken lightly. A good manager grows you, looks after you and multiplies your strength; a bad one is a brake that can make work hell.
+#928 | Steve Huynh | question | MrjbQfLX5bI 6:04 | Three questions before joining a team: age, manager tenure, senior departures
+How long has the team existed? How long has the manager been leading it (and if it's a new team, how long did their previous positions last)? What is the attrition rate of seniors? Avoid a manager who moves too much and a team that is losing its best people, even if you're told you'll be essential to turning it around.
+#951 | Peter Yang | method | OE4lIN235EQ 16:10 | Keep a one-page document on your goals and your energy
+Peter keeps a short document, kept up to date (partly by AI), with his goals for the year, what gives him energy, what drains it, and principles that keep him honest when deciding. It shouldn't be too long.
+#952 | Peter Yang | example | OE4lIN235EQ 16:42 | Running a lucrative opportunity through the filter of what drains your energy
+Peter was hesitating about giving a live course with a partner, with high income potential. His advisor, relying on his document, reminded him that he doesn't like Zoom meetings and asked him if that was what he wanted long term. He didn't do the course.
+#954 | Peter Yang | advice | OE4lIN235EQ 17:47 | Don't let AI fill in the document of your goals for you
+You can ask AI to guide you through filling it in question by question, but not to write it: the document matters too much. It covers long-term goals, principles, energy, work (role, projects, responsibilities) and finances (income, expenses, savings, obligations). Messy answers are enough at the start.
+#956 | Peter Yang | anecdote | OE4lIN235EQ 19:26 | Peter is motivated by agency more than by achievement
+His AI advisor told him that he isn't primarily driven by accomplishment but by the feeling that his actions directly change reality, not just by money. Peter sees this as one of the reasons he left employment: keeping full control of what he does.
+#966 | Uncertain | method | OE4lIN235EQ 33:02 | Decide quickly when the door is two-way
+The Bezos agent paraphrases the distinction between type one and type two decisions: if a 60-day trial can be stopped at the cost of a few weeks of an editor, the decision is reversible. Make it quickly with partial information instead of waiting for certainty.
+#985 | Steve Huynh | anecdote | OE4lIN235EQ 52:32 | Steve has convinced five or six people to quit their jobs to create content
+Steve says he has persuaded about five or six people to leave their corporate jobs to become full-time creators, including Peter Yang. He hopes this number will become much bigger.
+#994 | Steve Huynh | opinion | Ocr0bdB1d9M 5:29 | Work on your career, not just in your job
+The job is the tickets and deadlines that someone is always asking for. The career is where you want to end up and what it takes to get there; nobody will chase you about it, including your manager.
+#1006 | Anjali Viramgama (name inferred) | opinion | P3rnpQJp8ns 0:00 (clip from p5-ldzaAa5E) | Tech remains a good choice, with more specialization
+Knowing how to code or write prompts will no longer be enough: you need expertise on a topic. Demand for those who understand what's happening behind the scenes is stronger than ever, and the person imagines that the master's will become the norm.
+#1011 | Gergely Orosz (name inferred) | advice | PZavRz8ZRho 0:00 (clip from o7Asyo9s2_M) | Seize a management opportunity when it comes by
+Opportunities appear briefly: you can't ask for three months to think. He kept a list of what he hated in his managers; saying no to the chance to be the manager you would have wanted to have takes away the right to complain about managers.
+#1017 | Uncertain | opinion | PuzV8uWJLdA 0:00 (clip from o7Asyo9s2_M) | Repetitive tasks can also give energy
+People code for hours on tedious low-level tasks or play Factorio with passion, while at work they try to reduce the manual. AI agents take on the repetitive work, but it can sometimes be a source of energy, as in those games.
+#1018 | Uncertain | advice | PuzV8uWJLdA 0:39 (clip from o7Asyo9s2_M) | Code yourself and favor in-person to fill up on energy
+Since energy matters, you can sometimes turn off autocomplete and write the code yourself because it feels good. Remote work has advantages, but in-person recharges many people; even fully remote companies meet up for that.
+#1021 | Steve Huynh | advice | Q9yTbdsL1aI 3:55 | Before leaving, check whether you're going toward something or running away
+The reasons for wanting to leave can be valid without requiring you to leave right away. Clarify what motivates you ("I need to grow" is not "I need to leave") and what you're giving up: compensation, relationships, projects, upcoming opportunities.
+#1022 | Steve Huynh | advice | Q9yTbdsL1aI 4:29 | Plan your exit like a major project
+Most career moves aren't urgent even when they feel like it. He doesn't say to stay in a situation that does harm, but to get out strategically while protecting mental health and the future, even if it means detaching mentally while still getting paid.
+#1037 | Steve Huynh | question | Q9yTbdsL1aI 24:33 | What do you want to move toward, rather than run away from?
+An exercise for someone at a crossroads: imagine what you want to run towards, what problem keeps you up at night, what you would build if failure were impossible. This question looks for direction, which running away doesn't give.
+#1166 | David Markley | question | RhGbvprFzGw 1:04:16 | Before an internal move, check the on-call load
+Don't move to a worse team. Ask how many times you're on call and observe the people: interviewing at S3, David saw brilliant teams but with dark circles under their eyes, and gave up on it.
+#1169 | David Markley | question | RhGbvprFzGw 1:07:31 | Borrowed desires: why do you want this title?
+Wanting a title, being a manager or director because a peer has it or because it's the logical next step. Question: why do you want this, and are you ready? E.g.: working abroad took him away from his family; many are promoted before being ready.
+#1170 | David Markley | example | RhGbvprFzGw 1:08:37 | Look at the downsides of a job you want
+Coworkers wanted his job abroad: a good experience, but he was very often far from his family. Beyond the promotion, examine the concrete role and its costs.
+#1174 | David Markley | advice | RhGbvprFzGw 1:13:30 | Examine the role and life you're aiming for before pursuing them
+A principal speaks, communicates and coaches more: it's often harder for quiet people, and some seniors prefer to keep coding. Look at what the job has you do day to day and whether it's really wanted.
+#1175 | Steve Huynh | question | RhGbvprFzGw 1:13:30 | Would I want this if nobody could see it?
+A test proposed to unmask borrowed desires: without applause or visibility, would I still want it? David: wanting to be seen is normal, you just have to be honest with yourself.
+#1177 | David Markley | opinion | RhGbvprFzGw 1:15:42 | Sometimes you make a choice out of necessity, and that's normal
+David had a non-linear path, with choices dictated by young children and the need for a job. When you're lucky enough to be able to choose, especially in mid or late career, think about what you want rather than chasing praise that evaporates.
+#1187 | David Markley | anecdote | RhGbvprFzGw 1:32:57 | Became a manager because his had left
+Also enlisted for 20 years in the army (soldier then officer), David wanted to lead to have a say in what was being built. He was the most senior engineer when his manager left: he was appointed, without knowing how to manage people, who are far more complicated than computers.
+#1198 | David Markley | advice | RhGbvprFzGw 1:47:41 | Without a passion for computer science, consider something else
+David told his son frankly: with AI, the truly passionate who can steer it will be highly valued, those who came for the salary will struggle. He cites health care as a path where human contact remains in demand.
+#1212 | Michael Novati | opinion | S9ioPP-n-iI 6:08 | The "coding machine" is a specialist role, useful but limited
+Novati compares himself to the relief pitcher in baseball, who has a precise task and fits poorly with the rest of the team. These profiles speak little in public and share a lone wolf personality. He acknowledges that this role limited him.
+#1214 | Michael Novati | anecdote | S9ioPP-n-iI 8:20 | After proving he could aim for E8, he left Facebook because he didn't want it
+Once he had proven he was capable of exercising broad influence, he judged that it wasn't his passion: he likes writing lots of code and shipping fast. He founded Formation to get back to work without barriers, where people use his code a few minutes later. He admits he may have lacked perspective or maturity.
+#1215 | Michael Novati | opinion | S9ioPP-n-iI 10:02 | The IC track has a ceiling that the management track doesn't, and the pressure to influence grows with company size
+Facebook had about 200 engineers when he arrived and 8,000 to 10,000 when he left, and feedback pushed more and more toward writing, presence and leadership. A VP's decision affects thousands of engineers, their projects and their jobs. An IC only matches that impact by collaborating and bringing along a wider group; very few ICs reach VP level.
+#1260 | Steve Huynh | anecdote | Sb0p1-TGjmc 0:33 | Alone on call for months, he prepared his way out of support
+Having joined Amazon in 2006 as a support engineer, he sometimes received more than 100 alerts a week and was alone on call after departures. Not wanting to stay in support, he prepared thoroughly for the developer interview despite being on call; he became an L7 principal and has conducted 850 technical interviews.
+#1302 | Steve Huynh | anecdote | UxgGrO9GBvY 0:33 | Staying too long on a team cost him about two years on promotion
+Steve estimates he could have been promoted 2 years earlier if he had seen the warning signs. Almost all the experienced engineers he knows stayed too long on a team.
+#1309 | Steve Huynh | opinion | UxgGrO9GBvY 8:18 | Steve optimized for growth and stability rather than salary, staying 18 years at Amazon
+Career and salary are linked but distinct. Amazon stock rose nearly 10,000%; you can't A/B test whether moving would have paid more. He says he is the wrong person to advise on salary optimization.
+#1310 | Steve Huynh | anecdote | UxgGrO9GBvY 9:25 | Before changing teams, the internal survey results made him drop it
+Angry at his manager, he was going to join a former manager he trusted. Amazon's annual anonymous tech survey showed a bad operational load, code judged bad and little trust in management: far worse than his team. He recommends checking the destination with data before moving.
+#1311 | Steve Huynh | advice | UxgGrO9GBvY 9:58 | Don't move for salary alone: interview the team as much as it interviews you
+Check the manager, toxicity, workload, tech stack and engineering practices. Maximizing compensation can sacrifice progression, quality of life, where you live and relationships.
+#1312 | Steve Huynh | advice | UxgGrO9GBvY 11:37 | You don't need to accept a pay cut to grow
+Years of experience increase your value. If you're a big fish in a small pond, look for a bigger pond with the idea that you're worth more than before: a job that raises your skills and pays better. For a self-taught person, after a few years nobody looks at schooling anymore.
+#1353 | Steve Huynh | opinion | Wgb3xWca_UQ 5:25 | Manager or senior IC: two very different jobs, the choice depends on the person
+Steve can describe the life of a tech IC and what he knows about management, but the right answer depends on what the person wants from their career. The best way to bring it out is Socratic questioning.
+#1381 | Steve Huynh | method | Xa0Dcxd-qA8 4:54 | Look for your career's product-market fit
+See yourself as a company of one: the product is your skills, the market the expensive and painful problems the company has to solve. Instead of "what should I learn?", ask "what expensive pain can I solve?".
+#1386 | Steve Huynh | question | Xa0Dcxd-qA8 10:22 | Three questions to find your unique asset
+1) Which problems are you naturally drawn to? 2) What activity gives you energy but exhausts others? 3) What compliment do you brush off because it was "easy" (explaining clearly, staying calm during an outage)? The pattern in the answers points to your asset.
+#1391 | Steve Huynh | anecdote | Xq0Fo0W4ttQ 0:00 | The on-call he endured as a support engineer pushed him to become a developer
+Having joined Amazon in 2006 to maintain the site, he could be paged more than 100 times a week and carried the pager alone for months after departures. He bet everything on preparing for developer interviews despite this load; he became a principal (L7).
+#1409 | Sundas Khalid | advice | XvtuW0UN4aA 16:07 | Choose the job closest to what makes the company money
+Working on a product that generates a lot of revenue, like Search Ads at Google, gives a safety net in times of layoffs, with no absolute guarantee. A mentor had advised her very early to take the job tied to the money; she only understood it with the layoffs. Steve agrees: all else being equal, the cash cow gets kept.
+#1434 | Gergely Orosz (name inferred) | anecdote | Z5YVjVKAqJw 0:00 (clip from o7Asyo9s2_M) | His path before becoming a manager at Uber
+With about 10 years of experience: new grad, then mid-level at Microsoft, principal at Skyscanner where he felt overleveled, then senior at Uber. The team needed a manager and he was already tech lead.
+#1435 | Gergely Orosz (name inferred) | advice | Z5YVjVKAqJw 0:41 (clip from o7Asyo9s2_M) | Try management, because you can go back to IC
+Knowing nothing about management, he told himself he would see whether he liked it and was good at it, and that he could always become an individual contributor again. And these opportunities are rare.
+#1461 | Carlos Arguelles | advice | _ToZs0OVAUs 2:12 | Beware of autopilot in a job you've mastered
+After 12 years at Microsoft, inertia had settled him in: he knew how the system worked and how to be effective at his level, but was no longer evolving. Without a jolt or a decision to change, you stay on the same trajectory.
+#1462 | Carlos Arguelles | anecdote | _ToZs0OVAUs 2:45 | His layoff from Microsoft was a blessing
+In 2009, laid off along with 5,000 other engineers, with a pregnant wife and a young child, he was very scared. This shock forced him to change his habits and led him to Amazon, which shaped him as a leader.
+#1463 | Carlos Arguelles | advice | _ToZs0OVAUs 3:52 | After a layoff, breathe, think long term and learn
+In the short term it's hard (loan, family, uncertainty), but in the long term it will be fine. Use the period to rethink your habits, learn and push yourself in a new way.
+#1471 | Carlos Arguelles | anecdote | _ToZs0OVAUs 14:25 | Coming to the United States and changing companies, two resets
+At 15, arriving from Argentina, nobody knew him and he could be anyone. He sees in a new job the same opportunity to reinvent himself (developed at 4:58).
+#1474 | Carlos Arguelles | anecdote | _ToZs0OVAUs 21:30 | Google's perks did not bring him satisfaction
+Free meals, massages, business class: after the initial appeal, he left Google despite people not understanding. His motivation is delivering value to customers with people who share the same values: intrinsic versus extrinsic motivation.
+#1475 | Carlos Arguelles | method | _ToZs0OVAUs 22:35 | Interview widely to leave for the right reasons
+Wanting to leave Google, he interviewed everywhere and got several offers from large companies, so as not to change jobs every two years.
+#1476 | Carlos Arguelles | anecdote | _ToZs0OVAUs 23:09 | His wife saw before he did where he was happy
+He had not applied to Amazon in 2024 for fear of spoiling a good memory; his wife pointed out to him that that was where he had been happiest and at his best, and he went back. Listen to those who know you well.
+#1485 | Carlos Arguelles | advice | _ToZs0OVAUs 33:37 | The strongest growth comes from risks that terrify
+Some of these bets were horrible failures, but many paid off; he became comfortable with bigger risks and with failure, which he dreaded early in his career.
+#1487 | Carlos Arguelles | anecdote | _ToZs0OVAUs 36:24 | Going back from manager to contributor after a failure was liberating
+At Microsoft, he stubbornly stuck with a manager role without being suited to it, up to burnout; he only escaped the layoff because someone else was worse. Admitting it and becoming an IC again mortified him, but he learned and was then promoted.
+#1541 | Ethan Evans | method | aTshQwxKk4Q 7:23 | Start from what comes naturally and push to become the best
+Cal Newport advises becoming excellent at what you have in front of you; Ethan prefers finding what is easy and natural, then pushing. Ask yourself what you already do on weekends, then look for how to make it useful at work (7:57). For him, discovering people and project management was like a drug, hence his success.
+#1556 | Ethan Evans | opinion | aTshQwxKk4Q 32:44 | If a competitor at the same level sacrifices more, you have to keep up or accept second place
+In a group, some want to work very hard; with equal talent, that choice forces you to do the same or accept being second. You have to face it. Many also sacrifice their health (sleep, food, exercise, vacations), with a cost that shows up later.
+#1563 | Ethan Evans | anecdote | aTshQwxKk4Q 41:49 | Having moved into management early, Ethan worked around his lack of coding
+Five years later, he did not want to go back to being a junior engineer (SDE1) and aimed for bigger teams. He worked around the gap and led large teams at Amazon without it being known; he admits that Steve, who worked for him, found him not very helpful on technical matters, and he would do it differently (42:23).
+#1564 | Ethan Evans | anecdote | aTshQwxKk4Q 43:32 | Ethan rejected the idea of coding as a VP at Elon Musk's company
+Ethan had warned the recruiters that his focus was building and leading teams. Musk expected his VPs to code 10% of the time; Ethan said it was a bad idea for a VP to tinker with the code of a crewed rocket. The interview ended in disagreement and a flat rejection.
+#1639 | Steve Huynh | method | e2hf--WnJ-Y 1:05 | Facing layoffs, follow the money
+There are two types of waves: eliminating an entire division and cutting a percentage of the workforce. You protect yourself by understanding where value flows in the organization. Avoid a cost center, seen as an expense. A profit center (already profitable) is fairly safe, but the work, already highly optimized, is less inspiring and advancement can be slower.
+#1640 | Steve Huynh | advice | e2hf--WnJ-Y 1:37 | A growth area is a bit less safe but lets you grow fast
+The areas where the company invests and innovates are booming: a lot to do, a chance to stand out, and little risk of being targeted for now. A saying that was passed on to him: it is better to work on the iPhone than on GarageBand, because even when doing layoffs, Apple is unlikely to cut the iPhone team.
+#1641 | Steve Huynh | method | e2hf--WnJ-Y 2:10 | Spot a growing area by its hiring and backfills
+Look at the internal open roles: are departures being backfilled, is there a lot of hiring? A growing area shows these signals; a cost center has at best normal backfills, or gets eliminated. Watch former growth areas where open roles and backfills are declining. Then, with internal and external clues, aim for an internal move or a project on a team that is growing.
+#1650 | Steve Huynh | advice | e2hf--WnJ-Y 9:18 | Take on the critical grunt work that everyone avoids
+Every team has essential, tedious and time-consuming work that nobody wants. Being the only one who knows how a critical system works makes you hard to lay off, even if getting promoted may become harder. When the topic comes up in a meeting and everyone suddenly finds they are busy, take it, succeed at it, and your manager will have a headline to cite.
+#1652 | Steve Huynh | criterion | e2hf--WnJ-Y 10:25 | Early warning signs of trouble: a cascade of departures
+Prominent leaders leave without being replaced, then the managers, then the best people and the veterans. You do not want to be the last one left. A good manager who appreciates you will probably try to recruit you to their new team, one more reason to nurture the relationship.
+#1670 | Christophe Bisciglia | example | efC1_kSIGhA 4:29 | Claim the 20% time without waiting to be invited
+Steve sums up his career as "ask forgiveness rather than permission". With little oversight at the start, Christophe had not used the 20% time for two years; he decided that this entitled him to several months to do something interesting.
+#1675 | Christophe Bisciglia | criterion | efC1_kSIGhA 11:42 | A sign it is time to leave: you have plateaued
+He was no longer doing real engineering work, was speaking at conferences, had done media training and the cover of Business Week, and felt he could not do any more. He also saw a market that nobody was commercializing outside the web.
+#1693 | Christophe Bisciglia | opinion | efC1_kSIGhA 36:30 | Wanting to be CEO does not mean you are cut out for it
+He considers himself stronger at vision, leadership, storytelling and relationships than at operational management, and not very attentive to details. He knew how to get people to believe before there was a rational reason (cofounder, first employee, investor, customer) and preferred being "the cool uncle" rather than "the father" of the organization.
+#1695 | Christophe Bisciglia | anecdote | efC1_kSIGhA 37:04 | After founding, take a year with no commitments
+He promised himself a year with no professional commitments, traveled and reflected. After having been a founder twice, he did not feel called to work for someone, even as a well-paid VP at Google.
+#1702 | Christophe Bisciglia | advice | efC1_kSIGhA 48:03 | Future entrepreneur: spend a year or two in a large organization before starting out
+Do not go out on your own right away: there you meet your future cofounder and your first engineer, you learn and you gain credibility. At 22, take a job at Google, Amazon or Microsoft, then leave. Startup hiring is hard: he was offering $140,000 and stock against offers of $300,000.
+#1704 | Christophe Bisciglia | advice | efC1_kSIGhA 50:46 | If you do not know whether entrepreneurship is in you, keep the salaried job
+On golden handcuffs: when you have it in your blood, nothing stops you; when in doubt, staying in a company is reasonable. Many of his peers who became very rich did so through a well-managed salaried career.
+#1727 | Chris Brown | method | frqiUkjxAOE 14:20 | Alternate between IC and manager depending on the problem to solve
+Chris describes a sawtooth path: as an IC, the frustration of not being able to move things forward pushes him to become a manager to align everyone in one direction. As a manager, he gets frustrated at no longer touching the technology and goes back to IC as soon as the organizational problem is solved. As a principal at Amazon, he could do both: lead, then dive into the details.
+#1728 | Chris Brown | anecdote | frqiUkjxAOE 15:56 | A successful career without a plan, by doing what seemed useful and fun
+Chris never had a career plan: he did what seemed useful and fun to him at the time. He specifies that this was possible because the industry made money easy, and you only had to choose the part of the work you wanted to do. In his startups, his level of seniority required him to take on the leader role (hiring, setting the vision).
+#1729 | Chris Brown | advice | frqiUkjxAOE 18:07 | The industry is maturing: you now have to plan your career a bit more
+Some people make plans, others do not need them as long as they are having fun, and Chris belongs to the second group. He does not necessarily recommend his wandering path. Given recent developments, he thinks those who move forward without a plan will have a harder time and that a bit more planning has become necessary.
+#1750 | Chris Brown | example | frqiUkjxAOE 43:22 | At Cisco, leave to create a startup and then get acquired
+Some engineers have worked at Cisco several times over 20 to 30 years: they leave to build a startup that creates a lot of value, then Cisco buys it. It is its innovation model, and a way to retain rare talent.
+#1755 | Chris Brown | advice | frqiUkjxAOE 51:02 | Switching teams without a clear reason is a sunk cost
+His biggest waste of time: having jumped from role to role, at the same company or elsewhere, without knowing what he wanted to get out of it. Every change has a switching cost that is never zero. If it does not lead to a lasting investment or a specialization, that cost is lost.
+#1756 | Chris Brown | example | frqiUkjxAOE 52:09 | His golden age: the Scout delivery robot, a small team and an unsolved problem
+On Scout, there was hardware and software, a start from scratch and a problem nobody had solved at scale, as in the early days of EC2. He traded part of his expertise in large-scale software for the chance to learn computer vision, path planning and mechanics. The project, in that form, would not have been profitable at scale.
+#1762 | Chris Brown | advice | frqiUkjxAOE 59:22 | Choose a job first for the team
+In tech, finding an interesting problem is not hard; a team where you get along, learn and enjoy yourself makes the work bearable day to day. He advises, if possible, watching the team interact before accepting. He has seen jobs that were perfect on paper blow up within a few months because of team dynamics.
+#1768 | Tuomas Artman | anecdote | g8iO2Z-oJDY 5:04 | His biggest regret: the consulting years in Finland
+He did consulting, including nine years with his own company. It was fairly lucrative but went nowhere: a few months on a project, you deliver it and move on to the next. He wanted to build something of his own.
+#1769 | Tuomas Artman | anecdote | g8iO2Z-oJDY 5:37 | Arrived in San Francisco almost by luck, via China and then a friend
+After nine years of consulting, he left in 2011 to work at a startup in China. After a year, a friend who was selling his company to Groupon in San Francisco called him because he needed more engineers to drive up the price.
+#1770 | Tuomas Artman | method | g8iO2Z-oJDY 6:44 | For a European: join an American company and then get transferred
+He advises starting with a company based in the United States but working from Europe, then possibly taking a manager position and getting transferred within the year. Then, work 3 to 4 years in Silicon Valley to learn the ropes, and then do whatever you want.
+#1772 | Tuomas Artman | anecdote | g8iO2Z-oJDY 10:37 | Agreeing to become a manager because he was asked to was a mistake
+At Uber, his manager asked him to lead the platform team; he said yes without asking himself whether he wanted to, to be a good sport. He hated it for three years, because he could not program full time, until his manager saw it and brought him back to the IC track. He did however come away with experience that made him better.
+#1773 | Tuomas Artman | opinion | g8iO2Z-oJDY 11:10 | The frontline manager is a pawn caught in politics
+His role consisted mostly of playing politics and shielding his team from demands coming from above, while he wanted to build a product. At Linear, he is fine with his manager responsibilities because they serve his own product, and he still programs about 80% of the time.
+#1774 | Tuomas Artman | advice | g8iO2Z-oJDY 12:15 | Choose a company whose product you really want to build
+To stand out when you depend on a manager, the most important thing according to him is to join a mission and a product you want to work on. The politics remain, but they are easier to bear. Founding your own company is the other path.
+#1782 | Tuomas Artman | advice | g8iO2Z-oJDY 20:30 | Only start a company if there is no other way
+If you do not like your work, you first choose a company whose mission you like; founding your own comes last. You need total conviction, because it is painful, very long in hours and fails most of the time. If there is another way to reach your goal, it is better to take it.
+#1791 | Tuomas Artman | opinion | g8iO2Z-oJDY 32:06 | Anything that does not change ends up being replaced, AI or not
+On the question of obsolescence, he answers that any company that does not innovate will be displaced, by AI or by a competitor. You have to move with the times.
+#1823 | Casey Muratori | opinion | gZ2V5VtwrCw 21:38 | Muratori chooses small teams, which he considers the most productive
+He has always sought to work in small teams, where the contact with the work is direct. He acknowledges that getting a thousand people to produce something useful is a completely different job, which he respects but which does not interest him.
+#1851 | Casey Muratori | anecdote | gZ2V5VtwrCw 54:50 | He would have liked music or law, but would not have dared to do music
+Without tech, he would probably have been a lawyer: he likes to argue and listens to Supreme Court oral arguments. He would have loved a career in music, but the difficulty of making a living from it scared him too much, and programming fulfills him more than law would.
+#1852 | Casey Muratori | opinion | gZ2V5VtwrCw 55:55 | Programming pays well beyond the very top, unlike music, but that may change
+A programmer in the top 10% lives very well, whereas in music you have to be in the top 1% or 0.1%, for equal talent. Muratori says he was lucky to live in an era where he was well paid for what he would have done anyway, and warns that automation could put an end to this situation.
+#1877 | Steve Huynh | advice | gd_q_evF6QI 9:56 | Do not stay in a toxic environment, especially early in your career
+Without great vigilance, a bad boss's flaws rub off, and you can become the difficult coworker yourself. It is better to find another boss when possible.
+#1881 | Steve Huynh | advice | gd_q_evF6QI 12:07 | Facing layoffs, keep performing: that is what you control
+Unless an entire unit is eliminated, the highest performers are kept. You control neither the economy nor the company's finances. The coworkers who left did so for the company to survive: do not waste that sacrifice.
+#1888 | Steve Huynh | method | gd_q_evF6QI 17:04 | After a reorg, wait for the aftershocks to end before judging
+A reorg is bad when people leave, nobody knows what to do and the chaos grows. Stay at least until the end of the earthquake and the aftershocks; if nothing stabilizes, pick up your resume again and prepare for interviews.
+#1889 | Steve Huynh | advice | gd_q_evF6QI 17:36 | Do not leave just because everyone else is leaving
+Before quitting, check that you are seeing the situation clearly: the rebuilding can offer an opportunity that would never come up otherwise.
+#1914 | Steve Huynh | anecdote | hOYzvUQKq8s 0:37 | Steve stopped coding for his business and his channel, then caught up on AI with help from creators
+After nearly 20 years at Amazon, he left engineering to develop his business and his YouTube channel, a choice he considers good at the time. In October 2026, AI having become undeniable, he decided to have creator friends, younger than him, teach him the state of the art.
+#1968 | Arjay McCandless | advice | hOYzvUQKq8s 1:21:47 | Develop your product sense: knowing what to build matters more and more
+Knowing the stack remains useful, but knowing what to build or not is becoming decisive. The product, design and engineering roles are converging without one eliminating another, and understanding several sides can only help.
+#1984 | Raj | method | hQPrILnHlpQ 7:44 | Move to the cloud starting from what you already know
+Developer: start with AWS compute options for running your code, their pros and cons, testing, deployment, monitoring and tracing. Database profile: AWS storage options, migration from on-premises, SQL versus NoSQL, cost and performance. Showing it through proofs of concept on your resume and in interviews helps you withstand the follow-up questions.
+#1987 | Rahul | method | hQPrILnHlpQ 11:08 | Ask yourself what story your current work will let you tell
+Look at the current work and the people you work with, imagine the story you will be able to draw from it, and use it to decide whether to change or what to do with your career.
+#1992 | Melky | advice | hQPrILnHlpQ 18:54 | Do not settle into comfort
+With a good salary and senior level, comfort can kill all potential. Without necessarily leaving, ask for more responsibility or switch teams and put yourself in discomfort, which forces you to learn. Staying years in the same place gives you tribal knowledge that everyone asks for, without real growth.
+#2063 | Steve Huynh | question | j8T2mDmrmBg 2:10 | "Why did you stay at Amazon so long?": you cannot A/B test your life
+You will never know whether switching every two to four years would have been faster. He judges on three points: the progression he wanted, fair compensation and the growth he wished for. He was promoted four times at Amazon, the stock started at about 30 dollars when he arrived, and he regrets nothing.
+#2074 | Steve Huynh | advice | jSleBySk9sI 2:44 | Work that makes you grow does not come on its own: you have to ask for it
+The company benefits from your reliable work in volume and has no reason to change that. If you have decided that you need more scope, open the conversation yourself by saying that you need work that would actually grow you. Otherwise you keep getting the same thing until you no longer believe anything else is possible.
+#2081 | Steve Huynh | opinion | jSleBySk9sI 11:04 | You always have more options than you use
+A manager who does not advocate for you, good projects going to the politicians, reorganization, the economy, AI: all of that is true but beside the point. You can change teams, managers, companies, industries, cities or launch a startup. If nothing moves and no option has been tried, you are responsible for being stuck.
+#2082 | Steve Huynh | method | jSleBySk9sI 11:37 | Manage your career like a project manager
+Set the goal, track the progress, identify the blockers, escalate when it is stuck, work around a blocker that will not move. Example: you asked for work that makes you grow and did yours well, and for two years you have still been told "let's wait six months"; go create the opportunity elsewhere.
+#2085 | Steve Huynh | question | jSleBySk9sI 14:54 | A two-sentence exercise to see whether you are running your career
+Complete "My career goal is ___" with a concrete and verifiable goal (be senior, staff, double your salary at a big tech company), then "in the next 12 months, I will make progress by ___" with a precise action (lead the migration, acquire a sought-after skill, switch teams). If the second answer amounts to keeping your head down hoping to be noticed, you are not running your career.
+#2137 | Steve Huynh | criterion | kmnG5Fy8kEs 12:04 | Warning signs about a team: no support for new hires and dysfunction
+Ask the manager what onboarding support exists; if there is none, ask what they are putting in place or how expectations will be adjusted. Dysfunctions: backstabbing, unrealistic deadlines, spaghetti code, a toxic or ineffective manager. They often only appear after about 6 months, and then you have to change teams or companies.
+#2145 | Steve Huynh | advice | kpK1YHq2iUg 5:33 | If the relationship with your manager is beyond repair and promotion matters, leave
+Change teams, or else companies, talking to future coworkers so you do not end up with a bad manager again. He estimates that Bob cost him at least 2.5 years, or about half a million dollars in compensation.
+#2200 | Steve Huynh | advice | kt7HzEMHYbU 53:18 | Position yourself with a specialty without boxing yourself in
+Say "security-oriented front-end engineer" (or accessibility, analytics), not "I only do X". Front-end covers many things and in an interview you want to maximize your surface area, with or without AI.
+#2225 | Steve Huynh | anecdote | lbhnKnzb3I4 5:29 | His options at 40 as a Principal Engineer
+Coast in his job, aim for L8 (senior principal, a director-level IC, 2 to 3 years of effort), move into management (the best path to director or VP), a startup, full-time content or early retirement. He was leaning toward content while marching toward financial independence, noting that 10 years of corporate life would be the most direct route.
+#2254 | Gergely Orosz | anecdote | o7Asyo9s2_M 8:11 | Move into management when your engineering learning curve flattens.
+After ten years of development, Gergely felt he was learning little, whereas in management he knew he was a beginner. He was already tech lead when the team needed a manager. Uber reduced the risk with a 6 to 12 month apprentice manager program with the option to return to the individual contributor role.
+#2255 | Gergely Orosz | advice | o7Asyo9s2_M 9:15 | Between 5 and 10 years of experience, seize the offer to become a manager: it may not come back.
+You can go back to individual contributor after a year or two, and you will always be able to apply as a manager saying you have already been one. It is useful insurance for founding a company or joining a startup as staff or manager. He has seen seniors frustrated after 20 years that they could no longer become one. Limit: since 2022 the market has been bad for managers and there is less stability.
+#2256 | Gergely Orosz | example | o7Asyo9s2_M 9:49 | "Failed managers" who return to engineering often become excellent staff engineers.
+Among the best staff engineers he saw at Uber, some had tried management for a year, hated it, then come back. They understand their manager's work, want to help them and do not want their job, which makes advancement easier.
+#2257 | Gergely Orosz | opinion | o7Asyo9s2_M 11:28 | Openings into management mostly come from high-growth companies, which are rare.
+If he was offered the chance to become a manager, it was because the company was growing fast, which is not permanent. He could have waited, but might never have had the opportunity: Uber struggled to hire external managers at the required bar.
+#2284 | Gergely Orosz | advice | o7Asyo9s2_M 42:46 | When joining a company, assess its energy level, and watch your own.
+Companies end up losing their energy; he takes the example of Google, overtaken by OpenAI, even if parts of it are coming back. Ask yourself how much energy you have, know that you sometimes need to recharge, and look at that of the employer you are targeting.
+#2290 | Steve Huynh | opinion | oAdDPtj0svc 7:40 | Middle management is threatened by the widening span of control
+Amazon announced it would reduce the number of managers by 15% before the end of Q1 2025 to flatten the organization. With AI tracking performance, a manager could have 10, 20 or even 50 direct reports instead of about 6; he predicts very flat organizations.
+#2292 | Steve Huynh | advice | oAdDPtj0svc 10:26 | Young manager: do not aim for middle management
+Rather consider striking out on your own, and maybe learning to code. He expects large companies to employ more highly productive "builders" and more and more people to create their company on their own.
+#2306 | Steve Huynh | method | oLzj67H-OHo 11:30 | Respond with agency when a coworker always gets the good projects
+Instead of complaining about favoritism and waiting: ask to shadow the coworker and attend their meetings; tell the manager "I want to lead the next initiative, what do you need to see from me?"; find a neglected problem and prototype your own visible project. If nothing changes, update your resume, prepare for interviews and leave.
+#2338 | Steve Huynh | advice | oPeGEigcUa8 0:40 (clip from gd_q_evF6QI) | Reorganizations are earthquakes that open up opportunities
+Layoffs and reorganizations are sudden and destructive, but open a rebuilding phase. Those who look for opportunities can turn the situation into something positive.
+#2364 | Anjali Viramgama | opinion | p5-ldzaAa5E 28:10 | Keeping her engineering job feeds her credibility as a creator
+Work is where she learns the most and where she tries the tools she talks about. Reciting what ChatGPT explained to her without having tested it would make her feel like an impostor; she also likes coding.
+#2368 | Anjali Viramgama | opinion | p5-ldzaAa5E 34:48 | "Follow your passion" is bad advice: start from the life you want and the income it requires
+Define the life you want, the income it requires, the fields that pay, then learn a well-paid skill. The most lucrative activities are not necessarily fun. Example: if your passion is traveling, you need money.
+#2370 | Anjali Viramgama | opinion | p5-ldzaAa5E 35:57 | She still recommends coding, with depth and specialization
+Demand for those who understand what happens under the hood remains strong. She thinks that knowing how to code and prompt will no longer be enough, that the master's degree will become the norm and that PhDs will thrive. She specifies that this is her feeling.
+#2380 | Kun Chen | advice | q3ca41YIZjc 0:00 | Do not wait to miss a promotion to see that you are stagnating
+Kun Chen left Microsoft for Facebook when he realized he was no longer learning much. Waiting until you are not promoted to notice it is a very lagging indicator: you can detect it much earlier.
+#2382 | Kun Chen | anecdote | q3ca41YIZjc 1:06 | Moving from Microsoft to Facebook was one of his best decisions
+He chose an entirely new experience at a time when Facebook stock was rising and the Seattle team was being built. It served him well financially and in personal growth.
+#2394 | Kun Chen | anecdote | q3ca41YIZjc 20:26 | Switch teams after 6 months when you are not in the right place
+At Facebook, he joined news to reuse his search experience. He was praised and played an important role there, but he did not click with the manager and search was not at the core of a social product. He moved to Facebook Games.
+#2401 | Kun Chen | anecdote | q3ca41YIZjc 31:38 | 70% of his calendar as a manager was filled with recurring meetings
+Every week the same one-on-ones, team meetings and cross-org meetings, routine work he did not see himself doing for 20 years. That is what pushed him to go back to IC.
+#2403 | Kun Chen | anecdote | q3ca41YIZjc 36:42 | Turn down a bigger organization when the future becomes predictable
+Well rated as a manager, he was offered a bigger organization. He saw the next 10 years and it was not what he wanted; VJ's position interested him but would take a long time. He chose to stay IC for about 10 more years.
+#2404 | Kun Chen | advice | q3ca41YIZjc 38:53 | Going back to IC on the same team is not a failure
+The fear of being judged is ego. On the same team, the trust and relationships are already there and the influence is immediate; people talk about it for a week and then move on. Changing teams would have been harder.
+#2418 | Kun Chen | advice | q3ca41YIZjc 54:53 | Mid-level and senior: leave when you are bored and no longer learning
+Staying in your comfort zone secures the paycheck and no problems, but you learn nothing new. He follows his curiosity: Facebook, then games, then management, then back to Microsoft (56:00).
+#2419 | Kun Chen | opinion | q3ca41YIZjc 56:32 | Passion lets you outperform those who are only there for the salary
+Following his curiosity kept him motivated and energetic; when you are passionate you give your best and you surpass many people.
+#2448 | Kun Chen | anecdote | q3ca41YIZjc 1:36:12 | Leaving big tech to become a solo builder
+After spending his whole career at large companies, he wants to learn something totally new at the time of AI: explore the ideas he has accumulated and create content about his journey.
+#2552 | Casey Muratori | example | suZ2Gt6i8do 6:02 | The drum machine: not liking the result is not the same as wanting to do it yourself
+Two positions on a drum machine: "I don't like it because it doesn't sound like drums", an opinion that can change as the machine improves; or "I want to play the drums", which nothing changes. His position on AI and programming is the second.
+#2555 | Casey Muratori | question | suZ2Gt6i8do 11:00 | Are you there for the product or for the act of programming?
+A question to situate yourself with regard to AI: if you get up in the morning to bring the product into existence (the Word example), coding, managing coders or directing an AI are equivalent, quality aside. Follow-up on life philosophy: the journey or the destination?
+#2558 | Casey Muratori | opinion | suZ2Gt6i8do 13:13 | A programmer rather than a developer, out of curiosity about the machine
+A developer aims first to produce the software. Casey has mostly been doing performance research and teaching for two years; he likes exploring how the machine works, a benefit he would not get by asking an AI for the answer.
+#2616 | Christophe Bisciglia (name inferred) | advice | tGF72CPhJOM 0:00 (clip from efC1_kSIGhA) | Without certainty that you have the entrepreneurial streak, stay salaried
+The entrepreneurial streak is either in your blood or not; if it is, nothing will stop the person. When in doubt, a corporate career is the lowest-risk path to reach the top (very senior individual technical contributor or VP), and after 15 years the money question is settled.
+#2632 | Steve Huynh | criterion | uX719LQBLXw 4:27 | Put yourself where excellence shows
+A job made only of version upgrades and dependency migrations is bad: you can only stand out through speed and nobody notices. Choose work where people can tell just done apart from remarkable, then do it remarkably.
+#2633 | Steve Huynh | advice | uX719LQBLXw 5:34 | Obvious cases: leave a toxic team, do not leave an excellent one for a marginal gain
+Mistake 1: thinking poorly about leaving or staying (leaving too late or quitting a good spot). Toxic team, unrealistic deadlines, orders with no room for impact: leave. Great team: do not chase something a little better, you cannot judge the other team from the outside. At Amazon he had 18 managers in 16 years (2022 opinion, when the market was very favorable).
+#2636 | Steve Huynh | method | uX719LQBLXw 7:13 | Criterion 3: only believe promises of change based on actions
+A bad situation continues unless there is tangible proof. Faced with departures, check that their causes are being addressed and that there is real hiring. If people are fleeing because of operational overload and the sprint contains only new features, it will not get better; a year without a replacement and another coworker ready to leave mean a sinking ship.
+#2637 | Steve Huynh | criterion | uX719LQBLXw 7:46 | Criterion 4: leave when you are no longer growing
+If you are the strongest in the pond and you do not want to retire with your current scope, you have to get more scope where you are or leave. The best teams are those where you learn from others and they learn from you.
+#2638 | Steve Huynh | anecdote | uX719LQBLXw 8:18 | Staying under an L5 manager for a product he loved delayed his career
+While an L6 aiming for L7, he reported to an L5 manager because he loved the product; nothing against the manager, but it delayed him a lot. Conversely, you rarely recognize a golden age in the moment: do not throw away a good situation.
+#2672 | Steve Huynh | advice | v3Pn71WQmOI 45:13 | Conflict-averse: choose a culture that will not crush you
+Some cultures look for people ready to fight in the mud for a long time, and an accommodating profile would get crushed there. It may be better suited to a more relaxed company, and those who are willing to sacrifice everything (often in their twenties) need to find the companies that expect it.
+#2704 | Colin Lernout | advice | v87stFQMFNY 28:34 | Go where your skill is overvalued
+Within the same company and at the same level, one organization can pay far more: Colin saw Microsoft AI offer 2.5 million for a role paid 700,000 elsewhere. Being excellent at your job helps, but the choice of company and organization weighs far more on pay.
+#2707 | Colin Lernout | advice | v87stFQMFNY 31:16 | Check that the project is a priority for the organization
+During the due diligence call, ask how critical the role is and what the real benefit is. You may discover that it is not the main project, or that you would be in a cost center, which weighs on reviews and promotions.
+#2710 | Colin Lernout | example | v87stFQMFNY 34:36 | Assess the risks of an offer that pays a million more
+Colin noted four flags for a client: work never done before, a manager reported as a heavy micromanager by former reports, a company that is not number one in AI, under heavy pressure with 996 hours, and no reputation built up there, whereas the trust accumulated in the current job protected the client. Check these points before leaving.
+#2711 | Colin Lernout | advice | v87stFQMFNY 36:13 | "Never accept a counteroffer" has exceptions
+This client's counteroffer included a promotion impossible to find elsewhere at that stage and a big raise, a bit below the other offer. Colin also asked whether the door would still be open in 6 to 12 months: the skills would remain and the resume would be better. The person stayed and matched the other offer in three or four months.
+#2721 | Colin Lernout | example | v87stFQMFNY 46:01 | Test your employer before leaving
+An L5 engineer at Google, frustrated by two or three missed promotion cycles, told their manager about their other offer. The manager replied that they could guarantee neither the promotion nor a salary match, whereas they had been promising the promotion a few weeks earlier. The answer shows what would happen by staying.
+#2774 | Steve Huynh | opinion | xV6j2Dxvoxw 2:48 | Be wary of managers who promise principal-level scope
+Almost every understaffed team has room for good seniors, who are rare; engineers have been lured by "principal-level projects" with no promotion upon delivery.
+#2782 | Steve Huynh | anecdote | xbvE_aoZ508 0:00 | Steve's path: 20 years in the profession then full-time creator
+He has been coding since elementary school (more than 30 years), was a professional software engineer for 20 years, on the backend, and left Amazon as a principal software engineer a year and a half before the video to create content. In September 2025, he says he has not coded anything significant for nearly two years.
+#2795 | Chris Brown (name inferred) | advice | zCc4VOTeXto 0:00 (clip from frqiUkjxAOE) | Today, it is better to plan your career a bit
+The guest followed a wandering path, seizing opportunities as long as he was having fun. He does not recommend it to someone who already has a plan, and thinks that in a maturing industry, those who move forward without a plan will have a harder time and should plan a bit more.
+#2803 | Steve Huynh | advice | zSEgcrsrgUk 10:35 | Know what you want, or others will use you
+Just as customer obsession is Amazon's North Star, you need a clear goal. Otherwise your manager pushes you toward their objectives, the company toward its vision, even your family toward its definition of success.
+#2804 | Steve Huynh | question | zSEgcrsrgUk 11:43 | If you could have one single thing in your career, what would it be?
+A question that forces precision: "success" or "happiness" is too vague; answer for example staff engineer at FAANG at 35, your own startup, 1 million in compensation. Follow-up: what does an ordinary Tuesday look like in that life? Every goal has a price, rarely in dollars.
+#2808 | Steve Huynh | anecdote | zSEgcrsrgUk 13:58 | Steve left Amazon because he was pursuing someone else's dream
+After nearly 20 years, he felt too comfortable excelling at someone else's dream. He retired at the principal level to create content and help people accelerate their careers.
+#2810 | Uncertain | method | zmGcJRYc03w 0:00 | Ask yourself every six months: stay or leave?
+Check in with yourself about every six months, especially when you are worn out: am I growing at the pace I want, in promotion, raises, scope and experiences that enrich my resume?

@@ -1,0 +1,572 @@
+{
+ "subtopics": [
+  {
+   "title": "Why the behavioral part decides the level and the offer",
+   "entries": [
+    14,
+    {
+     "ids": [
+      1265,
+      1397
+     ],
+     "title": "Technical skill is just the ante, the behavioral part decides",
+     "detail": "You have to pass coding and system design, but that is not enough: focusing only on the technical side can lead to a lower level (down level) or no offer at all, even with perfect answers. The stories must show high performance, seniority and relevant experience, with no red flag such as seeming hard to get along with. Example: with three technical interviews (one failed, one very good, one average), a good behavioral interview can save the offer; neglecting this part can cost you the offer or a down-level."
+    },
+    {
+     "ids": [
+      1266,
+      1398
+     ],
+     "title": "A good behavioral can save a lukewarm technical: Steve's case",
+     "detail": "With three technical interviews (one failed, one very good, one average), the discussion turns to the behavioral. For his SDE interviews, Steve was only decent on the technical side, without shining, but his answers to the soft questions showed that he learned fast, worked with care and rigor, was a good coworker, ambitious and hungry; he got three offers. Limit: this is not enough without a decent technical performance, but preparing good answers takes little effort."
+    },
+    2003,
+    731,
+    1052,
+    42,
+    2000,
+    2012,
+    2639,
+    2308,
+    1533,
+    733,
+    1156,
+    766,
+    {
+     "ids": [
+      1841,
+      1842
+     ],
+     "title": "Amazon bets on the behavioral: \"tell me about a tough deadline\"",
+     "detail": "To judge whether the candidate will succeed in the role, Amazon asks questions like \"tell me about a tough deadline\" or \"tell me about a time when you had a tough deadline\": they check that the candidate has a story and how they would act, because deadlines are constant in software and the team will have them. The company relies heavily on past performance as an indicator of future performance, and other companies are starting to imitate it."
+    },
+    1379,
+    2153,
+    113
+   ]
+  },
+  {
+   "title": "What the interviewer really evaluates and the mindset to adopt",
+   "entries": [
+    {
+     "ids": [
+      930,
+      2214
+     ],
+     "title": "The real question: do I want to work with this person?",
+     "detail": "The real question of the interview is: do I want to work with this person on my team? \"Tell me about a time when\" questions assume that past behavior predicts the future; for \"a difficult coworker\", the real question is \"are you the difficult coworker?\". Example: a genius who solves hard LeetCode problems but is condescending, criticizes former coworkers and smells bad would pass a technical exam, not the interview."
+    },
+    735,
+    931,
+    132,
+    118,
+    119,
+    40,
+    383,
+    {
+     "ids": [
+      736,
+      2218
+     ],
+     "title": "An interview is like a first date, not an exam",
+     "detail": "You have to pass the technical part, but also check compatibility in both directions: both sides size each other up, you are optimizing the fit. Thinking conversation rather than test reduces anxiety, especially in the back-and-forth rounds. The best thing to offer is a view into your way of thinking when facing a hard problem."
+    },
+    932,
+    933,
+    {
+     "ids": [
+      934,
+      1530
+     ],
+     "title": "Show your enthusiasm: people want to work with passionate people",
+     "detail": "Stories are the packaging for experience; tell them with enthusiasm and smile at least from time to time (in a country where this is well received). Professional enthusiasm is contagious and people want to work with impressive and enthusiastic people. Muhan said he loved security as a puzzle and practiced it in his free time: that enthusiasm should be felt. It isn't faking, it's bringing to the surface what already exists. Conversely, one-word answers and a nervous air make people think of someone who drags the mood down, even if technically good."
+    },
+    381,
+    391,
+    2686,
+    2671,
+    382
+   ]
+  },
+  {
+   "title": "Decoding questions and building your repertoire of stories",
+   "entries": [
+    114,
+    {
+     "ids": [
+      115,
+      738
+     ],
+     "title": "Ask yourself why each question is asked",
+     "detail": "Take a list of interview questions and, for each one, ask yourself why the interviewer asks it (reverse engineer their intent). The hidden meaning matters more than the surface wording, which is only a means to reach what is actually being evaluated. Understanding what they are looking for lets you answer otherwise than with the \"right answer\" reflex."
+    },
+    2164,
+    {
+     "ids": [
+      47,
+      487
+     ],
+     "title": "Prepare 6 to 8 stories that prove the target level",
+     "detail": "Draw from your experience six to eight very good stories, engaging for the interviewer, which demonstrate that you have the expected experience and that you operate at the level of the role. If you don't show that you have operated at the senior level, it's like failing all the coding exercises: rejection. Don't overcomplicate: a good story has a shape."
+    },
+    266,
+    46,
+    2005,
+    2004,
+    2335,
+    1080,
+    1044,
+    2154,
+    2233,
+    147,
+    1075,
+    2198,
+    2221,
+    1045,
+    1079
+   ]
+  },
+  {
+   "title": "Proving your level: scope, impact, difficulty and choosing the story",
+   "entries": [
+    {
+     "ids": [
+      2166,
+      2199
+     ],
+     "title": "Rate each story on four dimensions: scope, impact, contribution, difficulty",
+     "detail": "Scope: personal, team, cross-team or organization. Impact: expectations rise at each level. Contribution: exactly what you did. Difficulty: code, technology or other. You rate the level of each dimension; the average or median gives the level the interviewer assigns to the story. If at least one or two reach the target level, the story is acceptable; at three or four, it is excellent."
+    },
+    2187,
+    {
+     "ids": [
+      69,
+      1053,
+      2663
+     ],
+     "title": "The disagreement you choose and the people involved reveal your level",
+     "detail": "The level of the people in disagreement and the stakes matter. A disagreement with a principal shows that you can stand up to a principal (that impresses); a disagreement with a vice president, like the one Steve cites with a VP outside his reporting line, evokes the principal level; a mid-level engineer who doesn't like a detail of your design places the story at mid level. A conflict over tabs versus spaces proves nothing. Choose the conflict at the highest level of your experience, with a person and on a subject that show the target level (with a senior engineer, or setting the people on the ground against an \"armchair\" principal who doesn't see the details)."
+    },
+    2007,
+    2011,
+    2222,
+    1066,
+    {
+     "ids": [
+      2649,
+      2769
+     ],
+     "title": "The interviewer compares the size of your problems with their own",
+     "detail": "They are doing pattern matching: are your problems junior, mid or senior level, and do they match those of the team or the role to be filled? The size of the solution follows that of the problem, which you therefore have to describe clearly. Even without the solution, describing your problems places your level; they want to hear that you have handled problems as big or bigger."
+    },
+    1505,
+    2181,
+    2196,
+    2654,
+    2165,
+    {
+     "ids": [
+      2185,
+      2186
+     ],
+     "title": "The project you are proudest of reveals your ceiling",
+     "detail": "Is this really your best work? If it's the project a senior-level candidate is proudest of, the interviewer may see their ceiling in it; Steve asks the question to get people to look for another story or a better framing. A 2-month project represents only about 1/36 of a 6-year career: more magnitude or duration is expected for \"the project you are proudest of\". You need a story that is very strong in scope, contribution, difficulty or impact."
+    },
+    1051,
+    2180,
+    189,
+    43,
+    1509,
+    1912
+   ]
+  },
+  {
+   "title": "Structuring the story: answer first, then unfold in layers",
+   "entries": [
+    {
+     "ids": [
+      120,
+      2158
+     ],
+     "title": "Tell it as a three-layer pyramid: headline, two-minute core, depth in reserve",
+     "detail": "High signal storytelling. At the top, a headline that gives the whole story in about 15 seconds, with the result in one or two sentences (example: extensible questionnaire delivered quickly, no more errors, satisfied customers). In the middle, the two-minute \"behavioral core\" on what you actually did, with a bit of context, the breakdown of the problem and the obstacles. At the base, prepared depth (technologies, error cases, business) that you only bring out if the interviewer asks for it. The principle is to start from the interviewer's ideal notes and tell the story so that it goes straight into those notes. This is the framework of chapter 3 of Steve's book on the technical behavioral interview."
+    },
+    2059,
+    2060,
+    {
+     "ids": [
+      1050,
+      2163
+     ],
+     "title": "Give the interviewer the sentence they will write down",
+     "detail": "Write the interviewer's notes backwards: imagine you are the one taking notes and summarize your story the way they would write it, give them the sentence you want them to write, then stop and let them steer what comes next. Example: \"The candidate was working on a long and rigid questionnaire, with no error handling, and responses were being lost; they built a flexible solution that eliminated empty responses and guaranteed availability.\""
+    },
+    1048,
+    1049,
+    122,
+    123,
+    134,
+    {
+     "ids": [
+      140,
+      142,
+      1259
+     ],
+     "title": "Give the whole story, result included, in the first 30 seconds",
+     "detail": "First summarize the complete story (beginning, middle, end) in the first 30 seconds, then fill in the blanks. Give the problem, the difficulty (example: about ten layers to go through) and the result (Ireland launched on time, a research paper published that you contributed to) right away: the interviewer can judge that, if this is true, you are clearly senior, and the rest only demonstrates it. It also lets them redirect you: if you recognized the wrong type of question and are serving the wrong story, they can only stop you if they know from the start where you are going; otherwise they discover at the end that they lack data."
+    },
+    143,
+    {
+     "ids": [
+      124,
+      1058
+     ],
+     "title": "Give the context just in time, after the answer",
+     "detail": "Answer as quickly as possible (to a question about a conflict, go straight in with the disagreement), then say that a bit of context is needed to understand and add only the necessary context, at the moment it is useful. After the actions, do a checkpoint such as \"does the query understanding piece make sense to you?\". This avoids a long preamble while keeping the interviewer with you."
+    },
+    2155,
+    2156,
+    2310,
+    2157,
+    2006,
+    388,
+    2160,
+    2159,
+    {
+     "ids": [
+      2162,
+      2194
+     ],
+     "title": "Let a detail stick out to provoke a follow-up",
+     "detail": "In the 2-minute version, you mention an interesting thread without developing it, so that the interviewer asks to dig into it (example: briefly bring up the staging environment and access problems). The inverted pyramid, where you give all the breadth and depth up front, makes you ramble and burdens the interviewer, who has to filter in real time. The same story (the end-to-end tests) also works for taking initiative (bias for action), since no one had asked for it."
+    },
+    {
+     "ids": [
+      495,
+      2161
+     ],
+     "title": "An interviewer who moves on quickly often got what they wanted",
+     "detail": "If you are told \"very good\" and they move on without getting to the end of the story, don't conclude that the answer was bad. Steve, who trained many interviewers, advised them not to follow up once the signal or data point was obtained: no need to push the story to the end."
+    }
+   ]
+  },
+  {
+   "title": "Context, stakes and details: making the story clear and gripping",
+   "entries": [
+    138,
+    125,
+    129,
+    2309,
+    2322,
+    2311,
+    2644,
+    {
+     "ids": [
+      750,
+      2645
+     ],
+     "title": "Present a solved problem without giving the solution in the introduction",
+     "detail": "Right from the introduction, say that you solved a hard problem without explaining how: a developer interviewer spontaneously tries to solve it and, if they don't see the solution immediately, judges the candidate to be clever. Giving the solution right away (for example a rules engine with conditions) takes away the magic, because solutions are often mundane. \"We\" is acceptable for a big initiative, provided you identify the sub-problem you handled personally."
+    },
+    2646,
+    2648,
+    139,
+    141,
+    2312,
+    2313,
+    1073,
+    2193,
+    1507,
+    2174,
+    2175,
+    144,
+    2179,
+    1078,
+    2647,
+    2314,
+    131,
+    2655,
+    2008,
+    2009,
+    127
+   ]
+  },
+  {
+   "title": "Personal contribution, measurable impact and honesty",
+   "entries": [
+    {
+     "ids": [
+      149,
+      2167,
+      2642
+     ],
+     "title": "Say \"I\" and not \"we\", and make your part identifiable",
+     "detail": "The interviewer wants to know precisely what you did; the employer is not hiring the team. Too much \"we did\" blurs what the candidate accomplished themselves and forces the interviewer to ask for their contribution. You have to be clear about your contribution and your results, and explicitly flag the parts done with others (Steve congratulated Drew on this point). \"We\" remains acceptable for a very big initiative, provided you identify the sub-problem you carried."
+    },
+    2183,
+    2184,
+    2316,
+    2168,
+    2169,
+    2171,
+    386,
+    {
+     "ids": [
+      385,
+      2170
+     ],
+     "title": "Inflating your role shows: the Azure candidate",
+     "detail": "Typical follow-up after mentioning a big project: \"what was your specific contribution?\". A candidate coming from Microsoft said he had worked on the launch of Azure, or even that he was solely responsible for Microsoft Azure, although he wasn't applying for a high-level role and had only worked on one part; the claim was ridiculous. The interviewer cannot verify the details, hence the temptation to inflate your role. You shouldn't take all the glory, but you shouldn't get lost in the detail of your part either (the two versions of the anecdote differ slightly on what the candidate claimed: having carried the whole launch or being solely responsible for Azure)."
+    },
+    2215,
+    {
+     "ids": [
+      2173,
+      2197
+     ],
+     "title": "Proving impact: numbers first, qualitative next, your word as a last resort",
+     "detail": "An impact is a measurable change. Numbers first (incidents avoided); failing that, a qualitative effect (the PM no longer has to test, furious coaches on the other end), which counts and which you should use if that's what you have; as a last resort, the assertion that it's better. A trade-off between shipping fast and all the features wanted by product is not an impact."
+    },
+    2172,
+    2191,
+    2192,
+    2189,
+    2658,
+    1074,
+    {
+     "ids": [
+      387,
+      2015
+     ],
+     "title": "Never describe a perfect success",
+     "detail": "The ending should be positive overall but imperfect: it shows perspective, adds realism and credibility; an ending that is too clean makes people doubt its authenticity. For \"what is your greatest accomplishment\", keep the impact big but not outsized and add an imperfection; inflating all the numbers and painting everything rosy hurts. Analogy: at Amazon, teams bragged about hitting 100% of their annual goals, and Steve remembers Jeff Bezos pointing out that this meant goals that weren't ambitious enough, the ideal being 70 to 80%."
+    },
+    2332,
+    2013,
+    2014,
+    1154
+   ]
+  },
+  {
+   "title": "Telling a conflict, a disagreement or a dilemma",
+   "entries": [
+    116,
+    1047,
+    2659,
+    2747,
+    2329,
+    {
+     "ids": [
+      182,
+      183,
+      1054,
+      2661
+     ],
+     "title": "The conflict question checks that you move forward despite a disagreement between defensible positions",
+     "detail": "A company that brings together smart or capable people will have conflicts; example: Steve's weekly meeting of principals and senior principals at Amazon, where no one agreed on anything. They want to know whether you move things forward anyway, instead of dying on every hill, and to rule out the stubborn person who never changes their mind and turns everything into a battle: sometimes you have to insist, sometimes give in. A story where you are obviously right and the other obviously wrong is generally weak: choose a disagreement where both positions were defensible, present a simple difference of opinion and explain how the other could also have been right."
+    },
+    {
+     "ids": [
+      1519,
+      2662
+     ],
+     "title": "Present the opposing point of view as rational",
+     "detail": "Present the other person as having understandable motives: \"I wanted to do it this way for X, Y, Z\" and \"they for A, B, C\". If they were asking for something that made you uncomfortable, say how you refused and moved forward despite the disagreement. Assume good intent: someone seeking what's best for their company is not a villain. Avoid \"he was sleazy and I said no\" or \"they wanted to do the stupid thing, I imposed the right one and everything went well\"."
+    },
+    {
+     "ids": [
+      1520,
+      2058
+     ],
+     "title": "A hero-versus-villain story marks you as a risk",
+     "detail": "The interviewer only has your version, the other party isn't there to give theirs: if you are the hero and the other the villain, they wonder whether you aren't the problem and whether they will be the next \"villain\". The interview is not a court; they have little time and are evaluating your behaviors. State the facts without judgment: you were put in such a situation, you disagreed, and here is how you moved forward despite that."
+    },
+    1055,
+    1057,
+    1062,
+    1063,
+    1064,
+    2331,
+    2333,
+    2216,
+    732,
+    2669,
+    2673,
+    1523,
+    1524,
+    1056,
+    1059,
+    2668,
+    2178,
+    2176,
+    2195,
+    1521,
+    1525,
+    2229,
+    2660,
+    1517,
+    1518,
+    1060,
+    1061
+   ]
+  },
+  {
+   "title": "Failures, mistakes and weaknesses",
+   "entries": [
+    201,
+    304,
+    1489,
+    2051,
+    2544,
+    2543,
+    150,
+    {
+     "ids": [
+      152,
+      1512
+     ],
+     "title": "Structure the answer about your weakness: a real problem, how you know, what you're doing",
+     "detail": "Answer two things: how did you know it was a problem, and what are you doing now to fix it. Say how it was identified (performance review, feedback from the manager or other people, realizing that you had to log back on in the evening to finish), then the precise actions to close the gap. If you draw a blank, start from your last review, where the manager pointed out an area for improvement. Take care not to paint yourself in a bad light needlessly. The question is at bottom about the ability to reflect and improve."
+    },
+    155,
+    154,
+    161,
+    162,
+    1516,
+    151,
+    {
+     "ids": [
+      1513,
+      1515
+     ],
+     "title": "Don't admit you do personal stuff at work: talk about interruptions, not Reddit",
+     "detail": "Some admissions are disqualifying: bringing up Reddit, YouTube, scrolling or LinkedIn makes people think the candidate doesn't separate personal life and work, an admission closer to \"I have an addiction problem\" than to an area for improvement. Bad: \"I'm on Reddit and YouTube at work\". Better: \"a notification forces me to switch context immediately; I deal with this in three ways: blockers, supplement, meditation\". You stay honest, without lying, by choosing a diplomatic wording."
+    },
+    1514,
+    156,
+    157,
+    768,
+    769
+   ]
+  },
+  {
+   "title": "Telling about a delivery, a turnaround or an initiative",
+   "entries": [
+    {
+     "ids": [
+      117,
+      2140
+     ],
+     "title": "\"Tell me about a delivery on a tight deadline\": do you deliver, and at what scale?",
+     "detail": "The question looks for evidence that you got results, the way you behave and the size of the scope on which you met the deadline. The company has big projects with deadlines and wonders whether it can put you on them to deliver on time, with conduct that benefits it. Flagging risks or asking for resources are details that come afterward."
+    },
+    1065,
+    {
+     "ids": [
+      559,
+      1067
+     ],
+     "title": "Tell the deadline like a movie with an impossible situation",
+     "detail": "A story that skims too much proves nothing. Set out right away how aggressive the deadline is and how impossible the situation is, and the gap between that deadline and what had to be delivered: the more untenable it seems, the more impressive it is to get out of it. Give a size comparison, for example delivering in 4 weeks something whose equivalent had taken 4 months the previous year. The candidate in one of the excerpts, \"Amed\" (probably Ahmed), had 4 to 6 weeks."
+    },
+    {
+     "ids": [
+      560,
+      1068
+     ],
+     "title": "Convey size with a relative comparison and telling numbers",
+     "detail": "\"Big\", \"huge\" or story points say nothing. Say instead that a similar project had taken 4 months and you were given 1, or give the number of dependencies: 20 upstream and downstream teams in 30 days is obviously very tight. Quantifying the gap (going about 400% faster) changes the perception: if the candidate managed to navigate such a constraint, it looks like a staff-level engineer."
+    },
+    1070,
+    1077,
+    1071,
+    2656,
+    2010,
+    2320,
+    2317,
+    2318,
+    2319,
+    2315,
+    1510,
+    2188,
+    2190,
+    1506,
+    1508,
+    1504
+   ]
+  },
+  {
+   "title": "Introducing yourself, motivation, leaving and closing questions",
+   "entries": [
+    1046,
+    384,
+    1499,
+    2640,
+    2643,
+    2641,
+    1500,
+    1501,
+    {
+     "ids": [
+      1502,
+      1503
+     ],
+     "title": "Define yourself by what motivates you rather than by a generic skill",
+     "detail": "\"I know AWS well\" does not define a person. Replace that point with what drives you and what you are naturally good at, for example: security as a puzzle, the urge to harden systems, doing it in your free time. With equal skills, the passionate one gets hired: between a candidate who says they know AWS well and another who lives and breathes pentesting, you take the second. The passion must be real; it also shows culture fit. The AWS skill can go on the resume or into a question at the end of the interview."
+    },
+    1497,
+    1498,
+    390,
+    {
+     "ids": [
+      389,
+      739
+     ],
+     "title": "The scholarship won by answering Thomas Edison",
+     "detail": "As a high school student, Steve applies for a big scholarship offered by the truck and semi-trailer maker PACCAR, where his mother worked, with the essay \"Who is your biggest inspiration?\". He had no particular inspiration. His friend Brian sincerely answers Jesus Christ; Steve asks himself who will read it and what this industry committee values (hardworking people with great impact) and chooses Edison, without writing anything false. He got the scholarship, not his friend. A jury, like an interviewer, wants someone to work with."
+    },
+    914,
+    1986,
+    2232,
+    734,
+    1339
+   ]
+  },
+  {
+   "title": "Energy, authenticity and practice",
+   "entries": [
+    1527,
+    {
+     "ids": [
+      1528,
+      1532,
+      2236
+     ],
+     "title": "Raise your energy to make up for nervousness and the camera",
+     "detail": "Nervousness, hard questions, judgment and the camera (as on video or a podcast) take away about three points of energy out of ten: energy felt as a 7 is perceived as a 4. So you have to overdo it a bit to land at your normal level, which only corrects the effect of the environment: someone who smiles little and loses another three points looks depressed. You never lie, you don't play another character and you don't act contrary to your nature."
+    },
+    {
+     "ids": [
+      1529,
+      2237
+     ],
+     "title": "Adapting your register to the interview is not being fake",
+     "detail": "You talk differently to your mother, your manager, a coworker or your spouse without ceasing to be yourself (no swear words in front of your mother). Slightly overacting makes up for nervousness and the loss due to the camera, so that you are perceived as you really are. In an interview, the point is to be the most authentic version of yourself given the professional context."
+    },
+    1531,
+    1157,
+    2336,
+    2674,
+    {
+     "ids": [
+      724,
+      1421
+     ],
+     "title": "In an interview, say where AI was used in a project",
+     "detail": "AI won't take the job but will be part of it: integrate it early. When you describe a project, mention a task solved with AI: it shows both technical skills and the fact of working smart. Sundas Khalid adds that it is better to pick one or two tools and focus on them rather than try everything that comes out."
+    },
+    938
+   ]
+  }
+ ]
+}

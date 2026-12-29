@@ -1,0 +1,212 @@
+{
+ "subtopics": [
+  {
+   "title": "What technical leadership is",
+   "entries": [
+    41,
+    187,
+    1493,
+    2267,
+    916,
+    188,
+    1136,
+    1188
+   ]
+  },
+  {
+   "title": "Ownership and initiative: taking what no one takes",
+   "entries": [
+    2307,
+    2449,
+    2451,
+    1994,
+    1468,
+    1470,
+    2450,
+    2799,
+    1651,
+    1982,
+    1673
+   ]
+  },
+  {
+   "title": "Influencing, convincing and handling disagreement",
+   "entries": [
+    616,
+    1484,
+    1144,
+    1146,
+    1141,
+    2455,
+    2670,
+    2667,
+    2182,
+    2148,
+    436,
+    2330
+   ]
+  },
+  {
+   "title": "Clarifying ambiguity, setting priorities and delivering",
+   "entries": [
+    749,
+    61,
+    62,
+    1569,
+    1161,
+    1333,
+    1334,
+    1335,
+    1873,
+    539,
+    2334,
+    2587,
+    2596
+   ]
+  },
+  {
+   "title": "Delegating to multiply others",
+   "entries": [
+    {
+     "ids": [
+      99,
+      565
+     ],
+     "title": "Distributing tasks is not leverage",
+     "detail": "On a big project, handing the team simple and tedious tasks, such as configuration changes, only spreads the work out without reducing its quantity: 100 units of work cut into pieces give 100 units of output. This is \"load balancer\" delegation, which does not get you promoted. You only multiply by building up the skills of the people you lead."
+    },
+    {
+     "ids": [
+      103,
+      566
+     ],
+     "title": "Give each person work just beyond their abilities",
+     "detail": "You first have to know what each person can do today (code, design, relationships with partners), then give them what they can't yet do, tasks slightly outside their comfort zone, with support. If you only give them what they already know how to do, you remain a load balancer."
+    },
+    288,
+    289,
+    290,
+    104,
+    {
+     "ids": [
+      105,
+      567
+     ],
+     "title": "After delegating, trust, step away and don't micromanage",
+     "detail": "This is the most important and the hardest for someone very capable: accepting that the other person may fail. Give ownership of the problem, coach, offer your support and a safe setting, then leave. Staying to make sure everything is done well doubles the effort and prevents growth; anxious daily check-ins eat up your capacity and slow their growth. Don't give more scope to someone you don't trust; in that case, support without overloading."
+    },
+    568,
+    194,
+    2045,
+    100,
+    101,
+    564,
+    959,
+    1783
+   ]
+  },
+  {
+   "title": "Mentoring and growing people",
+   "entries": [
+    2626,
+    1349,
+    1350,
+    1351,
+    1354,
+    1228,
+    311,
+    1894,
+    1892,
+    126,
+    1355,
+    2625,
+    1776,
+    1032,
+    1815
+   ]
+  },
+  {
+   "title": "Getting the team to speak, protecting it and sharing credit",
+   "entries": [
+    431,
+    {
+     "ids": [
+      430,
+      929
+     ],
+     "title": "Take the opposite position to test the team's assumptions",
+     "detail": "The attentive and confident enough person, often the manager, should defend the view opposed to the group, or put forward an idea that is credible but debatable, or even probably doomed to fail (not absurd), to force the debate, make people hear the argument and see whether they dare to challenge or give in. A bar raiser that Dave knew would systematically vote the opposite way when all the votes were identical."
+    },
+    {
+     "ids": [
+      1185,
+      2621
+     ],
+     "title": "The most senior person in the room protects the one being cut off",
+     "detail": "When someone is steamrolling another person or monopolizing, the most senior person steps in: \"just a minute, I'd like to hear what she was going to say\". This gives space back to those who couldn't manage to speak in front of an overbearing person and pays off a lot."
+    },
+    2321,
+    1134,
+    121,
+    1165,
+    2285
+   ]
+  },
+  {
+   "title": "Trust, mistakes and transparency",
+   "entries": [
+    660,
+    1546,
+    1548,
+    642,
+    656
+   ]
+  },
+  {
+   "title": "Becoming and being a manager",
+   "entries": [
+    488,
+    924,
+    420,
+    423,
+    510,
+    513,
+    1562,
+    2399,
+    2400,
+    {
+     "ids": [
+      1291,
+      2261
+     ],
+     "title": "Most engineering managers have received almost no training",
+     "detail": "Gergely wrongly believed that managers had secret training; you shouldn't assume so. At best they have a one-off training: when he became an apprentice manager at Uber, he had two days, better than most. The person is the same from one day to the next, but suddenly becomes an authority figure, responsible for their team's performance."
+    },
+    1292,
+    2472,
+    {
+     "ids": [
+      2263,
+      2471
+     ],
+     "title": "A non-technical manager can succeed, but it is much harder",
+     "detail": "Mindset matters most. Gergely has heard of excellent managers who were never developers, very curious, very good with people and gifted at motivating, and cites Steve Jobs, who pushed others. But at Booking.com, open for a time to non-technical managers recruited as engineering managers, most of them reportedly struggled a few years later (from what he heard), many going on burnout leave in the Netherlands because they were unable to get into the details."
+    },
+    2265,
+    1632,
+    1189,
+    625,
+    1638,
+    1694,
+    {
+     "ids": [
+      1690,
+      1691
+     ],
+     "title": "Laying off 80% of the company, himself included, to extend the runway",
+     "detail": "To make 8 to 9 million last nearly two years and focus on the product, the company went from 50 to 8 people, the VP of product became CEO and Christophe withdrew from operations. He called a meeting with only the people concerned; many thought an acquisition was going to be announced. Announcing about 40 layoffs in one day to people whose families and mortgages he knew was very hard. The company ended up closing about a year and a half later."
+    }
+   ]
+  }
+ ]
+}

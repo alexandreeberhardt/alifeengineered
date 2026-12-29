@@ -1,0 +1,258 @@
+#36 | Steve Huynh | advice | 0Z9RW_hhUT4 2:45 | Internships are the best entry door for juniors
+An internship is a two-month interview, whereas a senior or principal interview lasts at most six hours, too little to judge.
+#50 | Steve Huynh | method | 0kMWWm3BnBQ 1:41 | Become an outlier on at least one dimension that matters
+Faced with hundreds of identical candidates (computer science degree, Python, React, same projects), the recruiter gets saturated: it's the paralysis of choice. Like an M&M among Reese's Pieces candies, you notice what is different, not necessarily better. It's enough to be clearly different on a single dimension.
+#51 | Steve Huynh | example | 0kMWWm3BnBQ 4:25 | Tutorials, new languages and certificates don't differentiate
+Alice makes to-do and weather apps, Bob keeps learning more technologies, Charlie collects AWS or CompTIA certificates: none of the three will find something faster. They work hard to be identical to the others, and a recruiter doesn't see a 5% difference. The right question is not what to learn, but how to be fundamentally different.
+#52 | Steve Huynh | method | 0kMWWm3BnBQ 6:39 | Differentiate yourself with a very narrow and deep specialty
+Not "I know Redis" but Redis keyspace notifications for invalidation patterns in high-throughput microservices; likewise for Kubernetes, with zero trust network policies on multi-tenant clusters. For Postgres, partial indexes on IoT time series at billions of points per day; in accessibility, real-time visualizations for the colorblind. Whoever finds that too niche misses the point: almost nobody goes that far.
+#54 | Steve Huynh | method | 0kMWWm3BnBQ 8:54 | Turn your specialty into original research useful to companies
+Build proofs of concept that push the feature, identify the gaps it fixes, then the companies that were suffering on the old version. They will want to adopt it and will need the migration path, the gotchas and the real performance: that's where your expertise is worth a lot.
+#55 | Steve Huynh | method | 0kMWWm3BnBQ 10:02 | Make your LinkedIn profile findable by recruiters
+Recruiters search actively: open your direct messages, display your email, write a summary that says the roles you target and your expertise. Above all, be active: share your discoveries, comment, write about what you learn while digging into your specialty. That pushes your profile up, and since most people neglect it, a polished profile is enough to stand out.
+#58 | Steve Huynh | criterion | 0kMWWm3BnBQ 13:23 | Companies look for developers who know how to ship to real users
+Real users force you to handle errors, performance, clear messages and analytics; paying customers teach pricing, support and prioritization. Most juniors have never touched this and it makes eyes light up in interviews. No permission is needed to start.
+#88 | Steve Huynh | opinion | 24zp6pabmrk 2:44 | Why companies don't give feedback after an interview
+Writing useful feedback takes time from the most productive people and exposes the company to discrimination lawsuits, with no benefit to it. So they have no interest in doing it.
+#89 | Steve Huynh | method | 24zp6pabmrk 2:44 | Do your own retrospective after each interview
+Note down all the questions and your answers, reconstruct what the interviewers were looking for and what you could have done better. If you think you were perfect, ask for an outside opinion. Then improve methodically and try again.
+#97 | Steve Huynh | method | 25DGvh1Tgtc 0:00 | Look for a contact in the company before applying
+Before applying, check whether someone in your network knows an employee of the company, ask to be introduced, then ask for a referral. Internally referred candidates get called back much more often than cold applications.
+#168 | Steve Huynh | advice | 3gk93625r-o 4:24 | If the target position doesn't respond, get in through a neighboring role
+With no response for developer positions, Steve accepted in 2006 a support contract at Amazon at $35 an hour, thanks to a friend, with the intention of becoming an employee and absorbing the developer trade. Other entry doors mentioned: tester, project or program manager, TPM. He feared it would slow down his career, but support later helped him design high-availability systems.
+#196 | Steve Huynh | advice | 4kAVuLbAUAc 0:31 | Show impact, not skills: ask "whose pain can I alleviate?".
+Chatbots, to-do lists or Titanic predictors are noise to a recruiter who has seen 500 of them, and "I know how to build" no longer sets you apart since AI builds. This week, contact three people in your network (a friend at a startup, an employee of a small company, a former coworker), ask about the most painful and repetitive part of their work, listen, then make it your project.
+#197 | Steve Huynh | example | 4kAVuLbAUAc 1:04 | On your resume, write the result obtained rather than the technology used.
+Bad: "I built a chatbot with Python and Flask." Good: "I reduced manual data entry by 6 hours per week for a real estate agency." Companies hire to solve problems and make money, not for knowledge.
+#202 | Steve Huynh | method | 557a30Ss_44 1:05 | Prepare for interviews in parallel with the job search, not after
+Getting an interview and passing it are two necessary phases, and opportunities often arrive in an avalanche after a long drought. Split your time between the two; if you land interviews easily, focus on preparation, and conversely if you're already sharp.
+#203 | Steve Huynh | advice | 557a30Ss_44 2:44 | Be ready to interview with a week's notice
+If you're not there, put about 80% into preparation and 20% into the search, then flip it once ready. Postponing an interview is risky: companies want to fill the position quickly and you stop applying while cramming. Maintaining your level costs little, like a plane at cruising altitude.
+#204 | Steve Huynh | method | 557a30Ss_44 3:50 | Vary your approaches instead of sending applications in bulk
+He puts forward that 60% of people find their job through networking, so networking shouldn't get 0% of your time, and not just LinkedIn requests. Apply on company websites, list the companies within a radius, broaden to remote, follow up with personalized emails to the recruiter or hiring manager.
+#207 | Steve Huynh | advice | 557a30Ss_44 7:11 | Document the project: recruiters read the README more than the code
+Write what you did, the skills acquired and the lessons learned. Don't assume that the recruiter is technical or that the manager will have time to examine the code. Building in public gives you an artifact to share, consolidates learning and improves communication; with that, the number of users matters little.
+#208 | Steve Huynh | advice | 557a30Ss_44 8:19 | To change jobs, start now instead of putting it off until after the fundamentals
+The typical pattern: you start a course or DDIA, you give up, you forget as soon as work gets better, and 6 months later you start over. Waiting costs years of salary and status.
+#210 | Steve Huynh | anecdote | 557a30Ss_44 11:04 | Having joined Amazon through a support position, he got three internal developer offers in 18 months
+A graduate in 2005, he was aiming for a developer position in big tech. In 2006, a friend guaranteed him a support engineer interview: he preferred a detour to waiting, learning as much as possible from the inside.
+#211 | Steve Huynh | advice | 557a30Ss_44 11:37 | With no response for the target role, look for adjacent roles
+Tester, support, project manager, SRE, cybersecurity: a job at a real company exposes you to the development cycle and adds experience, instead of waiting for the perfect job.
+#214 | Stefan Mai | opinion | 58mpmDJkFI8 1:08 | AI hasn't really changed the volume of hiring
+According to Stefan Mai, the drop in recruiting comes mainly from the end of the zero interest rate era and of the Covid peaks, then the market stabilized at a new normal. What has changed a lot is the way of hiring: applications and interviews.
+#215 | Stefan Mai | opinion | 58mpmDJkFI8 1:43 | AI is flooding companies with applications they don't know how to process
+Candidates generate resumes and cover letters with AI and automate their submissions. Companies, especially small ones, are overwhelmed without knowing what to do with this volume.
+#224 | Stefan Mai | advice | 58mpmDJkFI8 12:42 | Recruiting is matching, not a worldwide ranking
+No point trying to be first on a worldwide list of candidates: the company checks whether you are a good match and whether you will pass the process. This directs effort toward relevance for a specific company.
+#226 | Stefan Mai | criterion | 58mpmDJkFI8 14:22 | A strong referral weighs all the way into the hiring committee
+At Meta, a "top 10%" referral from someone who has worked with you makes getting the interview easier and can get certain weaknesses overlooked at the hiring committee, directors included. In a saturated and artificial digital world, the personal connection becomes the way to go.
+#227 | Stefan Mai | method | 58mpmDJkFI8 16:03 | Start from a list of targeted companies and work backwards
+Rather than spraying thousands of companies, draw up a list of about 50 companies you would really consider, including about ten at the top, then work backwards and polish each approach. Look at lesser-known companies, startups and mid-sized firms, which struggle to hire, whereas the big ones rarely call back.
+#228 | Stefan Mai | example | 58mpmDJkFI8 17:09 | B2B startups have specific needs that open doors
+B2B SaaS companies that are not very attractive to candidates have clear needs (integrations, security, compliance). Starting a conversation with their engineers on these topics, outside your usual circle, brings up options.
+#229 | Stefan Mai | advice | 58mpmDJkFI8 17:41 | Building something in a field can trigger a hire
+Go into new communities, start conversations with engineers in the targeted sector and build a project. Stefan hired his first engineer by spotting the product he had built and contacting him: he had already proven himself. Put more force behind fewer arrows.
+#230 | Stefan Mai | method | 58mpmDJkFI8 19:21 | Find your niche with Crunchbase and the technologies used
+Browse Crunchbase (mostly companies that have raised funds) by areas of interest, or BuiltWith to find out who uses Rust or Cassandra, then spot the common points. Example: liking Rust leads to trading firms, which look for systems profiles.
+#276 | Uncertain | anecdote | 5EonFsXaZSg 0:00 (clip from 7FKNmNYAP-4) | Rejection is nothing personal: keep applying
+The first part mentions 47 rejections before a first internship in freshman year; the answer talks about hundreds of rejections. They can come from a bad day or better candidates and say nothing about your worth. Accepting it lets you dare to apply to companies you thought out of reach and get more opportunities.
+#326 | Maddy Zhang | anecdote | 7FKNmNYAP-4 12:08 | An access outage triggered her search: prepare before you need to
+For four years she did nothing, until she lost her company access for 4 hours one Tuesday, the only one on her team, and thought she was being laid off. She then actually sent out her resume and did interviews, to be ready if it happened. Liking her team and her manager had made her complacent.
+#327 | Steve Huynh | opinion | 7FKNmNYAP-4 12:40 | Anger pushes you to look elsewhere, then subsides
+Many know they should be looking but have no trigger: after an incident or a remark from the manager, you brush up your resume, do a few LeetCode questions, then calm returns and you give up.
+#330 | Maddy Zhang | figure | 7FKNmNYAP-4 16:31 | About 4 offers from 12 companies, and hundreds of rejections over the years
+During her last search, Maddy interviewed with 12 companies and got about 4 offers, which Steve considers a very good rate. He stresses that it's a numbers game: it all also depends on the interviewers you end up with.
+#332 | Steve Huynh | anecdote | 7FKNmNYAP-4 18:07 | Steve was rejected 47 times before his first internship
+In his freshman year of college, he took 47 rejections before getting his first internship. Nobody displays their rejections on their resume or LinkedIn.
+#333 | Maddy Zhang | advice | 7FKNmNYAP-4 18:40 | Let the company say no rather than eliminating yourself
+Don't give up on applying because you judge yourself unqualified: that's for the company to decide. It's the condition for multiplying opportunities.
+#334 | Maddy Zhang | advice | 7FKNmNYAP-4 19:14 | Apply as soon as it opens, even with an imperfect resume
+In an employers' market, waiting one day can be enough for hundreds of applications to come in, and the recruiter may only look at the first ones. Better to send a resume that could be improved than to send it too late.
+#335 | Maddy Zhang | method | 7FKNmNYAP-4 20:19 | Ask for referrals only from people who know you
+Referred people succeed much more. But the forms ask how you know the candidate and why you recommend them: a stranger you've solicited doesn't help. Former classmates and coworkers who have moved elsewhere can make the difference between an ignored resume and a read one.
+#348 | Maddy Zhang | opinion | 7FKNmNYAP-4 33:32 | School matters for getting a foot in the door, then less and less
+Many of her friends at Google come from public universities or went through a community college; the self-taught and atypical profiles can get there. She acknowledges that in this market a top school helps you get in, but that after about ten years nobody looks at it.
+#376 | Steve Huynh | example | 8HZVjWvbzJo 0:42 (clip from 0kMWWm3BnBQ) | Tutorial projects, lists of technologies or certificates don't differentiate
+Alice piles up to-do apps and weather apps, Bob languages and frameworks, Charlie the standard certificates: none will find something faster than the others. Thousands of candidates have the same projects, the same list and the same certificates; they work hard to be identical.
+#377 | Steve Huynh | advice | 8HZVjWvbzJo 1:23 (clip from 0kMWWm3BnBQ) | Stand out clearly on at least one dimension
+With hundreds of applications, a hiring manager doesn't notice a 5% difference. You have to stand out on at least one axis that matters.
+#407 | Dave Anderson | anecdote | AJq-bo9tSCs 3:15 | Got into Amazon by applying from time to time for three years
+At a B2B company where tech was a cost center, Dave was bored and wanted a tech company without knowing how to get into one. He applied about every 3 months to a well-known company, that is 12 to 16 applications over three years, with a resume he considers terrible, until it worked.
+#478 | Philip Su | opinion | BgE6yfblex0 46:25 | Internal interviews ignored performance history
+At Microsoft, in his day, changing teams required as many interviews as for an external candidate. He never understood why evaluations from several managers weighed less than six hours of interviews.
+#479 | Philip Su | advice | BgE6yfblex0 46:58 | A rejection is not a verdict on your employability
+The causes are many: a false negative from sampling error, a skill the company doesn't need at that moment. He was often rejected, including internally at Microsoft where changing teams required as many interviews as for an outsider. It's still disappointing and makes you doubt, but it's common at every level of seniority.
+#593 | Steve Huynh | criterion | ELnztaKE4ZY 0:00 (clip from 557a30Ss_44) | Be able to interview within a week
+Postponing an interview has two drawbacks: the company wants to fill the position quickly, and you stop applying while you cram. Test: if you got a call back tomorrow, could you interview within the week? If not, prepare more, without stopping looking for positions.
+#718 | Steve Huynh | advice | HLxA1Gh-x3g 1:02:02 | Prepare a layoff emergency kit before you need it
+Sensing layoffs coming at Amazon, Steve wrote in his newsletter a list of things to do preemptively (he had seven in mind). The email went out the very day of the announcement. The detailed content of the seven points is not given here.
+#728 | Steve Huynh | criterion | HXFX9yrenzQ 2:46 | The recruiter is on your side
+The recruiter is evaluated on the number of people hired (even if they leave within a year), while the team wants the most talented person. So they want you to get the job and will do what they can to help you.
+#730 | Steve Huynh | method | HXFX9yrenzQ 5:31 | Do your homework on the team before the interview
+Asking "what does the team do?" at the end of an interview immediately turns Steve off. Use the products (at OpenAI: ChatGPT, the other major LLMs, Codex) and know why the team exists. Except for cases like Google or Meta (assignment afterwards), you apply to a specific team; sending 100 resumes without knowing anything makes you look like you're looking for a job, not this one.
+#760 | Steve Huynh | opinion | IMiYawxC6EU 6:02 | The coming shortage of seniors: not hiring juniors will be costly
+When companies see that they've cut too much, they will want seniors that nobody trained or promoted. Seniors come from today's juniors; he guarantees the market will come back unless technical innovation stops.
+#762 | Steve Huynh | method | IMiYawxC6EU 9:24 | Unemployed junior: fill the time by gaining experience
+An additional degree or bootcamp if it doesn't put you too much in debt, or start a business: with the cloud, you can launch a website or an app and find customers very quickly. Building your own experience is ideal.
+#763 | Steve Huynh | advice | IMiYawxC6EU 9:57 | Broaden to adjacent positions to get a foot in the door
+Support engineer, QA, SDET, TPM, project manager, sysadmin or another development-related role, if the developer position doesn't come.
+#785 | Steve Huynh | method | KvkcBsudNBs 0:00 (clip from 557a30Ss_44) | Persistence is knocking on 100 different doors
+He puts forward that 60% of people find a job through networking: devote more than 0% of your time to it. Vary the search: apply on company websites rather than only job boards, list the companies within a certain radius, aim outside your area or remote, find the recruiter or hiring manager on LinkedIn and write to them. Change method when it wears out, because repeating failure is demoralizing.
+#829 | Stefan Mai (name inferred) | opinion | LE8e_BVJHl4 0:00 (clip from 58mpmDJkFI8) | The drop in tech hiring comes mainly from macroeconomics, not AI
+Hiring has fallen since the peaks of the Covid and zero interest rate era, then stabilized at a new level. AI supposedly hasn't really changed the overall volume of recruiting, but it is causing deep changes in the way of hiring.
+#860 | NeetCode | method | LLUldqkvS6g 35:07 | If mass applications don't work, try what you haven't tried yet
+Ask yourself why you don't go to events to meet recruiters: often out of discomfort and because you were hoping for the easy way. Show what you can do, search social media for what people are working on and offer to solve their problems; failing that, build something original in a month. He himself searched for almost a year limiting himself to applying and LeetCode, which he advises against.
+#861 | NeetCode | advice | LLUldqkvS6g 36:13 | Free work is a last resort option, to be handled with caution
+He doesn't recommend unpaid internships (slippery slope), but has seen rejected candidates get in by offering to work for free. After a long fruitless search, he says to step outside the usual rules.
+#862 | Steve Huynh | advice | LLUldqkvS6g 37:54 | A young person without a job has an asset: time without obligations to buy "lottery tickets"
+Steve would like to have a free month to launch his ideas. He believes there has never been a better time to create something yourself; each project is one more chance.
+#917 | Steve Huynh | advice | MHdPt46R6ec 4:57 | To aim for FAANG, favor collaborative projects
+There is no magic type of project. Toy projects done alone from start to finish are good, but contributing to a team project, even with two people, shows that you can play as a team, contribute where it's needed and not only where you want to, and take part in something bigger than yourself.
+#936 | Steve Huynh | opinion | NOzYRvhV-o4 8:51 | Interviews are a numbers game: five rejections are no reason to give up
+One offer after five failed loops would be a deal most people would accept. With a 50% chance per loop, six rejections in a row remain possible but unlikely (he says "about 98.5%," a figure that corresponds to the inverse probability of at least one offer).
+#937 | Steve Huynh | method | NOzYRvhV-o4 9:56 | After each rejection, analyze why and adapt your preparation
+Gaps in coding or system design: you know what companies ask. Failed behavioral: rework the stories, the delivery, the confidence, the sales pitch. Do mocks to check that the gaps are filled without paying for a big rejection.
+#1155 | David Markley | question | RhGbvprFzGw 49:29 | Ask the recruiter what performing well means
+Questions to ask the hiring manager: what are the criteria for performing well on the team? An example of someone who got a raise and how? The answer reveals their behavior and way of communicating, to judge whether the environment suits you.
+#1158 | David Markley | anecdote | RhGbvprFzGw 52:13 | Cheating in interviews existed before AI
+David conducted a phone interview with a person who was not the one who came on site. Zoom overlays that feed the answers amplify this; Steve predicts more in-person interviews and compares cheating to a game cheat code: you arrive at the final boss without knowing how to play.
+#1222 | Michael Novati | advice | S9ioPP-n-iI 22:47 | With no experience after a bootcamp, first aim for a tech job that uses something you already have
+If you have taste and judgment in a field (photography, swimming, golf), aim for a software company in that field, even outside development, for example in customer support at a golf software vendor. Then transition to engineering from the inside, over time.
+#1261 | Steve Huynh | method | Sb0p1-TGjmc 2:14 | Interviewing is a game of probabilities: run several processes in parallel
+As in poker, the best hand can lose: making good decisions repeatedly pays off. He lined up four interviews and received three offers, and says he should have planned ten. Start with several companies in parallel and don't get attached to any one, because an interviewer in a bad mood or a position already filled are out of your control.
+#1262 | Steve Huynh | method | Sb0p1-TGjmc 3:18 | Rank companies in tiers and practice on the bottom one
+With good preparation, you should expect at least one offer from the top tier. The lower-priority companies serve to reduce nervousness, and can hold good surprises.
+#1389 | Guest (name unknown) | opinion | XoqYdsDRkis 0:00 (clip from rMi8-c1T0Ao) | Entry-level positions are becoming hard to budget
+A junior fresh out of school delivers nothing very useful for at least six months: hiring them amounts to a training program. The companies the guest works with are finding it harder and harder to justify.
+#1390 | Guest (name unknown) | opinion | XoqYdsDRkis 0:33 (clip from rMi8-c1T0Ao) | AI versus junior: the math of the first rung
+These six months cost tens of thousands of dollars, and an AI could cost much less; on top of that, the new hire can leave after a year. The question also arises for lawyers, engineers and accountants: the whole first rung of the knowledge professions is affected.
+#1392 | Steve Huynh | advice | Xq0Fo0W4ttQ 1:20 | Interviewing is a numbers game: run several processes in parallel
+As in poker, you can have the best hand and lose. He lined up 4 interviews (he would have put 10) and got 3 offers, which let him choose. Don't get attached to just one: an inexperienced or bad-tempered interviewer, an unprepared question, a position already taken are out of your control.
+#1393 | Steve Huynh | method | Xq0Fo0W4ttQ 3:20 | Rank companies in tiers and practice on the lower tiers
+With good preparation, expect at least one offer in the top tier. The companies in the lower tiers serve to reduce nerves for what follows, and can pleasantly surprise.
+#1565 | Ethan Evans | anecdote | aTshQwxKk4Q 44:08 | Clarifying the position with recruiters isn't always enough
+Ethan had asked the SpaceX recruiters what kind of VP they were looking for and said that he didn't code; they replied that it wasn't expected, but Musk demanded the opposite. He explained this to Musk, who summoned his recruiting team.
+#1635 | Gergely Orosz | figure | dEVTAlYqTo4 4:30 (clip from o7Asyo9s2_M) | Why junior hiring is at its lowest in five years
+First Covid remote work, for lack of knowing how to mentor a junior remotely; then the layoffs after over-hiring (Facebook canceled its internships for a year or two); then decision makers who hold back hiring, thinking that seniors with AI replace the junior. Five years of continuous decline.
+#1636 | Gergely Orosz | advice | dEVTAlYqTo4 5:05 (clip from o7Asyo9s2_M) | Entry paths that still work: internships, network, recognized university
+The hires people tell him about come from highly ranked universities or have connections. Big companies are still running internships, while cutting them back, and they remain a solid path.
+#1637 | Gergely Orosz | criterion | dEVTAlYqTo4 5:36 (clip from o7Asyo9s2_M) | Juniors are sought after for their ease with AI and their cost
+The guest reports that the CEO of GitHub says he is increasing junior hiring: they are "AI native," cheaper, and the company wants to adapt its interview loop to encourage the use of tools like Copilot (not yet done). They bring energy, curiosity, naive but good questions and proposals.
+#1653 | Steve Huynh | method | e2hf--WnJ-Y 10:25 | Prepare your exit before you need it
+Don't wait for the week of the cuts. Keep an up-to-date resume, some financial runway, interview every one to two years to know your worth, maintain your interview level and keep a "brag document" of your accomplishments, updated about once a month. When layoffs come, you won't have to reconstruct what you did.
+#1668 | Christophe Bisciglia | anecdote | efC1_kSIGhA 1:41 | A college project (a search engine) gave him a talking point at Google
+Hired around 2003 when Google mostly recruited master's and PhD graduates, he had built a search engine in his senior year with a friend. A professor recommended him, then a recruiter contacted him.
+#1712 | Steve Huynh | method | fOnUAAUXC1E 2:10 | Treat the job search as an organized part-time job
+He contrasts Bob, who machine-guns resumes and mixes in videos and games, with Alice, who starts at 8 a.m. and finishes at noon: a tracking spreadsheet, notes on each company, several versions of her resume, a log of networking efforts, systematic work on coding exercises and learning sought-after skills like AI. You fight chaos with structure and discipline, without living like a monk.
+#1713 | Steve Huynh | anecdote | fOnUAAUXC1E 4:22 | He got into Amazon thanks to a high school friend
+With no computer science degree or experience (only Chuck E. Cheese on his resume), he wasn't getting any calls. A friend he had helped prepare for the AP computer science exam, who had become a developer at Amazon, got back in touch with him; over a beer, Steve convinced him to get him an interview.
+#1715 | Steve Huynh | method | fOnUAAUXC1E 7:06 | Ask for a referral with the opening and the resume, then follow up
+Find a suitable opening on the site, send the link and your resume to the person, then ask for news. They can follow up with the recruiter or hiring manager. Of all those who asked him for a referral, only one sent his resume, and he didn't follow through.
+#1763 | Chris Brown | anecdote | frqiUkjxAOE 59:54 | Jobs that are perfect on paper that blow up because of team dynamics
+Chris has arrived on teams whose dynamics blew up within a few months despite a good tech stack and good problems. He has also been convinced to join by someone who left a month later. Those who sell a job don't always say what they think of it.
+#1764 | Chris Brown | question | frqiUkjxAOE 1:00:27 | To ask before accepting a job: why is this role open?
+Ask why the role is open, how long they've been trying to fill it and why it exists. This reveals whether the team is growing (good sign) or whether people are leaving, for example because of operational problems. The people selling the job aren't always candid, some leave a month later.
+#1804 | Stefan Mai (name inferred) | advice | g8vmaJB07HY 0:00 (clip from 58mpmDJkFI8) | Landing an interview: a match, not a ranking
+Companies don't pick from a worldwide ranked list of candidates: they look for a match. The most effective ways to stand out remain classic: building relationships and working your network. Candidates whose skills other engineers can vouch for don't struggle.
+#1875 | Steve Huynh | advice | gd_q_evF6QI 8:50 | The interview is a two-way street: evaluate your future manager
+You also need to question the manager before joining, even when the market pushes you to take any job. Even with great care, it may not work out.
+#1885 | Steve Huynh | method | gd_q_evF6QI 14:18 | Reapply after being fired by showing the work done
+Once the causes are identified, reapplying is possible: clearly say what concrete steps you have taken to address what caused the departure and why it shouldn't happen again.
+#1901 | Steve Huynh | opinion | hKpY693YUo8 0:00 | AI has lowered the bar for standing out: doing average things no longer impresses
+Portfolios, polished resumes and LeetCode solutions are within everyone's reach; a weekend project, 500 other candidates do it too. Outlier profiles are neither smarter nor better credentialed: they do the uncomfortable work that others avoid.
+#1902 | Steve Huynh | criterion | hKpY693YUo8 1:05 | A recruiter who has seen 500 chatbots no longer sees yours: show impact
+A chatbot, to-do app or Titanic predictor from tutorials is noise. You have to show impact and not skills, since AI knows how to build: the question is whose problem you solve.
+#1903 | Steve Huynh | method | hKpY693YUo8 1:37 | Find a real project by asking three people what annoys them
+This week, contact a friend at a startup, someone at a small company or a former coworker and ask what the most painful and repetitive part of their work is, then listen. You'll be able to write "reduced manual data entry by 6 hours per week for a real estate agency" instead of "chatbot in Python and Flask."
+#1904 | Steve Huynh | figure | hKpY693YUo8 3:50 | 60 to 70% of positions are filled through networking and referrals
+A warm introduction cuts through ATS filters and AI screening. A few cold LinkedIn invitations or one request with no follow-up is the comfortable version of networking; many prefer 100 applications to 10 awkward messages.
+#1906 | Steve Huynh | advice | hKpY693YUo8 6:03 | The referrer lets you follow up after radio silence
+The application carries a name instead of being one among 2,000, and the referrer can write to the recruiter internally. It takes about 30 minutes more than "applying," and that's why few do it.
+#1907 | Steve Huynh | example | hKpY693YUo8 6:03 | Bad resume: 50 technologies that make you invisible
+Lining up React, Node, Python, AWS, Docker, Kubernetes, etc. and calling yourself a versatile full stack blends the candidate into the mass of those who followed the same tutorials. It's better to dig deep.
+#1910 | Steve Huynh | advice | hKpY693YUo8 9:56 | Create your own experience instead of waiting for someone to give it to you
+Against the "no job without experience" circle: a computer, a few hundred dollars and will are enough, without permission, investors or a cofounder. The gap between AI-generated code and a product a stranger pays for is the opportunity.
+#1995 | Peter | method | hQPrILnHlpQ 22:47 | Follow your curiosity online so that opportunities come to you
+Stop asking for coffees and chasing the same jobs. Study the dream company thoroughly, list the friction points of its product and send the analysis to the product leader on LinkedIn; publish a website or an app that solves a problem a customer would pay for, more convincing than a degree; reply on X and LinkedIn with your point of view, without chasing virality.
+#2001 | Steve Huynh | advice | hU6BVxtGd5g 1:41 | Levels are relative: check with levels.fyi or Glassdoor before concluding it's a demotion.
+The company may be right: a former CTO of a three-engineer startup who gets a senior developer offer is not demoted. Compare the levels, the required experience and the expectations; one level can overlap two levels elsewhere. Be wary of Blind, where people brag about unverifiable promotions.
+#2100 | Steve Huynh | example | k3yaAMXSflo 0:00 (clip from fOnUAAUXC1E) | Alice (structured tracking) beats Bob (resumes sent in bursts)
+Bob sends his resume to hundreds of openings, sometimes the same one two or three times. Alice tracks her applications in a spreadsheet, notes her networking efforts and the referrals left unanswered, tracks the coding problems done and learns the concepts behind the ones that block her. Steve would bet on Alice; this takes a few serious hours a day, not monk mode.
+#2101 | Steve Huynh | advice | k3yaAMXSflo 0:42 (clip from fOnUAAUXC1E) | Fight the chaos of the job search with structure and discipline
+Looking for a job, especially the first one, is ambiguous and chaotic. Be ready for the market recovery, whose date nobody knows.
+#2112 | Steve Huynh | criterion | kWoSS9_bRrY 0:00 | Most resumes are bad mainly because they don't match the job description
+He says he has conducted nearly a thousand interviews and seen thousands of resumes. Only list skills you actually have.
+#2113 | Steve Huynh | method | kWoSS9_bRrY 0:32 | Optimize your resume in three steps: research, analyze, personalize
+First study what companies are looking for specifically, then compare your resume with these expectations, then personalize to show that you did the research. The time saved goes to interview preparation (Adobe partner video).
+#2114 | Steve Huynh | method | kWoSS9_bRrY 2:44 | Ask an AI to play the recruiter to spot the gaps in your resume
+He uploads his resume and five job descriptions, asks the AI to take on the role of a recruiter filling the position, then to analyze the alignment, the gaps and the improvements. The demonstration uses Acrobat Studio, the video's sponsor.
+#2138 | Steve Huynh | question | kmnG5Fy8kEs 12:04 | Before accepting an offer, ask about the tenure of the manager and the team's seniors
+This reveals bad managers, who have little tenure and lose their best seniors. A manager who arrived less than 6 months ago after all the seniors left is to be avoided compared with a manager in place for 5 years with their seniors. Applies if you have several offers.
+#2209 | Steve Huynh | method | l7JHKa_Qocw 8:18 | Do your dream companies last
+The best practice is the real interview: after five on-site loops with analysis and work on your weaknesses, you get very good. Practice first at lower-priority companies, otherwise you get the job at the very bottom of your list.
+#2210 | Steve Huynh | figure | l7JHKa_Qocw 8:51 | A recruiter who contacts you is only the top of their funnel: you can stall
+Order of magnitude: about five candidates interviewed per offer, with only half passing the first filters or online tests. Hence the mass outreach and the pressure to move fast. If your dream company is a growing big tech, keep the relationship warm, prepare and interview elsewhere first.
+#2228 | Steve Huynh | method | lbhnKnzb3I4 8:45 | Reapply only after understanding and fixing the cause of the rejection
+After each failure, note the questions, your answers and the follow-ups, and figure out why the bar wasn't met. If two coding questions out of three went wrong, make a study plan then reapply at the minimum waiting period (ask the recruiter).
+#2230 | Steve Huynh | advice | lbhnKnzb3I4 10:24 | Returning to a former employer: don't burn bridges
+If you left on good terms and aren't aiming for a promotion, coming back is fairly easy. The tech world is small: stay professional even when leaving a toxic place, because things change fast.
+#2234 | Steve Huynh | criterion | m6FowNMjoes 0:00 (clip from 0kMWWm3BnBQ) | In a recruiter's eyes, all candidates look alike
+Computer science degree, Python, JavaScript, React, LeetCode, personal projects, displayed passion: faced with the mass, hiring managers and recruiters experience the paralysis of choice.
+#2235 | Steve Huynh | advice | m6FowNMjoes 0:39 (clip from 0kMWWm3BnBQ) | Be an "outlier" on a single dimension that matters
+A distinct candidate is not necessarily better, but different in a precise way, and catches the eye. No need to be the best at everything: a single meaningful difference is enough.
+#2269 | Gergely Orosz | opinion | o7Asyo9s2_M 25:11 | The junior market has been very hard since 2020: remote work, layoffs, then AI.
+During Covid, companies stopped hiring juniors, not knowing how to train them remotely. Then came the big layoffs tied to over-hiring, with Facebook even canceling its internships for a year or two. Finally, executives hear that AI is worth a junior and prefer to have seniors work with it. Result: about five years of sharply declining junior hiring.
+#2270 | Gergely Orosz | advice | o7Asyo9s2_M 25:44 | Internships remain a solid path, along with your network and the school's prestige.
+Those he sees getting jobs come from very good universities or have contacts. Big companies have cut back their internships but still offer them, and it's a good way in.
+#2273 | Gergely Orosz | advice | o7Asyo9s2_M 28:31 | Junior: building and launching an app is the best thing to do.
+Solve one of your own problems, use AI to make a web page or a React Native app, and publish it. Without that he predicts it will be hard to get hired. Finishing your studies still makes sense if you're enrolled, but a master's just to kill time is only a fallback; universities are very far behind.
+#2274 | Gergely Orosz | criterion | o7Asyo9s2_M 29:35 | Companies will increasingly hire those who show they can build.
+Publishing a product, even a playable game, reworking it and putting care into it shows real ability, more than a 4.0 average. He cites an OpenAI engineer who had four applications in production when she finished her studies, before AI.
+#2275 | Steve Huynh | advice | o7Asyo9s2_M 30:07 | What impresses today is earning 1 dollar from a stranger.
+With vibe coding, making an app is no longer enough, it's like a 3-dollar shirt. Putting on your resume an app with a few hundred users and a bit of revenue, even one for naming your pets, weighs far more than a to-do list in React.
+#2293 | Steve Huynh | method | oGm2IKquhiw 0:00 (clip from 557a30Ss_44) | Prepare for interviews in parallel with the job search, not after
+There are two phases: getting interviews and passing them. Deliberately split your time between the two instead of doing them one after the other. If you get interviews easily, focus on preparation; if you're already at your peak, focus on applications.
+#2325 | Steve Huynh | advice | oNxRxSE_eog 25:22 | The best way to practice interviewing is to do interviews
+Without real interviews, you guess what to prepare; a rejection brings a lot of clarity about what needs work. John also cites a post by Steve: choose your companies and keep the best for last, even if you can't always control the timeline.
+#2326 | Steve Huynh | advice | oNxRxSE_eog 25:55 | After about a year, you can reapply to the same companies
+A rejected application is not final: since almost a year has gone by, John can restart the process with the companies that have already seen him, and they will accept it. So it's only a matter of time.
+#2346 | Anjali Viramgama | anecdote | p5-ldzaAa5E 7:49 | Her first resume was three pages long: a Google recruiter told her to put it on one page
+As an international student, she didn't know you could do an internship as early as freshman year and that you had to contact companies yourself (in India they come to the students). Her three-page resume mentioned her passion for badminton. After applying late, in November, in bulk, with conferences and hackathons, she had only one offer (Fannie Mae), then worked on her resume and skills the following year to aim for big tech.
+#2348 | Anjali Viramgama | method | p5-ldzaAa5E 10:33 | Apply to each company through every possible channel, about ten per position
+For a targeted company (e.g. Apple): hackathons it sponsors with a project that impresses it, conferences (Grace Hopper, Richard Tapia), career fairs at university, messages to recruiters, hiring managers, senior engineering managers and interns, and an online application. This is how she got internship offers from Apple, Meta, Microsoft and startups, for perhaps more than 100 efforts, with copy-pasted cold emails.
+#2349 | Anjali Viramgama | advice | p5-ldzaAa5E 12:47 | In the current market, multiply leads without waiting for an answer from a single one
+The market is much worse than in 2019-2020. Even with a referral, don't stop to wait for the interview: keep contacting lots of people. In-person meetings at events and hackathons work much better than cold LinkedIn messages.
+#2350 | Steve Huynh | advice | p5-ldzaAa5E 13:53 | A single referral at a company is no longer enough: aim for three or five
+Looking for a job is much harder than in his day. Instead of sending resumes on Indeed: go to hackathons, find recruiters, cold email them as well as managers. You need volume from every angle.
+#2509 | Demetri Spanos | opinion | rMi8-c1T0Ao 1:00:01 | On employment, stick to what you observe rather than predict
+He is not a labor economist and refrains from macro forecasts; he describes what he sees in the 4 or 5 companies he works with per year.
+#2510 | Demetri Spanos | figure | rMi8-c1T0Ao 1:01:08 | Junior positions are becoming hard to justify on the budget
+A typical junior delivers nothing of value for at least 6 months, a training that costs tens of thousands of dollars, with the risk that they leave after a year. Employers wonder whether an AI couldn't do this work for less, for developers as for lawyers, engineers and accountants.
+#2511 | Demetri Spanos | anecdote | rMi8-c1T0Ao 1:02:12 | Entry-level openings are getting scarce, demand for "AI native" profiles is rising
+He helps beginners find a job: he used to get a few requests for reliable juniors per quarter, he sees very few today. Instead he is asked for "AI native" profiles without the recruiters being able to define what that is.
+#2518 | Demetri Spanos | opinion | rMi8-c1T0Ao 1:07:08 | Confusion also reigns among recruiters about which profiles to hire
+He is asked for an "AI native generalist" without anyone being able to define it; is it just knowing how to use ChatGPT? On top of these known market problems comes employers' uncertainty.
+#2526 | Demetri Spanos | opinion | rMi8-c1T0Ao 1:13:13 | Impossible to untangle what, in the layoffs, really comes from AI
+Friends in big tech live with constant worry. Part of it may be reorganizations that had been wanted for years; he follows this through the news and has no expertise.
+#2547 | Guest (name unknown) | anecdote | soJ8IsYMP6s 0:00 (clip from 7FKNmNYAP-4) | An access incident at Google triggers a search
+A bug cut off the guest's work access for about four hours, on a Tuesday, while no coworker was affected: he thought he was being laid off. Realizing that he could lose his job at any time, he started looking at the market to be ready.
+#2590 | Steve Huynh | figure | suZ2Gt6i8do 58:59 | Cloudflare wants to hire 1,111 interns, comfortable with AI
+In his opinion this represents at least ten times more interns, with a budget taken from permanent positions. The reason, as he understands it: the new graduating class was born with AI and can exploit it to be useful despite their inexperience.
+#2687 | Colin Lernout | criterion | v87stFQMFNY 12:40 | Companies buy your previous employer's expertise
+Some firms (Noom for habit psychology and growth) attract recruiters who want someone who has been there, even if they weren't the best on the team. What they are buying is exposure to that know-how, not just your level. You have to go where your precise skill is overvalued.
+#2705 | Colin Lernout | criterion | v87stFQMFNY 29:07 | Hiring from a competitor serves to reduce risk
+A company entering a sector hires someone from the leader, not even the best one, because they know what worked and what failed. Some try to get secrets, which is unethical, but most only want someone who has done it before.
+#2706 | Colin Lernout | method | v87stFQMFNY 30:44 | Due diligence also serves to size up your future manager
+Ask for time after the offer and then always talk to the manager. Present the objectives as you understood them and your approach: you see how they give feedback, whether they are enthusiastic, whether the project is a priority for the organization. Without a priority project, it's hard to get good reviews and promotions in big tech. Act like a highly sought-after candidate even if you aren't.
+#2730 | Steve Huynh | anecdote | v87stFQMFNY 1:00:11 | Remote work promised then taken away
+Steve recalls that during COVID companies hired saying the work was fully remote, then required relocating to headquarters. Colin says seniors cite this kind of episode to justify reneging on a signed offer.
+#2739 | Steve Huynh | advice | vAPCmsapB7Q 0:00 (clip from 557a30Ss_44) | With no response for a developer position, aim for adjacent roles
+Tester, support engineer (his own beginnings), project manager, SRE, system administration, cybersecurity. Better to learn the development cycle at a real company and gain professional experience than to wait for the perfect job. It's another way of knocking on more doors, and it worked for him.
+#2741 | Steve Huynh | advice | vNXY9DhdLIY 0:39 (clip from fOnUAAUXC1E) | A referral is the easiest path to an interview
+A referral from an acquaintance is the path of least resistance to landing an interview. Nobody can help if you don't say you're looking.
+#2789 | NeetCode (name inferred) | advice | yi9o0qi5pXw 0:00 (clip from LLUldqkvS6g) | After 1000 applications with no response, try what you haven't tried
+It's tempting to keep pressing the same button. Look for ways to show yourself, for example going to an event where there are recruiters, and ask yourself why you haven't done it: often because it's uncomfortable or you hoped to succeed by spamming.
+#2790 | NeetCode (name inferred) | advice | yi9o0qi5pXw 0:40 (clip from LLUldqkvS6g) | In one month, make something original and impressive
+Aim for something truly impressive: in one month, you can produce original work. There are no more rules; if the application method isn't working, change it completely.
+#2801 | Steve Huynh | method | zSEgcrsrgUk 8:54 | Getting out of a toxic job: act now
+Rather than waiting for things to calm down: update your resume, apply a lot, activate your network for referrals, prepare for interviews, follow up with recruiters and referrers, go to meetups, contribute to open source, have friends review your resume and fill the gaps.

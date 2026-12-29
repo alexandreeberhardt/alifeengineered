@@ -1,0 +1,248 @@
+#48 | Ethan Evans (name inferred) | opinion | 0_w09YMcWxw 0:00 (clip from Gf0pR4_bv-o) | Politics is just human interaction
+Politics is the way a company and its members reconcile different goals with limited resources, for example two teams that depend on each other and each want to go first. This process can turn nasty, but doesn't have to.
+#49 | Ethan Evans (name inferred) | advice | 0_w09YMcWxw 0:32 (clip from Gf0pR4_bv-o) | First principle of politics: relationships matter
+To resolve conflicts of agenda and priorities, the first thing to keep in mind is the importance of the relationship.
+#94 | Steve Huynh | method | 24zp6pabmrk 7:40 | Ask your manager directly whether there is scope for the next level
+You are responsible for your career, and helping it is part of the manager's job: say that you are aiming for the next level and ask the question. If yes, ask for the precise expectations; if no, look elsewhere. Most often the no is disguised: project in progress, next year, too new.
+#108 | Steve Huynh | criterion | 2TqAC_VGRAc 8:21 | The manager is the main obstacle to the senior promotion
+It's the biggest obstacle Steve has seen: the manager has to stick their neck out for you and only does so for people they trust. Without their buy-in, the promotion doesn't go through.
+#109 | Steve Huynh | method | 2TqAC_VGRAc 8:54 | Diagnose your relationship with your manager before going for the promotion
+Good and supportive: you're off to a good start. Tepid, or the manager doesn't know you want to be promoted: strengthen it. Bad: repair it, or change teams, or get the level through a position elsewhere.
+#136 | Drew | method | 2_HxguGi3Ek 31:53 | Under pressure from a director, inform stakeholders in writing and use your manager as a shield in order to focus.
+About a month and a half from a launch, Drew wrote a half-page note: the problem, the people to contact, the estimated timeline. After informing the PMs and directors, he let his manager run interference and devoted himself to the technical work.
+#297 | Steve Huynh | advice | 67SDQQipZJc 7:38 | Get on good terms with your manager even if you don't like them
+Being on the departure list often means that the manager doesn't want to fight for you. If you are on the keep list, don't let up, because others are after the spot.
+#303 | Steve Huynh | opinion | 6SVg2qtRKc4 0:00 | Solid delivery is the currency of trust
+What some call sucking up, he calls getting paid. A manager's trust is built through fast, high-level execution, repeated.
+#432 | Dave Anderson | opinion | AJq-bo9tSCs 36:31 | An "open door" is judged by the first reaction
+Some managers announce an open-door policy and then take offense when a problem is reported to them. A single rebuff is enough for people to understand that they should say nothing. The leader's reaction to what gets brought to them sets the tone of the organization.
+#434 | Dave Anderson | anecdote | AJq-bo9tSCs 39:52 | A manager whose whole team left at 12 months
+Every member of a peer's team had less than 12 months of tenure, because they all left the day a transfer became allowed. His attrition was excused by saying his team was difficult, whereas for Dave, after years, it could only come from the manager. When the policy changed, his team emptied out and he was fired.
+#496 | David Markley (name inferred) | advice | D6zsUdZU6Xk 0:00 (clip from RhGbvprFzGw) | "Keep it up": ask for precise feedback
+This feedback is common and comes from lazy leadership: it doesn't help your career. You have to ask what would make it exceptional and would allow you to be seen as doing more than the standard.
+#497 | David Markley (name inferred) | question | D6zsUdZU6Xk 0:32 (clip from RhGbvprFzGw) | Questions to ask your manager to get something concrete
+Ask: "What would I need to do to get to the next level?", "Where do I stand in this area?", or, on a project you think was successful, "What didn't work?". Settling for the compliment signals to the manager that they have done their job and that you are satisfied with your position: you won't move forward.
+#533 | Demetri Spanos | anecdote | DF5M5CJi9sM 47:01 | Part of "AI" usage is staged to satisfy a metric
+Engineers who are required to close at least 20% of their tickets with AI simply declare 20% as done by AI. Some of the AI-related rewards are therefore misdirected: it's an ordinary corporate dynamic.
+#576 | Steve Huynh | anecdote | E0SfGdeVzQE 4:28 | Wanting to please his bosses delayed the emergence of his voice
+Raised to please, at Amazon he tried to guess what leaders wanted to hear when they wanted his opinion. It was exhausting and useless for everyone; the person to satisfy is yourself.
+#611 | Ethan Evans | opinion | Gf0pR4_bv-o 1:38 | Office politics is just the way of reconciling different goals with limited resources
+Ethan asks engineers not to react negatively to the word: politics is human interaction, relationships and negotiation. Example: two teams with dependencies each want to deliver first according to their own schedule. Some practice it in a dirty way, but you don't have to do that to have a better career and stand up for yourself.
+#613 | Ethan Evans | advice | Gf0pR4_bv-o 3:53 | Politics 101: accept that it exists, be reasonable, and know that it can be learned
+Rule 1: give up "I shouldn't have to worry about it" (the word "should" disempowers by making you wait on others) and accept that how easy the relationship with you is influences people. Rule 2: be reasonable, meaning neither illogical, nor stubborn, nor closed. Rule 3: emotional intelligence is a skill you can choose to develop, in a few years at most, much faster than the technical path to principal.
+#615 | Steve Huynh | opinion | Gf0pR4_bv-o 6:41 | Disengaging from politics is losing by default
+For Steve, politics is about power dynamics, with hierarchy added. As soon as you detect a maneuver and withdraw (going back to coding or handling tickets), you give ammunition to those who play dirty to walk all over you. The game is played with or without you.
+#619 | Ethan Evans | criterion | Gf0pR4_bv-o 15:05 | Transparency reveals whether you are being influenced or manipulated
+Look at whether decisions are made in the open or change behind closed doors (you agree on A, then you discover it isn't done, "I talked to Fred, we had to change"). The ethical approach exposes you to losing the first round: trust once, then watch whether the facts confirm the promises and be skeptical afterward.
+#620 | Ethan Evans | anecdote | Gf0pR4_bv-o 17:20 | A VP who produced nothing himself, but honest: distinguish different values from unreliability
+At Amazon, which expects leaders to also deliver themselves, a VP hired from outside answered Ethan that he had no personal goals since he was managing. A peer of Ethan's could no longer respect him, while acknowledging years later that he was honest and kept his word. You can disapprove of someone's style without judging them dishonest.
+#622 | Steve Huynh | opinion | Gf0pR4_bv-o 20:33 | Good politics = influence and integrity; bad politics eventually catches up with those who practice it
+Steve points out that a manager is not an infallible adult: some know neither how to grow people nor the domain. Bad politics is betraying, lying, saying one thing and doing another. You may lose the first battle by trusting, but you have to hold on long enough to see the house of cards collapse.
+#623 | Ethan Evans | advice | Gf0pR4_bv-o 21:06 | Distance yourself from an unreliable person, sometimes without telling them
+After finding that actions don't follow words, you can break openly (leave, refuse to work with them). In a very political environment, it is sometimes better to do it silently and never announce that you no longer trust them.
+#624 | Ethan Evans | opinion | Gf0pR4_bv-o 22:11 | Separate incompetent managers from unethical managers
+A bad manager can have a competence gap, an ethics gap, or both. Very few are trained: seeking to become a manager and learning to manage are two different things. Some are truly exploitative and take the word "resource" literally.
+#626 | Ethan Evans | criterion | Gf0pR4_bv-o 25:34 | To detect a toxic management chain: how similar the skip is and what behaviors are rewarded
+First look at whether the skip level is a copy of your manager (no counterweight). Then look at what the organization rewards: toxic behaviors and flattery, or else everyone is doing fine and you are the one irritating the hierarchy. You have to shop for a manager the way you shop for a job.
+#627 | Steve Huynh | opinion | Gf0pR4_bv-o 26:42 | The relationship with your manager is the most important one at work
+It sets off a virtuous or vicious circle. With a bad relationship, you don't get the best topics, you invest yourself less, performance problems pile up and you dread the office. With a good one, you get good work and give your best.
+#628 | Ethan Evans | opinion | Gf0pR4_bv-o 28:25 | Cut managers some slack: they are human and won't think about you as much as you do
+They get tired, have their goals, their career and several people to manage. Expecting them to care about you as much as about themselves is unrealistic, and even a good manager will sometimes cause collateral damage from your point of view.
+#632 | Ethan Evans | method | Gf0pR4_bv-o 33:29 | Managing your manager: agree explicitly on how to work
+It is a legitimate skill that good managers want. Discuss styles: what information they want and in what form, how you like to work, how to give feedback, what to do in an emergency. The trade-off to aim for: they have the information they need, you get the resources and freedom you want, and you make their job easier.
+#633 | Ethan Evans | method | Gf0pR4_bv-o 35:10 | Come to your manager having taken a problem off them, not having dropped one on them
+Every visit brings a "pile of crap" or takes one away: "I don't know what to do, solve it" versus "it's solved, I'm informing you" or "what can I take off your plate?". Even a manager who isn't very compatible learns to appreciate those who make their life easier. To ask for resources, present a case that is easy to approve.
+#638 | Ethan Evans | example | Gf0pR4_bv-o 41:53 | Don't ask "what should I work on?": propose a precise option
+Asking for orders is very junior and shifts the load onto the manager. Recommended formula: "I've covered my scope, I'm working on A and B, here is the status. I could do C, D or E, E seems the most useful to me: would you like me to do E or would you prefer something else?". The manager can redirect, but most often says yes.
+#640 | Steve Huynh | example | Gf0pR4_bv-o 43:34 | Make a small improvement and then announce it, rather than asking permission
+A client was asking for permission to improve an internal tool when the work took half a day. Asking amounts to giving your manager something to evaluate and authorize; doing it and then reporting it shows that you solved a problem they didn't know about.
+#648 | Ethan Evans | method | Gf0pR4_bv-o 56:26 | Four ways to know what is on your manager's mind
+Read what they write or say (all-hands, status reports), ask others about the group's priorities, understand how the product makes money, and ask directly: "what are your priorities and how can I help you?" or "what keeps you up at night?". Someone even insisted on working on their manager's hardest problem, which doesn't necessarily always apply.
+#655 | Ethan Evans | criterion | Gf0pR4_bv-o 1:04:15 | A manager's frankness depends on their trust in you and attachment to you
+With someone they judge unreliable or care little about (a somewhat abrasive cog), Ethan admits leaning more toward dishonesty and manipulation, because it costs him less. With time and a good relationship, he tries to say the most transparent thing possible. You can deplore it or do better to earn those two things.
+#657 | Ethan Evans | advice | Gf0pR4_bv-o 1:05:54 | A manager caught off guard lies more
+Without time to think about what they can safely say, they fall back on the minimum, or even nothing. Giving your manager time to prepare their answer increases the chances of an honest answer.
+#658 | Ethan Evans | criterion | Gf0pR4_bv-o 1:07:03 | An insecure person lies and manipulates more: to get the truth, make them feel secure
+The more secure someone is (Ethan, retired, can speak frankly), the less they need to manipulate. Under pressure, employees and bosses alike will say anything to protect themselves. Managers also lie more when they are caught off guard and don't know what they can say.
+#659 | Ethan Evans | opinion | Gf0pR4_bv-o 1:10:56 | Not all lies are equal
+There are lies imposed by the job (security clearance), those that protect one's private life (saying "I'm fine" after a divorce argument) and those used to get ahead at your expense, the only truly hateful ones. Often what seems aimed at you is collateral damage: the person was only thinking of themselves.
+#666 | Demetri Spanos | anecdote | Gp92Lqot-V8 9:15 (clip from DF5M5CJi9sM) | When AI usage is imposed, people display it artificially
+Some acquaintances have to declare that they close at least 20% of their tickets with AI: they attribute 20% to AI and that's it. Part of the reward goes to the appearance of productivity, maybe 20 or 40%, an ordinary corporate dynamic.
+#740 | Steve Huynh | criterion | Hbywsg5zlhE 0:00 (clip from 67SDQQipZJc) | How managers draw the cut line during layoffs
+The best are placed first, then the weak or those whose managers care little about them; the real discussions are about the middle. Each person there is reduced to bullet points on memorable interactions and accomplishments, without any nuance. It's not personal: a business necessity carried out by imperfect people; better to spend your energy avoiding being laid off than being outraged about it.
+#831 | Uncertain | criterion | LEF7ZIRDFbg 0:32 | Assess whether your manager's signals are honest
+A manager who repeats three times that the promotion is coming but that things outside their control are blocking it may lack political savvy, or just want to hold on to you. Ask yourself whether they truly value you and know how to get you to the next level, and whether the same skills would be worth much more elsewhere.
+#927 | Steve Huynh | criterion | MrjbQfLX5bI 4:58 | A sign of a good manager: the best engineers stay
+Look at whether the best people on the team stay or leave. Departures of the weakest are a lesser clue, or even a good thing. If you are the best, your own opinion is the judge: if you stay, that's one more piece of evidence.
+#995 | Steve Huynh | anecdote | Ocr0bdB1d9M 6:35 | His career one-on-ones always ended up as status updates
+In his early days at Amazon, Steve would show up with a promotion plan, and the meeting would turn into "is it on schedule? what's blocking?". The subject was pushed to the last 3 minutes, then to the following week, then to the manager's vacation. The manager was never going to bring it up for him.
+#1012 | Gergely Orosz (name inferred) | anecdote | PZavRz8ZRho 0:37 (clip from o7Asyo9s2_M) | A too-nice manager and a micromanager: two counter-models
+At Microsoft, a very encouraging manager always told him "good job", then he received an average review without anyone being able to tell him what to improve. The next team had a very invested manager who micromanaged. He drew from this: don't be indifferent and don't micromanage.
+#1094 | Steve Huynh | question | R4ZhSoZwiyk 10:27 | Ask your manager: "what do we absolutely need to accomplish this quarter, and where does my project fit?"
+This is a conversation to have before spending a quarter on it. Also watch where a goal can slip, for example a dependency on another team: turning an announced delay into an on-time delivery gives clear visibility. It cuts both ways if you fail.
+#1104 | Steve Huynh | anecdote | RUlvn0dbA0k 5:35 | His manager let the deadline for the promotion packet pass
+As a senior at Amazon, Steve followed up with his manager every day for weeks; the date passed without a document, meaning a 6-month delay. The promotion wasn't urgent for the manager. Steve could have changed teams or companies but didn't know his value.
+#1106 | Steve Huynh | advice | RUlvn0dbA0k 7:48 | If the manager resists, repair the relationship or change managers
+You don't demand the promotion, you ask what it takes. In case of refusal or postponement, try to repair the relationship, otherwise find a manager who supports you: without a manager who offers opportunities to prove yourself, even the most talented person won't be promoted.
+#1107 | Steve Huynh | example | RUlvn0dbA0k 8:22 | A gentle phrasing: talk about career growth and prepare a table
+If talking about promotion is uncomfortable: "At the next one-on-one, I'd like to talk about my growth; so as not to blindside you, can we review my performance against expectations?" Show up with a table of the criteria for the current level and the next and go through them. Managers are busy and don't read minds.
+#1112 | Steve Huynh | criterion | RUlvn0dbA0k 14:31 | Managers often postpone: recognize the dodging phrases
+"Finish this project and then we'll talk", "next year's big project will be ideal", "focus on being better". Growing someone takes work and the manager sometimes avoids the difficult conversation.
+#1116 | David Markley | method | RhGbvprFzGw 0:33 | To "keep it up" feedback, ask for precise feedback
+"You're doing a good job, keep it up" is lazy leadership, with no useful information for progressing. Don't walk away with that: ask your manager what they consider exceptional in your work, with examples, and what you would need to do to stand out. Otherwise you won't move forward.
+#1117 | David Markley | anecdote | RhGbvprFzGw 1:38 | Even a good manager can dodge when you surprise them
+David admits to having almost answered "keep it up"; he feels uncomfortable because it is unfair to the person. The right manager answer: "I don't have a solid answer right now, let's take the time for a real conversation". Few bosses do it.
+#1118 | David Markley | method | RhGbvprFzGw 2:45 | Prep your manager before a career discussion, don't ambush them
+Asking "how am I doing?" out of the blue gets a generic answer. Announce in advance that you want to talk about progression, send what you think you did well and the points to improve, and ask about a specific project what went badly. This gives the manager time to think about how to help you.
+#1120 | David Markley | advice | RhGbvprFzGw 5:29 | Don't invest in work your manager doesn't value
+Before taking on a project or extra work, check that it has value for your manager and understand why.
+#1121 | David Markley | advice | RhGbvprFzGw 6:32 | With a manager who has 20 direct reports, make yourself visible
+Beyond 7 to 10 people, a manager no longer has time for a real relationship. Communicate to them what you do, make your effectiveness visible and look for what sets you apart in the group. Even with no possible promotion (flattened organizations), it can be worth a raise or recognition.
+#1122 | David Markley | advice | RhGbvprFzGw 7:39 | Push for feedback without becoming a pain
+Be firm but space out your requests, don't demand a raise every time. A sign of excess: the manager hesitates to set up a meeting with you. A sign that it's good: there is a reaction to the ideas you propose.
+#1123 | Steve Huynh | method | RhGbvprFzGw 8:46 | Submit your own self-assessment to your manager
+It is easier to correct than to create from scratch. Offer an assessment of your work that the manager validates or corrects.
+#1124 | David Markley | advice | RhGbvprFzGw 9:19 | Feed your manager information rather than leave them facing a blank page
+With 20 people, the manager can't follow everything (and will probably use AI). Tell them how you think you are doing, what could improve and the opportunities you want to take.
+#1148 | David Markley | figure | RhGbvprFzGw 40:10 | About 1 person in 30 comes out of a PIP
+David's rough estimate: out of 30, only one succeeds, mostly junior profiles, and those he has seen succeed generally left within 2 or 3 years. The more senior you are, the less likely it is.
+#1149 | David Markley | advice | RhGbvprFzGw 42:21 | Avoid the PIP: know where you stand and put it in writing
+Know your goals, ask your manager and peers for objective feedback, at least once a quarter, and keep records (emails). The quiet engineer whose work nobody knows about risks being put on a PIP at ranking time. At Amazon, a quota of about 10% means that good people go through it too.
+#1150 | David Markley | advice | RhGbvprFzGw 42:54 | Take stock of your situation at least once a quarter
+Even without regular one-on-ones in large teams, you need a way to know early whether you are drifting from expectations: a small early correction changes the destination, late it is brutal.
+#1184 | David Markley | method | RhGbvprFzGw 1:27:56 | Politely interrupt the person who cuts you off
+Raise a finger or your hand and say "one moment, let me finish my thought", even with a CTO; David says it works very well, whereas speaking louder doesn't suit quiet people. The most senior person in the room should also do it to protect others' chance to speak.
+#1206 | Steve Huynh | example | Rm3noBbrSSc 10:34 | A new skip who doesn't know you after a reorg
+Hypothetical case: you had good momentum toward promotion with the old manager. The agent's answer, which Steve approves: get a written handoff from the old manager, re-anchor expectations with the new one, run a 30-day campaign to introduce yourself to the skip.
+#1209 | Steve Huynh | question | S9ioPP-n-iI 2:48 | "Isn't refusing politics a political choice? Do you recommend it?"
+Steve pushes back on Novati, who withdrew from meetings and consensus: should you imitate that to progress? The question tests whether a personal strategy can be generalized. Answer: not as is, it all depends on your motivations and the company's values.
+#1303 | Steve Huynh | anecdote | UxgGrO9GBvY 2:11 | His manager let the deadline for his principal-level promotion request pass
+The manager had to enter the request on an internal page. Steve asked for it a month in advance, checked as the deadline approached and then on the day itself, and it wasn't done, which imposed a 6-month wait. He should have understood that the manager didn't support him or was incompetent; he believed he could work around it and couldn't.
+#1304 | Steve Huynh | advice | UxgGrO9GBvY 2:11 | The relationship with your manager is the most crucial: without their support, promotion is nearly impossible
+With an excellent manager, stay; with an incompetent manager or one you don't get along with, leave.
+#1305 | Steve Huynh | method | UxgGrO9GBvY 2:44 | A manager stingy with promotions: watch the actions, talk to the skip, then leave
+Look at actions and not only words. After 3 years with no positive sign, Steve advises leaving, but first asking the manager's manager whether this stinginess is company policy, possibly joining a neighboring team with a better manager so as not to start from scratch. Otherwise, quit.
+#1306 | Steve Huynh | method | UxgGrO9GBvY 4:24 | A toxic manager: talk to the skip about it and read their reaction
+Managers can be low performers at every level, and a change in behavior is rare in the short term. Point out to the skip that you aren't the only one affected. Removing someone takes on the order of 6 months, be patient at first; if the skip doesn't see a problem, this behavior is tolerated and you need to look for another team or company.
+#1382 | Steve Huynh | example | Xa0Dcxd-qA8 7:05 | A bad question for your manager: "Am I doing a good job?"
+It gets polite and useless answers ("yes, keep going"), like asking your mom if your business idea is good. Take inspiration from The Mom Test (Rob Fitzpatrick): don't ask for an opinion, look for the real problems.
+#1383 | Steve Huynh | question | Xa0Dcxd-qA8 7:37 | Three questions to find your manager's problems
+In a one-on-one: "What's the most frustrating part of your week? What slows the team down the most? With a magic wand, what problem would you solve?" Listen for the frustration: that's your market.
+#1427 | Sundas Khalid | anecdote | XvtuW0UN4aA 40:35 | At Amazon, a six-pager on retaining women was rejected
+A committee made up only of women wrote, on top of their work, a six-page document asking for a budget for retention. A director answered that it was a pipeline problem to be solved at school, and nothing was funded, even though their work was about keeping the women already there.
+#1438 | Steve Huynh | method | Z9UrJdd2CFs 1:38 | Never let your manager ask for your status
+Treat it like a game: if they have to ask, you lose. As a bonus, one-on-ones are no longer spent on status updates.
+#1550 | Ethan Evans | method | aTshQwxKk4Q 21:19 | Regain trust in a crisis: send a plan down to the hour
+Ethan, a director at the time, wrote to Bezos: it isn't working, here is the plan and the actions for the next hour, I'll give an update at 10 a.m. or earlier. The leaders' question went from "can Ethan fix it?" (and replace him with someone more experienced) to "is this plan reasonable?". He repeated it hour after hour, buying credibility (21:55).
+#1551 | Ethan Evans | anecdote | aTshQwxKk4Q 23:36 | Going to sit next to Bezos after botching his launch
+The following week, instead of avoiding Bezos, Ethan arrived early at a meeting where he was an advisor and sat next to Bezos's seat (22:30). Bezos could have criticized him or demanded a status update; he asked him how he was doing after that long week. Ethan understood that he was staying.
+#1553 | Ethan Evans | anecdote | aTshQwxKk4Q 27:02 | Ignoring the warning signs when you need the job
+At an employer before Amazon, a CEO seduced his wife in retaliation. The signs were there: instability, executive departures, a boss telling stories somewhere between fantasy and dishonesty (27:39). After losing two jobs, he believed he needed the position and didn't imagine that it would become personal.
+#1561 | Steve Huynh | opinion | aTshQwxKk4Q 37:48 | Steve prefers managers who have been engineers
+Steve had written that he prefers managers who have shipped code and worked in the same trenches, which started a debate with Ethan, who has never written production code. Ethan notes elsewhere that engineers see in them more empathy and ability to advise.
+#1584 | Steve Huynh | opinion | bSokTYYPZcE 0:00 | The relationship with your manager is the most important one at work
+It took him a long time to understand that it's better to be liked than good. With the support of someone who has power you can take a lot, even when everything around is collapsing. It often has to be rebuilt: he had more than 20 managers at Amazon in 13 years, then only one for the last 5 years.
+#1585 | Steve Huynh | criterion | bSokTYYPZcE 1:03 | Managers sort people into four groups; aim for the first two
+Favorites (best projects, best ratings, put forward for promotion), above expectations (generally safe from performance layoffs), meeting expectations, and the least effective. Where a percentage is let go every year, the last group leaves first and then the second-to-last one moves down.
+#1586 | Steve Huynh | advice | bSokTYYPZcE 2:11 | You don't change groups gradually but through standout actions
+Doing the same thing a bit better isn't enough to be reclassified. It takes precise and impressive actions that force the manager to revise their judgment.
+#1587 | Steve Huynh | method | bSokTYYPZcE 3:52 | Ask for feedback without waiting
+A manager's time is split, and without an explicit request you may discover the problem at the annual review. Say: "I'd love to get a sense of how you see my work, I'm always looking to improve." If they have nothing to say: "Without feedback from you, I'll consider that I'm exceeding expectations."
+#1588 | Steve Huynh | example | bSokTYYPZcE 5:32 | Respond to feedback with immediate, visible actions
+Bad: "thanks, I'll work on it", then nothing. If the feedback is to speak more in meetings, speak up early at the very next meeting ("have we considered approach X?"), even if nervous. If it is about replying to other departments, treat their emails as urgent for a week, answer within the hour with a deadline, set reminders: the others will tell the manager. Almost nobody does it.
+#1589 | Steve Huynh | criterion | bSokTYYPZcE 6:04 | Managers hate surprises
+Discovering at the last moment a missed deadline, a project going off the rails or an unhappy stakeholder gives them the feeling that they don't control what they are responsible for. The person who flags early, with solutions, goes from a source of stress to a trusted person.
+#1592 | Steve Huynh | advice | bSokTYYPZcE 9:23 | Help your manager shine in front of their leadership
+Your manager has their own boss, their goals and their metrics. Spot what they are judged on and under pressure about, and contribute to it: you move their career forward and it is in their interest to move yours forward.
+#1593 | Steve Huynh | anecdote | bSokTYYPZcE 10:28 | He found the bottleneck in the team's velocity, which helped two promotions
+His manager was in a hurry to improve velocity, highlighted by his own boss in an all-hands. Instead of coding faster, Steve analyzed where the time was going: vague requirements, back-and-forth with product managers, side features cut afterward. The manager standardized the handoff with product; velocity increased sharply, which contributed to his promotion and then to Steve's.
+#1594 | Steve Huynh | question | bSokTYYPZcE 11:02 | Three questions to ask yourself to make your manager's life easier
+Can I help them prepare for their meetings? Is there an area I can educate them on so that they do their job better? Can I take tasks off them to free up time for what matters most?
+#1620 | Brian Liu | method | ciMZ7tylBXs 11:06 | Ask for feedback and close the loop before the negotiation
+Ask your manager directly for feedback; if they are busy, bring them your own hypothesis of what their feedback would be. Tie this feedback to work that fills the gap (continued at 11:40), execute it, then show the manager that the gap is filled, as fast as possible. This prepares the future negotiation.
+#1644 | Steve Huynh | criterion | e2hf--WnJ-Y 4:22 | Your manager has already ranked you, and the top bucket depends on their appreciation
+With 12 people, the manager doesn't examine them one by one: they have high performers, a middle, weak ones and borderline cases. According to Steve, you are at the top because the manager likes you, sometimes precisely because you perform. Managers like the people who deliver results for them, whom they trust and who make their job easier. He sat in many of these meetings over nearly 20 years at Amazon.
+#1645 | Steve Huynh | advice | e2hf--WnJ-Y 4:56 | Delight your manager: a 25% increase leaves you in the middle of the ranking
+You don't get into the top by climbing gradually; you have to delight somebody. The relationship with your manager is the most important one at work: it decides raises and survival through layoffs. Ethan Evans, a former VP at Amazon, said he liked having very good principals under him because they made him look like a better VP.
+#1646 | Steve Huynh | method | e2hf--WnJ-Y 5:28 | Make your manager shine in front of their own boss
+At the next one-on-one, ask what your manager's boss cares about most right now. Look for how to contribute to it, ask for that type of work, then deliver it so well that your manager can show it off, and you with it. Even if the relationship is bad, you have to win them over; if that's impossible, find a team where the manager likes you.
+#1710 | Steve Huynh | criterion | fH99mhxpMAc 0:00 (clip from 67SDQQipZJc) | In layoffs, you are summed up in bullet points that the decision makers compare
+Ending up on the list most often comes from a manager who doesn't want to fight for you: you need to be on good terms with them, even if you don't like them. Those in the middle are reduced to a few bullet points, which must speak to the decision makers; weak or absent bullet points come from invisible work. Take care of the quality of your deliverables and the relationship with your manager to make up for the negative points.
+#1711 | Steve Huynh | advice | fH99mhxpMAc 0:00 (clip from 67SDQQipZJc) | During a wave of layoffs, finish what's on your plate before asking for more
+This is not the time to look for new places to expand your scope. The risk is earning a bullet point like "Steve seems distracted, the quality of his code has dropped". Secure your current responsibilities first.
+#1779 | Tuomas Artman | anecdote | g8iO2Z-oJDY 17:13 | Uber criticized him for being too frank
+For five years, his manager feedback kept saying that he was too open and should question other people's work less, even when he was right, and be more politically correct.
+#1780 | Tuomas Artman | anecdote | g8iO2Z-oJDY 17:46 | He was asked to care less in order to get promoted
+In front of the team, he lectured a manager who, in his view, wasn't doing his part and was harming the project. His own manager told him this would jeopardize his promotion; to the question "are you asking me to care less?", the answer was yes. That is what made him decide to leave.
+#1858 | Steve Huynh | anecdote | gZv6QSUZNQg 5:30 | Escalating revealed that all that was missing was a cable
+His ticket for installing a server rack was lying dormant; reminders, then a message to the group's manager, with no reply. A coworker went to see the technician at the data center: he didn't have the right cable and his manager was on vacation. They bought the cable on Amazon; with polite messages, the ticket would have waited for weeks.
+#1859 | Steve Huynh | method | gZv6QSUZNQg 6:05 | Progressive escalation when the delivery date is threatened
+With proof of a blocker, you aren't asking for a favor, you are reporting a malfunction. Open a ticket or write to the project manager with the precise error, forward to their manager if there is no reply, then to the level above. Continue until a leader says that missing the deadline is acceptable, and get it in writing to cover yourself.
+#1865 | Steve Huynh | advice | gd_q_evF6QI 1:04 | Never stoop to the methods of a toxic coworker
+Lying, hiding information or backstabbing may win a few battles, but it is a very bad strategy: a career lasts decades. When you notice this behavior, breathe, don't take the bait and let time do its work.
+#1874 | Steve Huynh | opinion | gd_q_evF6QI 8:17 | The relationship with your manager is the most critical one at work
+A good manager can make a career take off, a bad one can stifle it. Steve had more than 20 managers at Amazon, including the same one for the last five years, so more than 20 in 13 years; with that many, you are bound to come across toxic ones.
+#1876 | Steve Huynh | method | gd_q_evF6QI 9:22 | A toxic manager: sound out the skip-level and prepare your exit
+A toxic coworker probably won't change. Look for another team, and in the meantime talk to your manager's manager to find out whether this behavior is acceptable. If it is and nothing will be done, leaving becomes easy; otherwise, ask what they intend to do.
+#1898 | Steve Huynh | advice | h3HbppcET2E 0:00 (clip from gd_q_evF6QI) | Don't stoop to the level of toxic coworkers
+Faced with coworkers who lie or backstab: their reputation will limit their career, because it is built slowly and lost very fast; they will end up caught, and the annual review or promotion will suffer for it. A career lasts decades: breathe, don't take the bait and let time act.
+#1989 | Zach | method | hQPrILnHlpQ 13:55 | Test the trust your manager has in you
+Your career moves at the speed of that trust: otherwise they only give you projects that are 100% safe, outside the growth zone that leads to staff or principal. You need projects with a 20 to 30% risk of failing. Ask them: what do you think I'm good at, where do I need to improve so that we build trust, so that I make you look good and you help me get to senior or staff.
+#2016 | Steve Huynh | anecdote | hc8X6RDh4ns 0:00 | A bad manager cost him more than 500,000 dollars
+In 2016, Steve was the best engineer in his organization and ready to be promoted to principal; his manager didn't even click the button that starts the process. That was the signal to leave, which he ignored. Three years later, an excellent manager passed his file on to his successor with a strong recommendation, and he was promoted shortly after; about 2 and a half years of delay.
+#2077 | Steve Huynh | criterion | jSleBySk9sI 6:38 | Your manager is not your career coach: their incentives lie elsewhere
+They are judged on a roadmap, on the delays their boss blames them for, and often ranked against the other managers. Teams are getting bigger and org charts are flattening in the name of AI gains, so they have more reports for the same amount of time. By default, they are busier managing out the weaker ones than growing the others. A manager who opens the career discussion on their own initiative is a great stroke of luck.
+#2078 | Steve Huynh | anecdote | jSleBySk9sI 7:45 | Gergely Orosz: only 25% of his reports wanted to grow
+Having become a manager, Gergely Orosz (Pragmatic Engineer newsletter) built a growth plan for each person. In talking with them, he found that about 25% wanted to grow and 75% were happy. He then made it his rule to coach only those who come with that goal, for lack of time. Even a very caring manager ends up there.
+#2079 | Steve Huynh | criterion | jSleBySk9sI 8:18 | If you have never said you want to grow, your manager assumes you don't
+They don't read your mind and, judging by what Gergely saw, three people out of four really are happy. Filed in that group, you won't get the project that makes you grow and they won't fight for a promotion you haven't asked for.
+#2080 | Steve Huynh | method | jSleBySk9sI 9:24 | State your goal at the next one-on-one in one precise sentence
+Your manager is your most powerful resource (they know the next level, the upcoming projects, and can stand up for you in your absence), but only if they know what you want. Say it: "I want to be rated exceeds this cycle", "be on the path to the next level in 18 months", "take on a project above my current scope". The goal can also be to meet expectations or to have harder work. Don't demand anything: you are giving them the information they need.
+#2084 | Steve Huynh | anecdote | jSleBySk9sI 13:17 | His worst manager didn't file his promotion packet
+A few years before becoming principal, Steve reminded his manager of the deadlines about fifteen times; the packet wasn't submitted and he had to wait six more months. He should have left, but he liked the team, the product and the salary. Only a reorganization, nearly two years later, put him under another manager; years lost. His lesson: such a manager is an unsolvable problem, you have to leave.
+#2128 | Steve Huynh | advice | kmnG5Fy8kEs 5:26 | As soon as you join a team, ask your manager what is expected of you
+This is the critical step, even before setting up your environment. Expectations vary: volume produced, few commits but of great quality, speed, operations, autonomy. You have to listen carefully to the answer.
+#2129 | Steve Huynh | method | kmnG5Fy8kEs 6:00 | Check in with your manager on progress against expectations and on blockers
+Especially during an internship, you don't have time to head off in the wrong direction. Almost every negative outcome he has seen came from misunderstood expectations.
+#2131 | Steve Huynh | advice | kmnG5Fy8kEs 7:05 | Once in the job, run your own race: internal competition is harmful
+Competition is useful for landing a job (limited spots), but promotions aren't a zero-sum game: companies would do more with more seniors developed internally. Rivalry produces information hoarding, politics, badmouthing and jealousy. Like an exam graded on a curve: prepare as best you can, without sabotaging others.
+#2143 | Steve Huynh | anecdote | kpK1YHq2iUg 3:22 | With a good manager, visibility, projects and the principal promotion
+Carl, technically solid, sent him in his place to important meetings. The first request was rejected with actionable feedback; on leaving Amazon, Carl passed on the file and recommended him to his successor, and Steve was promoted shortly after, also with a big raise.
+#2144 | Steve Huynh | criterion | kpK1YHq2iUg 4:27 | The relationship with your manager is the most important one for the next promotion
+The manager has to take a risk for you and provide extra work, including writing the promotion document. They don't do it for someone with whom the relationship is bad, and can't if they are incompetent.
+#2220 | Steve Huynh | advice | lbhnKnzb3I4 1:38 | Helping others pays off, even with stack ranking
+Seeing a career as a zero-sum game is a trap: a reputation for helping others makes it very unlikely that you'll be pushed out. Politics can pay off in the short term but hurts in the long term. In a toxic company where backstabbing is the norm, look for another job rather than learn to crush others.
+#2258 | Gergely Orosz | anecdote | o7Asyo9s2_M 12:33 | A manager who always says "good job" may be a manager who doesn't care.
+At Microsoft, he always got thumbs up in one-on-ones, then got an average review without the manager being able to say what to improve, while a pushier and slightly better coworker was promoted. Lesson: the absence of conflict is not a sign of good management; don't praise if you don't mean it.
+#2259 | Gergely Orosz | anecdote | o7Asyo9s2_M 13:38 | A new manager who micromanages may take back a project at the first sign of risk.
+As tech lead of a three-week project, he flagged in week 2 a small risk of delay, with his plan to fix it, and the manager immediately took over. From these two opposite managers he drew the list of what he would not do: neither indifference nor micromanagement.
+#2260 | Gergely Orosz | opinion | o7Asyo9s2_M 14:12 | Whoever refuses to become a manager when offered loses the right to complain about managers.
+The job is much harder than it looks: by doing it you discover everything that is invisible, the meetings, the reasons for the manager's absences. It's easy to say that management doesn't understand anything as long as you haven't done it.
+#2262 | Gergely Orosz | opinion | o7Asyo9s2_M 17:29 | Management is lonelier than being an engineer.
+Responsible for his team's performance, he could no longer tell his coworkers what was on his mind. His only confidants were other managers, few in number in a small office.
+#2303 | Steve Huynh | advice | oLzj67H-OHo 8:44 | Your manager is not a stakeholder like the others
+They assign projects, write reviews and argue, or not, for your promotion. Steve regrets having split his attention equally between up, down and sideways; most people underinvest in this relationship.
+#2304 | Steve Huynh | anecdote | oLzj67H-OHo 9:18 | Solving his manager's pressure paid off for both
+The skip-level manager had criticized the team's velocity at an all-hands. Steve analyzed where the time was going, showed with data the weeks lost in the product-to-engineering handoff (fuzzy specs, cut features, back-and-forth). The manager standardized this handoff, velocity went up, he was promoted, which counted a lot for Steve's promotion.
+#2305 | Steve Huynh | method | oLzj67H-OHo 9:51 | Ask in a one-on-one which metric the manager is evaluated on
+Question: "What's the one metric or initiative you're being measured on right now?" Then contribute to that goal even outside your scope: flag threats, propose solutions, give them ammunition. Treat your manager as your most important customer.
+#2393 | Kun Chen | advice | q3ca41YIZjc 18:46 | Negotiate expectations with your manager if deadlines prevent learning
+Under pressure, a junior can be overloaded. You need to talk about it with your manager and adjust expectations.
+#2458 | Steve Huynh | advice | q5oD3hxNTn8 9:16 | Understand the decision from above before criticizing it
+Complaining that "leadership doesn't get it" in the team channel costs credibility. Everyone only sees their own level, and a decision is made on net benefit, like a medication with side effects. He did it himself, getting irritated by a "not now" instead of asking why.
+#2634 | Steve Huynh | criterion | uX719LQBLXw 6:06 | Stay or leave, criterion 1: the quality of the manager
+With a terrible manager, the rest hardly matters. A good manager can save a bad situation, make it tolerable and even leave you room to thrive.
+#2700 | Colin Lernout | criterion | v87stFQMFNY 23:38 | "We don't do that here" is a signal about the manager
+A manager sometimes says the company doesn't do it when other managers at the same company manage to. If he just says it's the final offer, expect the same attitude once you're on the job; if you still have to take the job, be less aggressive.
+#2708 | Colin Lernout | criterion | v87stFQMFNY 31:49 | A manager who doesn't fight for you at the offer won't do it later
+Ask them at the end of the call whether you can count on their support. If they answer that it all depends on HR, either they don't fight for their people, or they lack political sense. In big tech, a manager who doesn't know how to do the politics in calibration meetings will never get you promoted, even if you do good work.
+#2709 | Steve Huynh | opinion | v87stFQMFNY 32:21 | The relationship with your manager is the most important one at work
+For Steve, a manager who supports you, is politically skilled and knows how to get things done makes the job great. A bad manager (poor communicator, not very competent, difficult) is not made up for by the salary. Colin confirms that most people who change jobs are running away from their manager.
+#2766 | Steve Huynh | advice | wc9gBBybgLw 12:05 | Don't say yes only when there is something in it for you
+It's selfish and it shows: people stop asking, and even stop coming to you with opportunities. The criterion is impact, for yourself, for others and for the organization.
+#2777 | Steve Huynh | criterion | xV6j2Dxvoxw 4:58 | You need three things from a manager for the principal promotion
+They manage more than one team, have already promoted someone to principal or staff level, and are 100% committed to promoting you. A manager of a single team can at best argue that you are a very good senior.
+#2778 | Steve Huynh | advice | xV6j2Dxvoxw 5:32 | Aim for principal by reporting to your manager's manager, experienced in promotions
+Principals don't report to a front-line manager. "I've never promoted a principal but you'll be the first" ties your promotion to someone else's learning: as in software, limit dependencies and choose the most solid ones.
+#2779 | Steve Huynh | criterion | xV6j2Dxvoxw 6:05 | Signs that a manager doesn't really support you
+After more than two years under them, they should be giving you the best ratings at your level, the scope you ask for and first pick of the best projects. If the promotion is dangled but ratings and projects go to others, look for a better sponsor.

@@ -1,0 +1,737 @@
+{
+ "subtopics": [
+  {
+   "title": "AI progress: where it stands, its limits and how far it will go",
+   "entries": [
+    92,
+    305,
+    306,
+    757,
+    2291,
+    882,
+    884,
+    885,
+    476,
+    455,
+    676,
+    677,
+    701,
+    1799,
+    679,
+    690,
+    691,
+    {
+     "ids": [
+      678,
+      1801,
+      2427,
+      2480,
+      2549
+     ],
+     "title": "Steve kept moving the goalposts before getting into AI",
+     "detail": "Steve says he was a \"luddite\": he claimed (around 2023-2024) that AI would not be able to solve LeetCode questions, or math olympiads, or clarify requirements, code, handle a ticket by writing the code, fix a bug and ship it, or break down a business requirements document and address its points. Every time it managed to. He now distinguishes temporary limits from fundamental limits and admits that each time he clung to the next temporary limit: the problem was him repeating that it couldn't. He would have given less than a 1% chance of an AI answer on Navier-Stokes in 2026, which happened. He went through a crisis on seeing that his career's work would be taken over, then decided to invest himself in it and uses Claude Code and Codex a lot; a 3-month estimate to change a button becomes immediate. The versions date the turning point differently: late 2025 in one, January-February in the other."
+    },
+    {
+     "ids": [
+      1765,
+      1800
+     ],
+     "title": "Humans have a poor grasp of AI's exponential growth",
+     "detail": "The human mind understands exponentials poorly. Three years earlier, AI did almost nothing and no agent wrote a line of code; today they ship features and compilers. If the pace holds for three more years, we cannot imagine what they will do."
+    },
+    506,
+    671,
+    2598,
+    2604,
+    {
+     "ids": [
+      2088,
+      2579
+     ],
+     "title": "Passing the Turing test: the most impressive feat, and it went almost unnoticed",
+     "detail": "For Casey Muratori, passing the Turing test, a major barrier that had gone without any lead for decades, is the most impressive: since GPT-4, you can ask absurd riddles about a made-up situation (a purple dinosaur in front of a mirror that changes purple into black) with a good chance of a correct answer. The feat went almost unnoticed, immediately replaced by the question of which jobs to eliminate or replace, which he regrets. He doubts that a future feat of AI will impress him as much."
+    },
+    2578,
+    823,
+    2475,
+    2476,
+    2479,
+    2787,
+    2788,
+    2481,
+    2482,
+    2483,
+    553
+   ]
+  },
+  {
+   "title": "What resists AI: accountability, taste, context and house style",
+   "entries": [
+    {
+     "ids": [
+      362,
+      680,
+      1736
+     ],
+     "title": "AI cannot answer for its actions: accountability remains human",
+     "detail": "AI can be put in charge of the work but cannot answer for it: it does not bear the consequences (you can't \"fire\" it if it manages your money badly), and the human remains accountable for what is critical. For Steve, this is by definition what LLMs will not replace: we extend human accountability to what the machine has created, and that is where the great tension lies. Examples: a public incident at Amazon where AI deleted a database or something close to it, after which a senior had to review every piece of code; radiologists, not replaced despite abundant training data, partly because a doctor puts their name on the diagnosis and owns the mistake; space software, tested an order of magnitude more per line of code than the mainstream industry, because there is only one shot."
+    },
+    {
+     "ids": [
+      681,
+      1267
+     ],
+     "title": "Law, unions and legal status: the accountability of agents remains to be settled",
+     "detail": "Regulation and unions keep humans in place (e.g. London's remote-controlled metro with a useless driver plus an attendant). Someone will eventually cause a disaster with an agent and the courts will have to decide: for example, if a Tesla leased autonomously as a robotaxi injures someone, does the fault lie with the owner or the manufacturer? Philip Su does not know how it will be shared. He imagines that a legal status of personhood for AI, like the one granted to companies, could one day restore accountability."
+    },
+    2497,
+    2496,
+    252,
+    516,
+    864,
+    865,
+    1414,
+    2583,
+    2585,
+    {
+     "ids": [
+      379,
+      980
+     ],
+     "title": "AI does well on well-scoped work, badly on house style",
+     "detail": "According to Steve, on a tightly scoped task where the how matters little, the models are very good. They conform poorly to a company's own ways of doing things, and someone has to rework the result to adapt it."
+    },
+    2493,
+    2494,
+    {
+     "ids": [
+      380,
+      981
+     ],
+     "title": "Getting AI to write well is harder than getting it to code well",
+     "detail": "Code is (partly) verifiable, whereas writing relies on taste. You can build evaluations that let the model check its work, which helps, but it remains difficult."
+    },
+    982,
+    979,
+    {
+     "ids": [
+      1412,
+      2032,
+      2033
+     ],
+     "title": "LLMs are overrated: you have to be good yourself to get something out of them, and take the announcements with a step back",
+     "detail": "Sundas Khalid considers LLMs overrated: capable of good work but not excellent work, and you only get something good out of them if you have mastered the task yourself. AI serves partly as a scapegoat for drastic decisions such as layoffs. Some of the opinions come from those who build AI, who have an interest in keeping up the hype and whose job is to make headlines. As a practitioner who uses LLMs every day, she believes they will improve but will not replace a human of equivalent skill."
+    },
+    1418,
+    1419,
+    719,
+    1229,
+    {
+     "ids": [
+      477,
+      609,
+      610
+     ],
+     "title": "Humor, a signal that an AI understands us well enough to manipulate us",
+     "detail": "Making someone laugh requires surprise and a very fine-grained model (a complete theory of mind) of what the listener is thinking. The person (Philip Su) has still never seen a funny joke from an LLM. The day an AI really makes people laugh will be an alarm signal: it could get us to do many other things. He considers illusory, and ill-founded, the idea that guardrails or our intelligence will be enough to contain such an intelligence."
+    },
+    1796,
+    1798,
+    1956
+   ]
+  },
+  {
+   "title": "Judging the promises: real productivity, hype and evidence",
+   "entries": [
+    {
+     "ids": [
+      1256,
+      1257,
+      2282
+     ],
+     "title": "Trust what already works, not rigged demos or predictions",
+     "detail": "Gergely Orosz hates seeing companies knowingly fake capabilities in rigged demos, with AI and now also software. Projections one, two or three years out often fail: since 2013, Musk has been announcing autonomous driving in one or two years (without lying, according to him); Moore's law was only a law after the fact; Gartner predicted about 70% no-code or low-code software in 2024. Progress sometimes takes off and sometimes falls back. You should not ignore the future, but nobody predicts it (as with COVID): the engineer believes what he sees working."
+    },
+    453,
+    2551,
+    2564,
+    2561,
+    {
+     "ids": [
+      522,
+      2743
+     ],
+     "title": "Two skeptical tests: an app impossible without AI, or built for 10% of the cost",
+     "detail": "First test: is there an application that is excellent in itself and could not have existed without AI? Second test: a very good application built for 10% of the cost, time or risk? Demetri Spanos says he has seen neither and asks to be shown counterexamples."
+    },
+    {
+     "ids": [
+      523,
+      669,
+      2744
+     ],
+     "title": "Real economic value gain from AI: about 20%, not 10x",
+     "detail": "Demetri Spanos measures the economic value produced by a team in 6 months with AI against what it would have produced without it, and not the number of PRs generated: a metric that is hard to game. For mature, sophisticated teams of 5 to 10 engineers, based on informal studies at clients, he estimates the gain at about 20%; he has never seen a factor of 10. Limit: he sees three to five companies a year, far from a large sample."
+    },
+    {
+     "ids": [
+      751,
+      2286
+     ],
+     "title": "Coding is only 15% of the day: the gains are mostly in quantity",
+     "detail": "Code accounts for only about 15% of a developer's day; the rest consists of fuzzy tasks, with poorly defined inputs and outputs, where AI struggles. Recent research shows gains mostly in the form of more pull requests (quantity, not quality), and according to an Uplevel study, code written with Copilot increases bugs by 41%. Having entire systems written that you don't understand is riskier than copy-pasting. State of things in late 2024."
+    },
+    2425,
+    199,
+    521,
+    525,
+    526,
+    2527,
+    2597,
+    2600,
+    2601,
+    2602,
+    2599,
+    2605,
+    2606,
+    2581,
+    2568,
+    2570,
+    2572,
+    2573,
+    2574,
+    2575,
+    2571,
+    2576,
+    2577,
+    2485,
+    2495,
+    1417,
+    2559,
+    2560
+   ]
+  },
+  {
+   "title": "Jobs and the market: replacement, augmentation and layoffs",
+   "entries": [
+    {
+     "ids": [
+      670,
+      696
+     ],
+     "title": "The only prediction that is surely wrong: that your job will stay the same",
+     "detail": "Whether you believe in augmentation or in replacement by AI, software jobs are changing faster than ever. You have to explicitly choose a scenario and take active steps; thinking your job will be identical in a year is almost surely wrong, and doing nothing, for either scenario, is the only position that is certain to lose, because you get left behind (wording taken from the introductory exchange with Philip, January 2026)."
+    },
+    722,
+    704,
+    {
+     "ids": [
+      752,
+      805,
+      2288
+     ],
+     "title": "The to-do list will never be empty: developer jobs are protected",
+     "detail": "The work to be done recedes like the horizon as you move forward. In nearly 20 years at Amazon, 5 of them as a principal, Steve never saw a backlog that did not stretch out as far as the eye could see; no software product is ever finished. Even if everything on the list gets done, the frontier of problems expands and you will still have to prioritize, like a balloon you squeeze on one side (Aneesh Chopra replies that prioritization will move up to the level of the whole company's ambition). When it breaks, it is a competent engineer who fixes it. LLMs are excellent for repetitive code and help beginners; they will speed up development and raise expectations of a good developer."
+    },
+    2289,
+    {
+     "ids": [
+      1970,
+      2791
+     ],
+     "title": "Developer jobs are changing but not disappearing (Jevons paradox)",
+     "detail": "Software that is cheaper and easier to create creates more demand. Arjay McCandless's example: a general-purpose, profitable fishing app for 50 million American anglers can be paired with a version for Gen Z (5 million) or for veterans, variants that have become profitable because a single person can make them instead of five. He expects many small companies with different audiences rather than one mega-company of 100,000 developers."
+    },
+    2276,
+    2424,
+    812,
+    2615,
+    {
+     "ids": [
+      440,
+      2110
+     ],
+     "title": "AI serves as a convenient pretext for layoffs, which come mostly from finance",
+     "detail": "Dave Anderson is not convinced that the layoffs come from AI: it is a convenient excuse to give the public and investors. It may make some engineers more efficient and speeds up code writing, but the time saved is often spent downstream, and the idea of a massive destruction of headcount is very exaggerated. Hiring has followed the Fed's rates: low rates, massive recruiting; rate hikes, layoffs. You have to watch the rates."
+    },
+    358,
+    2272,
+    1415,
+    {
+     "ids": [
+      452,
+      592
+     ],
+     "title": "Nobody knows which jobs will withstand AI",
+     "detail": "The lists of \"safe\" jobs (plumber, machinist, psychiatrist) are only poorly founded guesses: go was considered unbeatable after Deep Blue's victory over Kasparov, then was beaten; young people say they prefer AI therapy that does not judge them; robotics may be only a few years behind language. Even AI researchers are surprised by their models, so a journalist or a business school cannot predict which jobs are safe. Be wary of anyone who recommends a specific field as a refuge."
+    },
+    1424,
+    682,
+    683,
+    684,
+    721,
+    720,
+    460,
+    461,
+    462
+   ]
+  },
+  {
+   "title": "Juniors, mid-levels and seniors: who is exposed and how to train the next generation",
+   "entries": [
+    499,
+    500,
+    {
+     "ids": [
+      1634,
+      2268,
+      2589
+     ],
+     "title": "No longer hiring juniors means setting up a shortage of seniors",
+     "detail": "Seniors were juniors first: by no longer hiring beginners, you cut off the pipeline and there could be a lack of seniors in five years, all the more so since Steve doubts that AI will replace a senior any time soon. Demographic problem: with very structured inputs and precise success criteria, an AI can deliver junior-level work of 1,000 to 5,000 lines (Casey specifies that Dimitri, with tests to back it up, considers it close to a junior). Steve asks how a junior or a new grad should approach the market."
+    },
+    {
+     "ids": [
+      317,
+      1708
+     ],
+     "title": "Who will train the next seniors if AI does the juniors' work?",
+     "detail": "So much code and so many tasks once given to juniors are now done by AI that Christophe Bisciglia is worried about the renewal of senior engineers. He does not believe for all that that AI will take over completely; he does not know what will happen if it also does the seniors' work, but he thinks all jobs are going to change."
+    },
+    1195,
+    1194,
+    1220,
+    1224,
+    1227,
+    {
+     "ids": [
+      1196,
+      1197
+     ],
+     "title": "Small junior-plus-senior pods, like an apprenticeship",
+     "detail": "According to The Pragmatic Engineer, developer job openings have increased over the past six months or so (perhaps a Jevons paradox), hence a measured optimism. Since the results obtained with AI vary a lot with experience, Steve imagines small teams (pods), even with 20 to 50 reports per manager, where the junior watches the senior steer the AI, like medieval apprenticeship: what is not written down gets passed on there. Today, large teams on the same codebase communicate poorly."
+    },
+    2271,
+    2429,
+    {
+     "ids": [
+      2341,
+      2430
+     ],
+     "title": "Juniors and mid-levels: AI lets you overtake skeptical seniors",
+     "detail": "For a junior or a mid-level profile, this is a chance to pass the seniors who have a lot of experience but do not yet believe in AI: the gap has narrowed a lot. Skills tied to a specific language or framework (Java, C#) are worth less. Knowing how to harness the computing power of agents lets you do far more than those who rely only on their experience of very precise mechanics."
+    },
+    1730,
+    1731,
+    2592,
+    2431,
+    2433,
+    2513,
+    1844
+   ]
+  },
+  {
+   "title": "Staying employable: what to do in your career",
+   "entries": [
+    320,
+    697,
+    459,
+    699,
+    {
+     "ids": [
+      863,
+      1666
+     ],
+     "title": "Getting up to speed on AI tools is quick: people overestimate its importance",
+     "detail": "Tools like Cursor or Claude Code are among the most intuitive: a programmer can get up to speed, and catch up on a year of new developments, in about a day, even after falling far behind. There remain a few subtleties, like asking the tool for a plan before executing it, which is not a learning curve for a developer. People focus far too much on this learning; NeetCode does not believe in the saying \"someone who uses AI will replace you.\""
+    },
+    1667,
+    {
+     "ids": [
+      725,
+      1420
+     ],
+     "title": "Integrate AI into your work right away, while staying skeptical and selective",
+     "detail": "AI will not take your job but will be part of it: better to integrate it early into your daily routine, so that it makes you better at your job. Stay skeptical, do not depend on it 100%, do not bet on vibe coding, and choose your tools carefully among the many launches."
+    },
+    796,
+    2426,
+    2428,
+    {
+     "ids": [
+      531,
+      664
+     ],
+     "title": "Companies keep and reward those who actually apply AI",
+     "detail": "Big contributors and high performers who understand AI and know how to steer agents are rewarded more than ever, whereas six months earlier people imagined replacing engineering teams with product managers with a Claude Code subscription, which did not turn out to be true. From what Steve sees, those who apply AI to their work are retained; those who do not clearly contribute and do not get into it are at greater risk of being laid off."
+    },
+    668,
+    665,
+    {
+     "ids": [
+      511,
+      1299
+     ],
+     "title": "Make it so the director prefers going through you rather than through AI",
+     "detail": "A director could directly ask an LLM \"improve P95 latency\"; your value is the understanding and expertise that let you do it better than he would, so that he keeps giving you the work. You should not do this in a pathological way (withholding information, an obscure system that guarantees your job) but in a virtuous way. Demetri Spanos thinks in terms of a horizon of about 5 years (at least) for the juniors he mentors."
+    },
+    {
+     "ids": [
+      512,
+      1300
+     ],
+     "title": "Keep your edge over the LLM by reading the code and knowing the architecture",
+     "detail": "When the director asks you, be able to answer that you have read the code, that you understand the architecture and that you will know how to steer the LLM at this and that spot, which he would not know how to do. This edge holds for now: the informal engineering judgment of AIs is improving, we do not know by how much, and it is hard to quantify."
+    },
+    1293,
+    501,
+    809,
+    1794,
+    1795,
+    2072,
+    2076,
+    {
+     "ids": [
+      1422,
+      2022
+     ],
+     "title": "Aggressively automate whatever has no differentiating value",
+     "detail": "There is nothing sacred about a mouse click: you should be rewarded for automating. Hand the computer and AI all the undifferentiated heavy lifting; writing your scripts by hand would be absurd, like depriving yourself of copy-paste (a script used to take him many hours; it still takes them, but he delegates). To the objection that the reward is more work, Steve replies: so much the better if that work has more leverage and a broader scope; if it is the same type of work, automate at the meta level. He does not believe that current work should be protected."
+    },
+    1180,
+    2201,
+    2202,
+    {
+     "ids": [
+      2054,
+      2281
+     ],
+     "title": "Manual work and deep understanding are undervalued, AI is overvalued",
+     "detail": "According to Gergely Orosz, AI is overvalued and manual work undervalued: we have too strong a tendency to want to delegate everything to Copilot. He cites Chip Huyen, who went through 900 repositories by hand to make her diagram, without an AI tool. Understanding every step of what an AI or a framework produces takes more time but makes you an expert, up to the senior or staff level that people call on to solve problems."
+    },
+    {
+     "ids": [
+      2793,
+      2794
+     ],
+     "title": "Do a hard infrastructure project rather than yet another front-end",
+     "detail": "AI makes projects much faster and we underestimate what we can create. Students: instead of a front-end, clone a service like AWS Lambda, for example starting from a topic seen in class; you run into interesting problems. A hard project on your resume makes you stand out easily: opportunities abound because people avoid what is hard, like the algorithms videos in 2020. If you enjoy it, it sets you apart."
+    },
+    {
+     "ids": [
+      1244,
+      1709
+     ],
+     "title": "Recruiters want a signal about your ability to produce with AI",
+     "detail": "AI has become an everyday tool, like VS Code or Stack Overflow, and strongly influences productivity: hiring has to capture a signal of it, even if companies are still figuring out how. Order of magnitude put forward by Michael Novati: at equal skills, a candidate who does not know how to use it might produce 0 to 1x, versus 5x for someone very good. He thinks AI in interviews is here to stay, even if the format will keep evolving."
+    },
+    1633,
+    1253,
+    {
+     "ids": [
+      1582,
+      2588
+     ],
+     "title": "The most valuable people tomorrow: good programmers not attached to the act of coding",
+     "detail": "The job could become supervising AIs: even very good programmers might have to review the generated code and bring it back up to the expected level. The most valuable would be those who have mastered programming, like reading and verifying, and mainly wanted the result: they will not burn out and will know how to repair the damage. Those who, like Casey, love writing the code above all are at risk of leaving; he feels lucky to have lived through an era when that pleasure paid well."
+    },
+    1843,
+    2556,
+    2557,
+    2613,
+    2612,
+    2748,
+    2749
+   ]
+  },
+  {
+   "title": "The new job: leading a team of agents, product roles and generalists",
+   "entries": [
+    {
+     "ids": [
+      475,
+      1217
+     ],
+     "title": "The developer becomes the lead of a team of agents",
+     "detail": "The tools have progressed from well-defined exercises to reading an entire codebase with planning before writing. When volume of code no longer sets you apart, the engineer becomes the lead of a team of agents, like very capable interns who have to be redirected and kept from going off the rails. The experience of having seen projects fail in many ways lets you recognize the same failures when you turn agents loose on a project. Steve asks whether the era of the code machine is coming to an end."
+    },
+    890,
+    673,
+    474,
+    886,
+    514,
+    1793,
+    2434,
+    233,
+    234,
+    219,
+    235,
+    801,
+    802,
+    803,
+    807,
+    2445,
+    2446,
+    2447,
+    906,
+    2439,
+    2440,
+    2441,
+    2436,
+    2435,
+    352,
+    798,
+    799,
+    2432,
+    880,
+    972,
+    1413
+   ]
+  },
+  {
+   "title": "Working with coding agents: practices, context and guardrails",
+   "entries": [
+    473,
+    888,
+    2563,
+    883,
+    898,
+    1919,
+    1955,
+    1954,
+    1958,
+    1959,
+    1922,
+    1952,
+    1950,
+    2402,
+    1915,
+    1916,
+    1917,
+    1920,
+    1921,
+    1923,
+    1925,
+    1296,
+    1297,
+    {
+     "ids": [
+      1218,
+      2770
+     ],
+     "title": "With AI, volume of code no longer impresses and quality rules are up for debate again",
+     "detail": "Since AI makes it possible to produce enormously and fast, even juniors are now expected to produce a lot, and assumptions about how to write code are being questioned. Before, copying a class and changing three lines never passed review; if AI pipelines maintain a library that nobody reads, duplicating a bit of code (a breach of DRY) to gain performance may become acceptable. It is better to observe what is actually happening than to stick to analogies, like the one of a team of interns to manage."
+    },
+    806,
+    1491,
+    2437,
+    1735,
+    2363,
+    1416,
+    689,
+    686,
+    1377,
+    901,
+    902,
+    1926,
+    1930,
+    1957,
+    1372,
+    1378,
+    {
+     "ids": [
+      22,
+      895
+     ],
+     "title": "Managing several agents raises team problems, without the human problems",
+     "detail": "Even if you can give an agent the same task again 500 times, overlapping scopes make them step on each other: merges, dependencies and sequencing (making one agent wait until another is done). These coordination skills, which can be learned as early as high school, differ from the usual single-threaded programming."
+    },
+    1927,
+    971,
+    2784,
+    2785,
+    547,
+    1792,
+    1951,
+    889,
+    1596,
+    1597,
+    897,
+    900,
+    1219,
+    550,
+    1938,
+    1939,
+    1935,
+    1932,
+    2505,
+    1960,
+    1961,
+    1973,
+    1975,
+    1947,
+    2508
+   ]
+  },
+  {
+   "title": "Personal agents, content and uses of AI beyond code",
+   "entries": [
+    939,
+    940,
+    943,
+    944,
+    945,
+    946,
+    947,
+    948,
+    967,
+    969,
+    950,
+    962,
+    964,
+    968,
+    1204,
+    958,
+    {
+     "ids": [
+      976,
+      1290
+     ],
+     "title": "All the major models are good enough: build your own system of prompts and context",
+     "detail": "To move your work forward, all the major models (Grok, Claude, ChatGPT, Gemini) are good enough: you can stay on a single tool without always having the latest version. The best model changes from one week to the next, and constantly switching from one to another costs time. By building your skills, prompts and context documents (even in Google Docs), you carry them to any tool without starting from scratch."
+    },
+    {
+     "ids": [
+      84,
+      85,
+      983
+     ],
+     "title": "Judge a new model by its writing and by how firm it stays when you push back",
+     "detail": "Ignore the spectacular 3D demos made for clicks. Peter Yang tests two things: writing quality and the ability to hold a position (sycophancy). With each new model, he runs his advisor skill, debates with it, challenges the plan and watches how consistent it stays. Many give in at the slightest disagreement (\"you're absolutely right, I was wrong\"), which destroys trust."
+    },
+    975,
+    356,
+    2023,
+    1627,
+    1628,
+    1629,
+    2498,
+    707,
+    703,
+    674,
+    1706,
+    1700,
+    2443,
+    1802,
+    824,
+    2524,
+    1965
+   ]
+  },
+  {
+   "title": "The economics of AI: costs, bubble, competition and the future of software",
+   "entries": [
+    {
+     "ids": [
+      781,
+      1803
+     ],
+     "title": "Agents will for a while cost more than an engineer, then almost nothing",
+     "detail": "If we learn to make agents cooperate, we will be able to launch thousands of them, even a million, on the same problem, at a cost that is at first immense: some agents will cost more than an engineer. GPU and electricity shortages are possible in the short term, but in the long term, thanks to better efficiency, the cost should drop to near zero."
+    },
+    535,
+    536,
+    537,
+    538,
+    827,
+    828,
+    821,
+    2565,
+    {
+     "ids": [
+      1258,
+      1747
+     ],
+     "title": "Bubble risk: huge investments and limits on electricity, water and data centers",
+     "detail": "Billions in contracts have to be honored for everyone to keep typing into their terminal: the sums spent assume an industry far bigger than today's, while we are already running up against electricity, water and data center construction. This is an uncertainty for anyone building their career on the assumption that these tools will always be there, better and growing."
+    },
+    1748,
+    1749,
+    1751,
+    2566,
+    2567,
+    2444,
+    822,
+    1732,
+    793,
+    794,
+    {
+     "ids": [
+      795,
+      1583
+     ],
+     "title": "Much cheaper software will give rise to unprecedented formats, like YouTube",
+     "detail": "In 2005, people thought they had enough television; native formats that were inconceivable 20 years ago (toy unboxing, get ready with me) now surpass traditional TV, and Twitch was a surprise in the same way. Aneesh Chopra expects the same thing for software, beyond the question of whether the world needs more software, and does not claim to know what those formats will be."
+    },
+    813,
+    816,
+    695,
+    1746,
+    711,
+    2506,
+    {
+     "ids": [
+      2484,
+      2622,
+      2623
+     ],
+     "title": "AI decompilation makes binaries almost as open as JavaScript",
+     "detail": "AI is getting better and better at decompiling, because the task can be verified automatically (compile, decompile, compare to the source code); Adobe and Microsoft binaries have reportedly been decompiled and then recompiled. Every shipped binary becomes almost as readable as client-side JavaScript, with a simple layer of obfuscation, even if we are not yet 100% there. Commercial software publishers outside large companies are already wondering whether they should sell as SaaS rather than as a binary, or, for a game, move to a live service. Demetri Spanos thinks the situation will get worse before it gets better."
+    }
+   ]
+  },
+  {
+   "title": "Society: sharing the value, education, copyright and safety",
+   "entries": [
+    454,
+    463,
+    {
+     "ids": [
+      702,
+      1608
+     ],
+     "title": "We might pay more because a human made the thing",
+     "detail": "Handmade rugs, coffee prepared by a barista rather than by a one-button machine: we accept a less consistent and more expensive product because a human took part in it; the question is whether we will pay more, on principle, for a human work. Philip Su envisions a world where our value would no longer come from the ability to beat machines but from wanting to contribute to the world. Steve objects that this may be a luxury of the rich and that artists have rent to pay."
+    },
+    468,
+    465,
+    {
+     "ids": [
+      464,
+      869
+     ],
+     "title": "On the optimistic side: education, health, poverty",
+     "detail": "AI offers, for free, an infinitely patient tutor to a child whom the parents or the school cannot help: Philip Su's son learned a lot with ChatGPT/GPT during his last two years of high school, as with a Wikipedia that talks. He also expects discoveries about proteins and health, and progress on poverty and infrastructure, provided the technology is well directed. The question is how this abundance gets distributed."
+    },
+    {
+     "ids": [
+      685,
+      1358
+     ],
+     "title": "AI will be adopted first where the alternative is nothing",
+     "detail": "For people without access to a doctor or to school, a tool that is right two times out of three is better than nothing, even if the well-off classes would not want such a chatbot in place of their doctor. Philip Su would find it dystopian for his children to be educated solely by AI, but not for those who have almost no access to school. Progress will come first through these margins, before competing with the premium offering."
+    },
+    692,
+    1847,
+    1848,
+    1849,
+    1850,
+    353,
+    354,
+    2491,
+    466,
+    1477
+   ]
+  }
+ ]
+}

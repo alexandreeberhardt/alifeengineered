@@ -1,0 +1,256 @@
+{
+ "subtopics": [
+  {
+   "title": "Choosing the right problem and starting from the customer",
+   "entries": [
+    373,
+    375,
+    2046,
+    {
+     "ids": [
+      1870,
+      2545
+     ],
+     "title": "A good product manager brings the problem and the context, not the solution",
+     "detail": "A good product manager knows the problem, stays flexible on the solution, gives enough context and explains the why, instead of bringing developers solutions that specify how to write the software. Requirements can be expressed in the form \"the system does X so that the customer can Y.\" The product manager defines with the technical team what is being built, and this context helps a lot on complex software. Software has subtle constraints: without understanding the problem, developers come across as uncooperative and cannot propose anything. On the developer side, clarify what the PM wants and do not take their solution at face value."
+    },
+    2223,
+    2149,
+    1410,
+    2396,
+    2398,
+    1384,
+    282,
+    284,
+    1496,
+    2397,
+    1757
+   ]
+  },
+  {
+   "title": "Sizing and architecting: simplicity, extensibility, organization",
+   "entries": [
+    2049,
+    2514,
+    2502,
+    2657,
+    2500,
+    2501,
+    1785,
+    1662,
+    2048,
+    419,
+    398,
+    2651,
+    2652,
+    1726
+   ]
+  },
+  {
+   "title": "Running a project: ambiguity, scope, deadlines, slack",
+   "entries": [
+    999,
+    {
+     "ids": [
+      1072,
+      1872,
+      2546
+     ],
+     "title": "Late project: the three levers are scope, resources and date",
+     "detail": "Faced with a deadline at risk there are only three levers: cut scope, add people and resources, or move the date. This is basic project management expected of a senior. Added resources have a ramp-up time; if they do not arrive in time and the date is fixed, only scope remains: ask what is truly indispensable and what can follow right after as a \"fast follow.\" A good project manager is proactive, says frankly which levers they are pulling and how far, and uses the calendar to determine the launch date. A bad one moves none of them and uses an aggressive date to make people work, which exhausts them and drives them away."
+    },
+    160,
+    {
+     "ids": [
+      1159,
+      1160
+     ],
+     "title": "Plan for slack and schedule backward from a fixed date",
+     "detail": "Without slack, every failure becomes a crisis: you cut features or QA, or you take evenings and weekends. For a fixed date (the Olympics), backward planning: start from the date, list what needs to be done over 6 to 12 months and set aside 2 months of hardening at the end. This reserve absorbs new product ideas and delays from other teams; you also need to know how to say no. This is not padding estimates: too much slack is waste."
+    },
+    1163,
+    2453,
+    2389,
+    2390,
+    545,
+    1861,
+    1856,
+    1164,
+    1000,
+    1076
+   ]
+  },
+  {
+   "title": "Design, reviews and an engineer's responsibilities",
+   "entries": [
+    1606,
+    421,
+    1129,
+    370,
+    2052,
+    1131,
+    1143,
+    851,
+    1737
+   ]
+  },
+  {
+   "title": "Fundamentals, code quality and performance",
+   "entries": [
+    {
+     "ids": [
+      505,
+      1295
+     ],
+     "title": "Understand at least one level below the one you work at",
+     "detail": "Intuition about how a system behaves comes from an understanding located at least one level below the one you work at. In Python, this means knowing the behavior of the interpreter, the native data structures, the memory consumption of a dict versus a list. This intuition is most useful where the effect of a choice (rewriting in Go or Rust) is impossible to measure strictly."
+    },
+    1820,
+    1825,
+    1827,
+    1826,
+    1824,
+    1943,
+    1942,
+    2414,
+    2417,
+    2611,
+    1846,
+    905,
+    2395,
+    1839,
+    1924,
+    2608
+   ]
+  },
+  {
+   "title": "Debugging and diagnosing",
+   "entries": [
+    145,
+    909,
+    910,
+    365,
+    137
+   ]
+  },
+  {
+   "title": "Product quality and zero bugs",
+   "entries": [
+    1786,
+    1787,
+    1788,
+    1790,
+    1789
+   ]
+  },
+  {
+   "title": "Tech debt, migrations, rewrites and continuous deployment",
+   "entries": [
+    1934,
+    1931,
+    1941,
+    815,
+    1937,
+    1933,
+    818,
+    1936
+   ]
+  },
+  {
+   "title": "Reliability, operations and incidents",
+   "entries": [
+    771,
+    {
+     "ids": [
+      198,
+      200,
+      1974
+     ],
+     "title": "Distributed systems remain hard: GitHub's outages come from a multiplied load",
+     "detail": "Availability and distributed systems are not solved the way code is: amounts of data to transfer, network, machines that must behave the same way. That is why the rare distributed systems engineers are very well paid. The volumes of repositories, commits and pushes have exploded: at Amazon, one commit a day put Arjay in the top 5% of his organization, today he makes 30 to 40 a day. GitHub was not designed for that, and he does not believe its developers are shipping slop. Facing an order-of-magnitude change, teams are working to multiply their capacity by 10 with sometimes limited compute resources. The guest thinks GitHub will survive, but that competitors will emerge."
+    },
+    2442,
+    770,
+    1946,
+    1944,
+    1945,
+    1949,
+    1948,
+    1373,
+    2580,
+    2586,
+    1739,
+    2584,
+    {
+     "ids": [
+      1465,
+      1466,
+      2050
+     ],
+     "title": "Load test sacrificed before Black Friday 2011: 8 hours of outage, then a tool used everywhere",
+     "detail": "As a young tester at Amazon, Carlos prioritized his list and the load test of one component fell just below the line, the risk being judged low because the components scaled. They added thousands of hosts, which moved the problem to an undersized Oracle database that stored metadata: it went down, then the whole fleet with it, about 8 hours of outage. Lesson: adding machines can move the bottleneck, you have to check downstream dependencies before scaling horizontally. His director asked how to prevent this from happening again; he built TPS Generator, a generic load testing tool used by almost all Amazon and AWS pipelines. He is now a senior principal."
+    },
+    1741,
+    1743,
+    1744,
+    1940,
+    1962,
+    300
+   ]
+  },
+  {
+   "title": "Coding with AI: understanding, verifying, staying accountable",
+   "entries": [
+    361,
+    891,
+    {
+     "ids": [
+      508,
+      1298
+     ],
+     "title": "Keep a mental model of the project with its control \"knobs\"",
+     "detail": "The bad case: AI generated 100,000 lines and you do not know the subsystems, the database schema or the existence of microservices and services. The good case: you can say which components (for example three) the latency comes from, how to act on them, where to place a change and in which module to factor things out to differentiate two styles. Ask yourself which knobs and sliders you have in your mental model; as the owner, which levers you have to improve, control and adapt the system. This ties into Mitchell Hashimoto's whiteboard test, cited by Steve."
+    },
+    509,
+    507,
+    1797,
+    687,
+    688,
+    2438,
+    2582,
+    2607,
+    1655,
+    908,
+    904,
+    2554,
+    2287,
+    1370,
+    1374,
+    542
+   ]
+  },
+  {
+   "title": "Working with agents and LLMs: architecture, tools, organization",
+   "entries": [
+    892,
+    551,
+    554,
+    552,
+    804,
+    808,
+    907,
+    467,
+    2783
+   ]
+  },
+  {
+   "title": "Open source facing AI-generated contributions",
+   "entries": [
+    2487,
+    2488,
+    2490,
+    2489
+   ]
+  }
+ ]
+}
