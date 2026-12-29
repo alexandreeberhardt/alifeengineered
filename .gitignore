@@ -1,0 +1,9 @@
+.DS_Store
+
+# Agents' scratch files and batch lists, which batches.py regenerates
+knowledge/_work/sort/tmp_*/
+knowledge/_work/batches/
+
+# Translation batches: fr/ comes from make_batches.py, en/ is the translators' raw output
+knowledge/_work/translation/fr/
+knowledge/_work/translation/en/
